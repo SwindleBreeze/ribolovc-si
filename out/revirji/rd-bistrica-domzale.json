@@ -108,7 +108,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:49:38.351Z"
+  "scrapedAt": "2026-11-23T13:11:50.150Z"
  },
  {
   "id": "rd-bistrica-domzale/drtijscica2",
@@ -502,7 +502,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:50:21.554Z"
+  "scrapedAt": "2026-11-23T13:12:33.356Z"
  },
  {
   "id": "rd-bistrica-domzale/drtijscica3",
@@ -600,7 +600,7 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:50:23.951Z"
+  "scrapedAt": "2026-11-23T13:12:35.751Z"
  },
  {
   "id": "rd-bistrica-domzale/gradisko-jezero",
@@ -939,7 +939,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:50:47.962Z"
+  "scrapedAt": "2026-11-23T13:12:59.765Z"
  },
  {
   "id": "rd-bistrica-domzale/homskamlinscica",
@@ -1023,7 +1023,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:52:55.185Z"
+  "scrapedAt": "2026-11-23T13:15:07.000Z"
  },
  {
   "id": "rd-bistrica-domzale/jezeropristava",
@@ -1255,7 +1255,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:53:31.421Z"
+  "scrapedAt": "2026-11-23T13:15:42.983Z"
  },
  {
   "id": "rd-bistrica-domzale/kamniskabistrica2",
@@ -1333,7 +1333,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:53:41.018Z"
+  "scrapedAt": "2026-11-23T13:15:52.587Z"
  },
  {
   "id": "rd-bistrica-domzale/kamniskabistrica3",
@@ -1755,7 +1755,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:53:43.510Z"
+  "scrapedAt": "2026-11-23T13:15:55.063Z"
  },
  {
   "id": "rd-bistrica-domzale/kamniskabistrica4",
@@ -1845,7 +1845,10 @@
   "online": true,
   "sourceUrl": "https://www.ribiskekarte.si/rd-bistrica-domzale/kamniskabistrica4",
   "mapPdfUrl": null,
-  "gauge": null,
+  "gauge": {
+   "lat": 46.224416,
+   "lon": 14.613335
+  },
   "quality": "segment",
   "qualityNotes": [
    "od: kraj Homec (jez)",
@@ -2273,7 +2276,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:53:45.879Z"
+  "scrapedAt": "2026-11-23T13:15:57.488Z"
  },
  {
   "id": "rd-bistrica-domzale/nevljica26a",
@@ -2374,7 +2377,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:56:48.257Z"
+  "scrapedAt": "2026-11-23T13:18:59.840Z"
  },
  {
   "id": "rd-bistrica-domzale/psata2",
@@ -3241,7 +3244,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:57:50.640Z"
+  "scrapedAt": "2026-11-23T13:20:02.236Z"
  },
  {
   "id": "rd-bistrica-domzale/psata3",
@@ -4127,7 +4130,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:57:53.041Z"
+  "scrapedAt": "2026-11-23T13:20:04.628Z"
  },
  {
   "id": "rd-bistrica-domzale/psata4",
@@ -5001,7 +5004,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:57:55.494Z"
+  "scrapedAt": "2026-11-23T13:20:07.036Z"
  },
  {
   "id": "rd-bistrica-domzale/psata5",
@@ -5099,6 +5102,12 @@
   "region": "osrednjeslovenska",
   "parking": [
    {
+    "lat": 46.15873,
+    "lon": 14.60485,
+    "name": null,
+    "distKm": 0.41
+   },
+   {
     "lat": 46.16132,
     "lon": 14.59838,
     "name": "Tuš Cash&Carry Parking",
@@ -5106,7 +5115,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:57:57.846Z"
+  "scrapedAt": "2026-11-23T13:20:09.421Z"
  },
  {
   "id": "rd-bistrica-domzale/raca3",
@@ -5209,7 +5218,7 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:58:00.275Z"
+  "scrapedAt": "2026-11-23T13:20:11.845Z"
  },
  {
   "id": "rd-bistrica-domzale/raca4",
@@ -5391,7 +5400,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:58:02.708Z"
+  "scrapedAt": "2026-11-23T13:20:14.271Z"
  },
  {
   "id": "rd-bistrica-domzale/radomeljskamlinscica",
@@ -5468,7 +5477,7 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:58:12.255Z"
+  "scrapedAt": "2026-11-23T13:20:23.821Z"
  },
  {
   "id": "rd-bistrica-domzale/radomlja2",
@@ -5812,7 +5821,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:58:14.661Z"
+  "scrapedAt": "2026-11-23T13:20:26.225Z"
  },
  {
   "id": "rd-bistrica-domzale/radomlja3",
@@ -6179,7 +6188,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:58:17.049Z"
+  "scrapedAt": "2026-11-23T13:20:28.628Z"
  },
  {
   "id": "rd-bistrica-domzale/ribnikcesnjevk1",
@@ -6341,7 +6350,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:59:21.869Z"
+  "scrapedAt": "2026-11-23T13:21:33.440Z"
  },
  {
   "id": "rd-bistrica-domzale/ribnik-cesnjevek-2",
@@ -6501,7 +6510,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:59:24.260Z"
+  "scrapedAt": "2026-11-23T13:21:35.848Z"
  },
  {
   "id": "rd-bistrica-domzale/ribnikcrnelo12",
@@ -6658,7 +6667,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:59:26.663Z"
+  "scrapedAt": "2026-11-23T13:21:38.248Z"
  },
  {
   "id": "rd-bistrica-domzale/ribnikflorida",
@@ -6746,7 +6755,7 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:59:31.464Z"
+  "scrapedAt": "2026-11-23T13:21:43.041Z"
  },
  {
   "id": "rd-bistrica-domzale/ribnikkriz",
@@ -6901,7 +6910,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:59:50.667Z"
+  "scrapedAt": "2026-11-23T13:22:02.249Z"
  },
  {
   "id": "rd-bistrica-domzale/ribniklahovce",
@@ -7065,7 +7074,7 @@
     "distKm": 0.01
    }
   ],
-  "scrapedAt": "2026-11-09T11:59:55.474Z"
+  "scrapedAt": "2026-11-23T13:22:07.055Z"
  },
  {
   "id": "rd-bistrica-domzale/ribnikmoravce2",
@@ -7217,7 +7226,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:00:12.271Z"
+  "scrapedAt": "2026-11-23T13:22:23.844Z"
  },
  {
   "id": "rd-bistrica-domzale/ribnikmoravce3",
@@ -7369,7 +7378,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:00:14.668Z"
+  "scrapedAt": "2026-11-23T13:22:26.246Z"
  },
  {
   "id": "rd-bistrica-domzale/ribnikplastenka",
@@ -7461,7 +7470,7 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:00:21.878Z"
+  "scrapedAt": "2026-11-23T13:22:33.436Z"
  },
  {
   "id": "rd-bistrica-domzale/ribnikzelodnik",
@@ -7587,6 +7596,6 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:01:38.698Z"
+  "scrapedAt": "2026-11-23T13:23:50.242Z"
  }
 ]

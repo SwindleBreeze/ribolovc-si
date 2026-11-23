@@ -174,7 +174,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:49:59.938Z"
+  "scrapedAt": "2026-11-23T13:12:11.750Z"
  },
  {
   "id": "rd-maribor/drava-8",
@@ -306,7 +306,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:50:02.345Z"
+  "scrapedAt": "2026-11-23T13:12:14.157Z"
  },
  {
   "id": "rd-maribor/gramoznica-duplek",
@@ -549,7 +549,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:26.357Z"
+  "scrapedAt": "2026-11-23T13:13:38.149Z"
  },
  {
   "id": "rd-maribor/ribnik-betnava",
@@ -676,7 +676,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:59:09.835Z"
+  "scrapedAt": "2026-11-23T13:21:21.413Z"
  },
  {
   "id": "rd-maribor/ribnik-hoce-gramoznica-stavbargradis",
@@ -759,7 +759,7 @@
   "region": "stajerska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:59:41.052Z"
+  "scrapedAt": "2026-11-23T13:21:52.630Z"
  },
  {
   "id": "rd-maribor/ribnik-hoce-univerza",
@@ -827,13 +827,13 @@
    {
     "name": "Ujemi in spusti - ciprinidi",
     "priceEur": 2,
-    "saleWindow": null,
+    "saleWindow": "Nakup od 02. 03. do 22. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-maribor/nakup/740"
    },
    {
     "name": "Ujemi in spusti - nočna",
     "priceEur": 10,
-    "saleWindow": null,
+    "saleWindow": "Nakup od 02. 03. do 22. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-maribor/nakup/823"
    },
    {
@@ -866,7 +866,7 @@
   "region": "stajerska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:59:43.459Z"
+  "scrapedAt": "2026-11-23T13:21:55.025Z"
  },
  {
   "id": "rd-maribor/ribnik-radvanje-sv",
@@ -994,7 +994,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:00:43.453Z"
+  "scrapedAt": "2026-11-23T13:22:55.024Z"
  },
  {
   "id": "rd-maribor/ribnik-razvanje-transom",
@@ -1129,7 +1129,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:00:48.261Z"
+  "scrapedAt": "2026-11-23T13:22:59.823Z"
  },
  {
   "id": "rd-maribor/ribniki-slivnica-2",
@@ -1200,25 +1200,25 @@
    {
     "name": "Ujemi in odnesi - ciprinidi",
     "priceEur": 23,
-    "saleWindow": null,
+    "saleWindow": "Nakup od 02. 03. do 15. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-maribor/nakup/143"
    },
    {
     "name": "Ujemi in odnesi - roparice",
     "priceEur": 25,
-    "saleWindow": "Nakup od 02. 05. do 31. 01.",
+    "saleWindow": "Nakup od 02. 05. do 15. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-maribor/nakup/117"
    },
    {
     "name": "Ujemi in spusti - ciprinidi",
     "priceEur": 10,
-    "saleWindow": null,
+    "saleWindow": "Nakup od 02. 03. do 15. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-maribor/nakup/986"
    },
    {
     "name": "Ujemi in spusti - talni ribolov (2 palici)",
     "priceEur": 15,
-    "saleWindow": null,
+    "saleWindow": "Nakup od 02. 03. do 15. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-maribor/nakup/1224"
    }
   ],
@@ -1285,6 +1285,6 @@
   "region": "stajerska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:01:53.073Z"
+  "scrapedAt": "2026-11-23T13:24:04.639Z"
  }
 ]

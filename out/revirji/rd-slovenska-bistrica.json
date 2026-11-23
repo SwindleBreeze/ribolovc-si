@@ -67,7 +67,7 @@
   "region": "stajerska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:48:59.931Z"
+  "scrapedAt": "2026-11-23T13:11:11.730Z"
  },
  {
   "id": "rd-slovenska-bistrica/crno-jezero",
@@ -176,7 +176,7 @@
   "region": "stajerska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:49:26.341Z"
+  "scrapedAt": "2026-11-23T13:11:38.147Z"
  },
  {
   "id": "rd-slovenska-bistrica/dravinja-1-a",
@@ -265,7 +265,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:50:09.536Z"
+  "scrapedAt": "2026-11-23T13:12:21.345Z"
  },
  {
   "id": "rd-slovenska-bistrica/dravinja-2-b",
@@ -1333,7 +1333,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:50:11.967Z"
+  "scrapedAt": "2026-11-23T13:12:23.771Z"
  },
  {
   "id": "rd-slovenska-bistrica/loznica-a",
@@ -1502,7 +1502,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:55:05.041Z"
+  "scrapedAt": "2026-11-23T13:17:16.602Z"
  },
  {
   "id": "rd-slovenska-bistrica/loznica-b",
@@ -1912,7 +1912,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:55:07.420Z"
+  "scrapedAt": "2026-11-23T13:17:18.987Z"
  },
  {
   "id": "rd-slovenska-bistrica/oplotnica-2-a",
@@ -3501,7 +3501,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:56:57.832Z"
+  "scrapedAt": "2026-11-23T13:19:09.394Z"
  },
  {
   "id": "rd-slovenska-bistrica/oplotnica-3-b",
@@ -5092,7 +5092,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:57:00.234Z"
+  "scrapedAt": "2026-11-23T13:19:11.798Z"
  },
  {
   "id": "rd-slovenska-bistrica/oplotnica-4-c",
@@ -6683,7 +6683,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:57:02.638Z"
+  "scrapedAt": "2026-11-23T13:19:14.199Z"
  },
  {
   "id": "rd-slovenska-bistrica/polskava-1-a",
@@ -7511,7 +7511,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:57:38.629Z"
+  "scrapedAt": "2026-11-23T13:19:50.196Z"
  },
  {
   "id": "rd-slovenska-bistrica/ribnik-jernejcek-k",
@@ -7676,7 +7676,7 @@
   "region": "savinjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:59:48.258Z"
+  "scrapedAt": "2026-11-23T13:21:59.835Z"
  },
  {
   "id": "rd-slovenska-bistrica/ribnik-videz-3-k",
@@ -7813,7 +7813,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:01:26.681Z"
+  "scrapedAt": "2026-11-23T13:23:38.238Z"
  },
  {
   "id": "rd-slovenska-bistrica/ribniki-pragersko",
@@ -8107,6 +8107,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:01:45.900Z"
+  "scrapedAt": "2026-11-23T13:23:57.448Z"
  }
 ]

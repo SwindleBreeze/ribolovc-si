@@ -625,7 +625,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:49:47.959Z"
+  "scrapedAt": "2026-11-23T13:11:59.764Z"
  },
  {
   "id": "rd-ptuj/drava-9",
@@ -866,7 +866,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:50:04.744Z"
+  "scrapedAt": "2026-11-23T13:12:16.545Z"
  },
  {
   "id": "rd-ptuj/drava-ptujsko-jezero",
@@ -1217,7 +1217,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:50:07.139Z"
+  "scrapedAt": "2026-11-23T13:12:18.948Z"
  },
  {
   "id": "rd-ptuj/dravinja-4",
@@ -1864,7 +1864,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:50:16.768Z"
+  "scrapedAt": "2026-11-23T13:12:28.569Z"
  },
  {
   "id": "rd-ptuj/gramoznica-pleterje",
@@ -2150,7 +2150,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:52:21.570Z"
+  "scrapedAt": "2026-11-23T13:14:33.360Z"
  },
  {
   "id": "rd-ptuj/gramoznica-trzec",
@@ -2487,7 +2487,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:52:40.775Z"
+  "scrapedAt": "2026-11-23T13:14:52.567Z"
  },
  {
   "id": "rd-ptuj/reka-pesnica",
@@ -2862,7 +2862,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:57:09.828Z"
+  "scrapedAt": "2026-11-23T13:19:21.398Z"
  },
  {
   "id": "rd-ptuj/polskava",
@@ -2973,7 +2973,7 @@
   "region": "stajerska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:57:36.254Z"
+  "scrapedAt": "2026-11-23T13:19:47.825Z"
  },
  {
   "id": "rd-ptuj/ribnik-rogoznica-1",
@@ -3034,13 +3034,13 @@
    {
     "name": "Ciprinidi",
     "priceEur": 12,
-    "saleWindow": null,
+    "saleWindow": "Nakup od 17. 11. do 16. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-ptuj/nakup/243"
    },
    {
     "name": "Roparice",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 05. do 31. 01.",
+    "saleWindow": "Nakup od 17. 11. do 16. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-ptuj/nakup/1129"
    }
   ],
@@ -3119,7 +3119,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:00:57.858Z"
+  "scrapedAt": "2026-11-23T13:23:09.436Z"
  },
  {
   "id": "rd-ptuj/ribnik-rogoznica-2",
@@ -3263,7 +3263,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:01:00.263Z"
+  "scrapedAt": "2026-11-23T13:23:11.836Z"
  },
  {
   "id": "rd-ptuj/sd1-odvodni-kanal-zlatolicje",
@@ -3375,6 +3375,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:03:19.491Z"
+  "scrapedAt": "2026-11-23T13:25:31.053Z"
  }
 ]

@@ -68,7 +68,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:06:09.938Z"
+  "scrapedAt": "2026-11-23T13:28:21.524Z"
  },
  {
   "id": "rd-litija/reka-3",
@@ -114,7 +114,7 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:06:33.935Z"
+  "scrapedAt": "2026-11-23T13:28:45.583Z"
  },
  {
   "id": "rd-litija/ribnik-mackovna",
@@ -198,7 +198,7 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:06:48.336Z"
+  "scrapedAt": "2026-11-23T13:28:59.877Z"
  },
  {
   "id": "rd-litija/sava-12",
@@ -705,6 +705,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:07:05.146Z"
+  "scrapedAt": "2026-11-23T13:29:16.676Z"
  }
 ]

@@ -972,7 +972,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:48:38.406Z"
+  "scrapedAt": "2026-11-23T13:10:50.202Z"
  },
  {
   "id": "rd-tolmin/bela",
@@ -1161,7 +1161,7 @@
   "region": "goriska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:48:43.232Z"
+  "scrapedAt": "2026-11-23T13:10:55.014Z"
  },
  {
   "id": "rd-tolmin/idrijca-5",
@@ -1852,7 +1852,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:53:09.650Z"
+  "scrapedAt": "2026-11-23T13:15:21.453Z"
  },
  {
   "id": "rd-tolmin/kneza",
@@ -2480,7 +2480,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:53:53.179Z"
+  "scrapedAt": "2026-11-23T13:16:04.651Z"
  },
  {
   "id": "rd-tolmin/koritnica",
@@ -2669,7 +2669,7 @@
   "region": "goriska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:54:09.891Z"
+  "scrapedAt": "2026-11-23T13:16:21.432Z"
  },
  {
   "id": "rd-tolmin/nadiza",
@@ -3453,7 +3453,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:56:38.707Z"
+  "scrapedAt": "2026-11-23T13:18:50.261Z"
  },
  {
   "id": "rd-tolmin/soca-5",
@@ -4633,7 +4633,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:03:41.172Z"
+  "scrapedAt": "2026-11-23T13:25:52.702Z"
  },
  {
   "id": "rd-tolmin/soca-6",
@@ -4857,7 +4857,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:03:43.561Z"
+  "scrapedAt": "2026-11-23T13:25:55.113Z"
  },
  {
   "id": "rd-tolmin/soca-7",
@@ -5488,7 +5488,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:03:45.957Z"
+  "scrapedAt": "2026-11-23T13:25:57.518Z"
  },
  {
   "id": "rd-tolmin/tolminka",
@@ -6214,7 +6214,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:04:45.956Z"
+  "scrapedAt": "2026-11-23T13:26:57.592Z"
  },
  {
   "id": "rd-tolmin/trebuscica-3",
@@ -6811,7 +6811,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:04:50.720Z"
+  "scrapedAt": "2026-11-23T13:27:02.296Z"
  },
  {
   "id": "rd-tolmin/ucja",
@@ -7248,6 +7248,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:04:53.164Z"
+  "scrapedAt": "2026-11-23T13:27:04.725Z"
  }
 ]

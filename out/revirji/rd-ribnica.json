@@ -68,7 +68,7 @@
   "region": "dolenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:58:26.650Z"
+  "scrapedAt": "2026-11-23T13:20:38.223Z"
  },
  {
   "id": "rd-ribnica/reka-bistrica-ribnica",
@@ -1022,7 +1022,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:58:33.859Z"
+  "scrapedAt": "2026-11-23T13:20:45.425Z"
  },
  {
   "id": "rd-ribnica/reka-rasica-ribnica",
@@ -1113,7 +1113,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:58:53.073Z"
+  "scrapedAt": "2026-11-23T13:21:04.634Z"
  },
  {
   "id": "rd-ribnica/reka-ribnica-ribnica",
@@ -1205,7 +1205,7 @@
   "region": "dolenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:58:55.454Z"
+  "scrapedAt": "2026-11-23T13:21:07.034Z"
  },
  {
   "id": "rd-ribnica/ribnik-glinokop",
@@ -1284,7 +1284,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:59:36.248Z"
+  "scrapedAt": "2026-11-23T13:21:47.817Z"
  },
  {
   "id": "rd-ribnica/ribnik-prigorica",
@@ -1399,7 +1399,7 @@
   "region": "dolenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:00:36.242Z"
+  "scrapedAt": "2026-11-23T13:22:47.821Z"
  },
  {
   "id": "rd-ribnica/ribnik-smrekovec",
@@ -1509,6 +1509,6 @@
   "region": "dolenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:01:05.060Z"
+  "scrapedAt": "2026-11-23T13:23:16.623Z"
  }
 ]

@@ -542,7 +542,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:54:48.238Z"
+  "scrapedAt": "2026-11-23T13:16:59.803Z"
  },
  {
   "id": "rd-radovljica/ribnik-vosce",
@@ -685,7 +685,7 @@
   "region": "gorenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:01:31.473Z"
+  "scrapedAt": "2026-11-23T13:23:43.031Z"
  },
  {
   "id": "rd-radovljica/sava-4",
@@ -946,7 +946,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:02:36.325Z"
+  "scrapedAt": "2026-11-23T13:24:47.880Z"
  },
  {
   "id": "rd-radovljica/sava-a",
@@ -1075,6 +1075,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:02:48.318Z"
+  "scrapedAt": "2026-11-23T13:24:59.891Z"
  }
 ]

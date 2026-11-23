@@ -129,7 +129,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:50:59.969Z"
+  "scrapedAt": "2026-11-23T13:13:11.790Z"
  },
  {
   "id": "rd-lendava/gramoznica-brezovica",
@@ -260,7 +260,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:09.565Z"
+  "scrapedAt": "2026-11-23T13:13:21.362Z"
  },
  {
   "id": "rd-lendava/gramoznica-crensevci",
@@ -406,7 +406,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:16.774Z"
+  "scrapedAt": "2026-11-23T13:13:28.563Z"
  },
  {
   "id": "rd-lendava/gramoznica-dobrovnik",
@@ -690,7 +690,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:19.176Z"
+  "scrapedAt": "2026-11-23T13:13:30.966Z"
  },
  {
   "id": "rd-lendava/gramoznica-gaberje-pasnik",
@@ -841,7 +841,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:31.172Z"
+  "scrapedAt": "2026-11-23T13:13:42.968Z"
  },
  {
   "id": "rd-lendava/gramoznica-genterovci",
@@ -980,7 +980,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:35.966Z"
+  "scrapedAt": "2026-11-23T13:13:47.758Z"
  },
  {
   "id": "rd-lendava/gramoznica-gomilica",
@@ -1132,7 +1132,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:38.366Z"
+  "scrapedAt": "2026-11-23T13:13:50.164Z"
  },
  {
   "id": "rd-lendava/gramoznica-gradbenik-nova",
@@ -1329,7 +1329,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:40.767Z"
+  "scrapedAt": "2026-11-23T13:13:52.572Z"
  },
  {
   "id": "rd-lendava/gramoznica-kobilje",
@@ -1473,7 +1473,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:45.560Z"
+  "scrapedAt": "2026-11-23T13:13:57.373Z"
  },
  {
   "id": "rd-lendava/gramoznica-lakos",
@@ -1567,7 +1567,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:55.185Z"
+  "scrapedAt": "2026-11-23T13:14:06.975Z"
  },
  {
   "id": "rd-lendava/gramoznica-mala-polana",
@@ -1697,7 +1697,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:52:02.370Z"
+  "scrapedAt": "2026-11-23T13:14:14.174Z"
  },
  {
   "id": "rd-lendava/gramoznica-male-grabe",
@@ -1902,7 +1902,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:52:04.773Z"
+  "scrapedAt": "2026-11-23T13:14:16.569Z"
  },
  {
   "id": "rd-lendava/gramoznica-mlin",
@@ -2067,7 +2067,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:52:09.584Z"
+  "scrapedAt": "2026-11-23T13:14:21.372Z"
  },
  {
   "id": "rd-lendava/gramoznica-nedelica",
@@ -2256,7 +2256,7 @@
     "distKm": 0.01
    }
   ],
-  "scrapedAt": "2026-11-09T11:52:11.980Z"
+  "scrapedAt": "2026-11-23T13:14:23.774Z"
  },
  {
   "id": "rd-lendava/gramoznica-ob-nasipu-gaberje",
@@ -2388,7 +2388,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:52:14.379Z"
+  "scrapedAt": "2026-11-23T13:14:26.168Z"
  },
  {
   "id": "rd-lendava/gramoznica-petisovci",
@@ -2480,7 +2480,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:52:16.776Z"
+  "scrapedAt": "2026-11-23T13:14:28.573Z"
  },
  {
   "id": "rd-lendava/gramoznica-petisovci-ritas",
@@ -2563,7 +2563,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:52:19.178Z"
+  "scrapedAt": "2026-11-23T13:14:30.974Z"
  },
  {
   "id": "rd-lendava/gramoznica-pri-premosi",
@@ -2693,7 +2693,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:52:23.986Z"
+  "scrapedAt": "2026-11-23T13:14:35.768Z"
  },
  {
   "id": "rd-lendava/gramoznica-trnje",
@@ -2822,7 +2822,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:52:38.384Z"
+  "scrapedAt": "2026-11-23T13:14:50.176Z"
  },
  {
   "id": "rd-lendava/gramoznica-za-mlinom",
@@ -2960,7 +2960,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:52:43.192Z"
+  "scrapedAt": "2026-11-23T13:14:54.985Z"
  },
  {
   "id": "rd-lendava/mrtvica-bednjaj-bobri",
@@ -3050,7 +3050,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:56:02.630Z"
+  "scrapedAt": "2026-11-23T13:18:14.201Z"
  },
  {
   "id": "rd-lendava/mrtvica-gjula-hotisko",
@@ -3231,7 +3231,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:56:07.441Z"
+  "scrapedAt": "2026-11-23T13:18:19.013Z"
  },
  {
   "id": "rd-lendava/mrtvica-nasip-petisovci",
@@ -3354,7 +3354,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:56:12.229Z"
+  "scrapedAt": "2026-11-23T13:18:23.792Z"
  },
  {
   "id": "rd-lendava/mrtvica-podkev",
@@ -3448,7 +3448,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:56:14.641Z"
+  "scrapedAt": "2026-11-23T13:18:26.197Z"
  },
  {
   "id": "rd-lendava/mrtvica-szent-kiraly",
@@ -3542,7 +3542,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:56:19.436Z"
+  "scrapedAt": "2026-11-23T13:18:30.991Z"
  },
  {
   "id": "rd-lendava/mura-ii",
@@ -3940,7 +3940,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:56:26.658Z"
+  "scrapedAt": "2026-11-23T13:18:38.231Z"
  },
  {
   "id": "rd-lendava/mura-iii",
@@ -4338,7 +4338,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:56:29.064Z"
+  "scrapedAt": "2026-11-23T13:18:40.627Z"
  },
  {
   "id": "rd-lendava/reka-ledava",
@@ -4595,7 +4595,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:58:48.240Z"
+  "scrapedAt": "2026-11-23T13:20:59.821Z"
  },
  {
   "id": "rd-lendava/rokav-benica",
@@ -4784,7 +4784,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:02:02.693Z"
+  "scrapedAt": "2026-11-23T13:24:14.254Z"
  },
  {
   "id": "rd-lendava/rokav-gaberje-poros",
@@ -4923,7 +4923,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:02:05.088Z"
+  "scrapedAt": "2026-11-23T13:24:16.648Z"
  },
  {
   "id": "rd-lendava/rokav-v-gaberju",
@@ -5051,7 +5051,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:02:07.489Z"
+  "scrapedAt": "2026-11-23T13:24:19.052Z"
  },
  {
   "id": "rd-lendava/rokav-v-kot",
@@ -5167,6 +5167,6 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:02:09.893Z"
+  "scrapedAt": "2026-11-23T13:24:21.443Z"
  }
 ]

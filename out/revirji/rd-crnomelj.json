@@ -599,7 +599,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:49:31.137Z"
+  "scrapedAt": "2026-11-23T13:11:42.941Z"
  },
  {
   "id": "rd-crnomelj/kolpa-3-a",
@@ -1429,7 +1429,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:54:00.221Z"
+  "scrapedAt": "2026-11-23T13:16:11.768Z"
  },
  {
   "id": "rd-crnomelj/kolpa-3-b",
@@ -1916,7 +1916,7 @@
   "region": "dolenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:54:02.616Z"
+  "scrapedAt": "2026-11-23T13:16:14.171Z"
  },
  {
   "id": "rd-crnomelj/lahinja",
@@ -3192,7 +3192,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:54:31.405Z"
+  "scrapedAt": "2026-11-23T13:16:42.978Z"
  },
  {
   "id": "rd-crnomelj/ribnik-hrast-1",
@@ -3298,7 +3298,7 @@
   "region": "dolenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:59:45.852Z"
+  "scrapedAt": "2026-11-23T13:21:57.423Z"
  },
  {
   "id": "rd-crnomelj/ribnik-veliki-nerajc",
@@ -3365,25 +3365,25 @@
    {
     "name": "Ujemi in spusti (1-dnevna)",
     "priceEur": 15,
-    "saleWindow": "Nakup od 31. 12. do 31. 08.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-crnomelj/nakup/695"
    },
    {
     "name": "Ujemi in spusti (3-dnevna)",
     "priceEur": 32,
-    "saleWindow": "Nakup od 31. 12. do 31. 08.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-crnomelj/nakup/843"
    },
    {
     "name": "Ujemi in spusti (7-dnevna)",
     "priceEur": 68,
-    "saleWindow": "Nakup od 31. 12. do 31. 08.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-crnomelj/nakup/842"
    },
    {
     "name": "Ujemi in spusti (nočna)",
     "priceEur": 15,
-    "saleWindow": "Nakup od 31. 12. do 31. 08.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-crnomelj/nakup/1266"
    }
   ],
@@ -3404,6 +3404,6 @@
   "region": "dolenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:01:24.273Z"
+  "scrapedAt": "2026-11-23T13:23:35.831Z"
  }
 ]

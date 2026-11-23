@@ -70,7 +70,7 @@
   "region": "gorenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:06:57.920Z"
+  "scrapedAt": "2026-11-23T13:29:09.457Z"
  },
  {
   "id": "rd-trzic/sava-5",
@@ -132,7 +132,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:07:02.752Z"
+  "scrapedAt": "2026-11-23T13:29:14.285Z"
  },
  {
   "id": "rd-trzic/trziska-bistrica-3",
@@ -894,6 +894,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:07:33.949Z"
+  "scrapedAt": "2026-11-23T13:29:45.497Z"
  }
 ]

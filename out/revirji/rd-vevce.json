@@ -290,7 +290,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:49:35.922Z"
+  "scrapedAt": "2026-11-23T13:11:47.738Z"
  },
  {
   "id": "rd-vevce/revir-45-ljubljanica",
@@ -951,7 +951,7 @@
     "distKm": 0.05
    }
   ],
-  "scrapedAt": "2026-11-09T11:54:57.866Z"
+  "scrapedAt": "2026-11-23T13:17:09.423Z"
  },
  {
   "id": "rd-vevce/reka-ljubljanica-papirnica-vevce-sava",
@@ -1365,7 +1365,7 @@
     "distKm": 0.05
    }
   ],
-  "scrapedAt": "2026-11-09T11:55:00.232Z"
+  "scrapedAt": "2026-11-23T13:17:11.796Z"
  },
  {
   "id": "rd-vevce/ribnik-pod-debnim-vrhom",
@@ -1456,6 +1456,6 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:00:24.242Z"
+  "scrapedAt": "2026-11-23T13:22:35.819Z"
  }
 ]

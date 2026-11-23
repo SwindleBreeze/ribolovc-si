@@ -144,7 +144,7 @@
   "region": "dolenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:54:21.854Z"
+  "scrapedAt": "2026-11-23T13:16:33.411Z"
  },
  {
   "id": "rd-novo-mesto/krka-3-4",
@@ -1152,7 +1152,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:54:24.252Z"
+  "scrapedAt": "2026-11-23T13:16:35.866Z"
  },
  {
   "id": "rd-novo-mesto/obrh-novo-mesto",
@@ -1366,7 +1366,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:56:50.624Z"
+  "scrapedAt": "2026-11-23T13:19:02.208Z"
  },
  {
   "id": "rd-novo-mesto/radescica",
@@ -1611,7 +1611,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:58:07.476Z"
+  "scrapedAt": "2026-11-23T13:20:19.040Z"
  },
  {
   "id": "rd-novo-mesto/radulja-2",
@@ -2669,7 +2669,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:58:21.834Z"
+  "scrapedAt": "2026-11-23T13:20:33.404Z"
  },
  {
   "id": "rd-novo-mesto/ribnik-blato",
@@ -2738,7 +2738,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 8,
-    "saleWindow": "Nakup od 01. 08. do 31. 07.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-novo-mesto/nakup/846"
    }
   ],
@@ -2817,7 +2817,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:59:12.254Z"
+  "scrapedAt": "2026-11-23T13:21:23.821Z"
  },
  {
   "id": "rd-novo-mesto/potok-susica",
@@ -3349,7 +3349,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:04:12.293Z"
+  "scrapedAt": "2026-11-23T13:26:23.851Z"
  },
  {
   "id": "rd-novo-mesto/temenica-3",
@@ -3844,7 +3844,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:04:31.493Z"
+  "scrapedAt": "2026-11-23T13:26:43.054Z"
  },
  {
   "id": "rd-novo-mesto/temenica-4",
@@ -4339,7 +4339,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:04:33.894Z"
+  "scrapedAt": "2026-11-23T13:26:45.450Z"
  },
  {
   "id": "rd-novo-mesto/temenica-5-b",
@@ -4824,7 +4824,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:04:36.290Z"
+  "scrapedAt": "2026-11-23T13:26:47.848Z"
  },
  {
   "id": "rd-novo-mesto/tezka-voda-c",
@@ -5479,7 +5479,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:04:41.086Z"
+  "scrapedAt": "2026-11-23T13:26:52.689Z"
  },
  {
   "id": "rd-novo-mesto/tezka-voda",
@@ -6094,7 +6094,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:04:43.489Z"
+  "scrapedAt": "2026-11-23T13:26:55.056Z"
  },
  {
   "id": "rd-novo-mesto/toplica",
@@ -6209,6 +6209,6 @@
   "region": "dolenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:04:48.292Z"
+  "scrapedAt": "2026-11-23T13:26:59.858Z"
  }
 ]

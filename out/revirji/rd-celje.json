@@ -734,7 +734,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:53:02.403Z"
+  "scrapedAt": "2026-11-23T13:15:14.190Z"
  },
  {
   "id": "rd-celje/hudinja-3",
@@ -814,7 +814,7 @@
   "region": "savinjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:53:04.803Z"
+  "scrapedAt": "2026-11-23T13:15:16.600Z"
  },
  {
   "id": "rd-celje/hudinja-4",
@@ -1316,7 +1316,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:53:07.227Z"
+  "scrapedAt": "2026-11-23T13:15:19.014Z"
  },
  {
   "id": "rd-celje/savinja-8",
@@ -1599,7 +1599,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:03:09.916Z"
+  "scrapedAt": "2026-11-23T13:25:21.464Z"
  },
  {
   "id": "rd-celje/smartinsko-jezero",
@@ -2280,7 +2280,7 @@
     "distKm": 0.04
    }
   ],
-  "scrapedAt": "2026-11-09T12:04:24.309Z"
+  "scrapedAt": "2026-11-23T13:26:35.878Z"
  },
  {
   "id": "rd-celje/tesnica-2",
@@ -2652,6 +2652,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:04:38.683Z"
+  "scrapedAt": "2026-11-23T13:26:50.260Z"
  }
 ]

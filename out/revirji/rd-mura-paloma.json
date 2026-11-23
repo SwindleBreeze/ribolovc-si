@@ -150,7 +150,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:53:48.208Z"
+  "scrapedAt": "2026-11-23T13:15:59.776Z"
  },
  {
   "id": "rd-mura-paloma/mrtvica-hoken",
@@ -252,7 +252,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:56:09.827Z"
+  "scrapedAt": "2026-11-23T13:18:21.383Z"
  },
  {
   "id": "rd-mura-paloma/reka-mura-mura-paloma",
@@ -594,7 +594,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:58:50.650Z"
+  "scrapedAt": "2026-11-23T13:21:02.263Z"
  },
  {
   "id": "rd-mura-paloma/ribnik-lenc",
@@ -716,7 +716,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:59:57.854Z"
+  "scrapedAt": "2026-11-23T13:22:09.417Z"
  },
  {
   "id": "rd-mura-paloma/ribnik-mura-paloma",
@@ -794,6 +794,6 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:00:17.076Z"
+  "scrapedAt": "2026-11-23T13:22:28.640Z"
  }
 ]

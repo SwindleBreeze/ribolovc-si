@@ -102,7 +102,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:50:50.360Z"
+  "scrapedAt": "2026-11-23T13:13:02.151Z"
  },
  {
   "id": "rd-murska-sobota/gramoznica-bakovci-stara",
@@ -259,7 +259,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:50:55.162Z"
+  "scrapedAt": "2026-11-23T13:13:06.956Z"
  },
  {
   "id": "rd-murska-sobota/gramoznica-bakovci-igrisce",
@@ -417,7 +417,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:50:57.564Z"
+  "scrapedAt": "2026-11-23T13:13:09.355Z"
  },
  {
   "id": "rd-murska-sobota/gramoznica-beltinci",
@@ -547,7 +547,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:02.375Z"
+  "scrapedAt": "2026-11-23T13:13:14.188Z"
  },
  {
   "id": "rd-murska-sobota/gramoznica-cp-msobota",
@@ -659,7 +659,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:14.370Z"
+  "scrapedAt": "2026-11-23T13:13:26.171Z"
  },
  {
   "id": "rd-murska-sobota/gramoznica-doklezovje-katika",
@@ -759,7 +759,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:21.561Z"
+  "scrapedAt": "2026-11-23T13:13:33.353Z"
  },
  {
   "id": "rd-murska-sobota/gramoznica-doklezovje-taskan",
@@ -832,13 +832,13 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": null,
+    "saleWindow": "Nakup od 14. 12. do 12. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-murska-sobota/nakup/980"
    },
    {
     "name": "Ujemi in vzemi (roparice)",
     "priceEur": 20,
-    "saleWindow": "Nakup od 01. 05. do 31. 01.",
+    "saleWindow": "Nakup od 14. 12. do 12. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-murska-sobota/nakup/1172"
    }
   ],
@@ -906,7 +906,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:23.963Z"
+  "scrapedAt": "2026-11-23T13:13:35.758Z"
  },
  {
   "id": "rd-murska-sobota/gramoznica-filovci",
@@ -1029,7 +1029,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:28.762Z"
+  "scrapedAt": "2026-11-23T13:13:40.553Z"
  },
  {
   "id": "rd-murska-sobota/gramoznica-gancani",
@@ -1105,13 +1105,13 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": null,
+    "saleWindow": "Nakup od 14. 12. do 12. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-murska-sobota/nakup/651"
    },
    {
     "name": "Ujemi in vzemi (roparice)",
     "priceEur": 20,
-    "saleWindow": "Nakup od 01. 05. do 31. 01.",
+    "saleWindow": "Nakup od 14. 12. do 12. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-murska-sobota/nakup/1174"
    }
   ],
@@ -1162,7 +1162,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:33.565Z"
+  "scrapedAt": "2026-11-23T13:13:45.362Z"
  },
  {
   "id": "rd-murska-sobota/gramoznica-ivanci",
@@ -1251,7 +1251,7 @@
    {
     "name": "Ribolov iz čolna",
     "priceEur": 10,
-    "saleWindow": "Nakup od 01. 05. do 31. 01.",
+    "saleWindow": "Nakup od 01. 05. do 31. 10.",
     "buyUrl": "https://www.ribiskekarte.si/rd-murska-sobota/nakup/668"
    },
    {
@@ -1293,7 +1293,7 @@
    {
     "name": "Ujemi in vzemi (roparice)",
     "priceEur": 30,
-    "saleWindow": "Nakup od 01. 05. do 31. 01.",
+    "saleWindow": "Nakup od 01. 05. do 22. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-murska-sobota/nakup/1164"
    }
   ],
@@ -1403,7 +1403,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:43.179Z"
+  "scrapedAt": "2026-11-23T13:13:54.984Z"
  },
  {
   "id": "rd-murska-sobota/gramoznica-krog",
@@ -1775,7 +1775,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:50.376Z"
+  "scrapedAt": "2026-11-23T13:14:02.190Z"
  },
  {
   "id": "rd-murska-sobota/gramoznica-kupsinci",
@@ -1850,13 +1850,13 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 11. 12. do 09. 11.",
+    "saleWindow": "Nakup od 14. 12. do 12. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-murska-sobota/nakup/654"
    },
    {
     "name": "Ujemi in vzemi (roparice)",
     "priceEur": 20,
-    "saleWindow": "Nakup od 01. 05. do 31. 01.",
+    "saleWindow": "Nakup od 14. 12. do 12. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-murska-sobota/nakup/1175"
    }
   ],
@@ -1908,7 +1908,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:52.805Z"
+  "scrapedAt": "2026-11-23T13:14:04.570Z"
  },
  {
   "id": "rd-murska-sobota/gramoznica-lipa",
@@ -2064,7 +2064,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:57.569Z"
+  "scrapedAt": "2026-11-23T13:14:09.376Z"
  },
  {
   "id": "rd-murska-sobota/gramoznica-lipovci",
@@ -2145,25 +2145,25 @@
    {
     "name": "Ribolov iz čolna",
     "priceEur": 10,
-    "saleWindow": "Nakup od 01. 05. do 31. 01.",
+    "saleWindow": "Nakup od 01. 05. do 12. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-murska-sobota/nakup/1195"
    },
    {
     "name": "Ribolov soma - dnevna",
     "priceEur": 10,
-    "saleWindow": "Nakup od 01. 02. do 30. 04.",
+    "saleWindow": "Nakup od 14. 12. do 12. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-murska-sobota/nakup/1415"
    },
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": null,
+    "saleWindow": "Nakup od 14. 12. do 12. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-murska-sobota/nakup/1193"
    },
    {
     "name": "Ujemi in vzemi (roparice)",
     "priceEur": 30,
-    "saleWindow": "Nakup od 01. 05. do 31. 01.",
+    "saleWindow": "Nakup od 01. 05. do 12. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-murska-sobota/nakup/1194"
    }
   ],
@@ -2282,7 +2282,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:51:59.990Z"
+  "scrapedAt": "2026-11-23T13:14:11.769Z"
  },
  {
   "id": "rd-murska-sobota/gramoznica-melinci",
@@ -2427,7 +2427,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:52:07.175Z"
+  "scrapedAt": "2026-11-23T13:14:18.965Z"
  },
  {
   "id": "rd-murska-sobota/gramoznica-renkovci",
@@ -2570,7 +2570,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:52:28.772Z"
+  "scrapedAt": "2026-11-23T13:14:40.573Z"
  },
  {
   "id": "rd-murska-sobota/gramoznica-satahovci",
@@ -2889,7 +2889,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:52:31.175Z"
+  "scrapedAt": "2026-11-23T13:14:42.970Z"
  },
  {
   "id": "rd-murska-sobota/gramoznica-sobosko-jezero",
@@ -2980,7 +2980,7 @@
    {
     "name": "Ribolov iz čolna",
     "priceEur": 10,
-    "saleWindow": "Nakup od 01. 05. do 31. 01.",
+    "saleWindow": "Nakup od 01. 05. do 22. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-murska-sobota/nakup/667"
    },
    {
@@ -3022,7 +3022,7 @@
    {
     "name": "Ujemi in vzemi (roparice)",
     "priceEur": 30,
-    "saleWindow": "Nakup od 01. 05. do 31. 01.",
+    "saleWindow": "Nakup od 01. 05. do 22. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-murska-sobota/nakup/1165"
    }
   ],
@@ -3262,7 +3262,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:52:33.595Z"
+  "scrapedAt": "2026-11-23T13:14:45.383Z"
  },
  {
   "id": "rd-murska-sobota/gramoznica-tesanovci",
@@ -3418,7 +3418,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:52:35.976Z"
+  "scrapedAt": "2026-11-23T13:14:47.764Z"
  },
  {
   "id": "rd-murska-sobota/hodos",
@@ -3595,7 +3595,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:52:52.776Z"
+  "scrapedAt": "2026-11-23T13:15:04.568Z"
  },
  {
   "id": "rd-murska-sobota/ledava-2",
@@ -3848,7 +3848,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:54:36.233Z"
+  "scrapedAt": "2026-11-23T13:16:47.819Z"
  },
  {
   "id": "rd-murska-sobota/ledavsko-jezero-15",
@@ -4432,7 +4432,7 @@
     "distKm": 0.09
    }
   ],
-  "scrapedAt": "2026-11-09T11:54:38.633Z"
+  "scrapedAt": "2026-11-23T13:16:50.200Z"
  },
  {
   "id": "rd-murska-sobota/mura-levi-breg",
@@ -4833,6 +4833,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:56:33.862Z"
+  "scrapedAt": "2026-11-23T13:18:45.445Z"
  }
 ]

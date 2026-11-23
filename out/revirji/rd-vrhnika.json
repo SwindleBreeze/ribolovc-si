@@ -117,7 +117,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:48:47.965Z"
+  "scrapedAt": "2026-11-23T13:10:59.760Z"
  },
  {
   "id": "rd-vrhnika/reka-ljubija",
@@ -521,7 +521,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:54:53.043Z"
+  "scrapedAt": "2026-11-23T13:17:04.609Z"
  },
  {
   "id": "rd-vrhnika/ljubljanica-revir-30",
@@ -682,7 +682,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:58:57.866Z"
+  "scrapedAt": "2026-11-23T13:21:09.442Z"
  },
  {
   "id": "rd-vrhnika/ljubljanica-revir-31",
@@ -889,7 +889,7 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:59:00.275Z"
+  "scrapedAt": "2026-11-23T13:21:11.841Z"
  },
  {
   "id": "rd-vrhnika/ribcev-ribnik-pri-bistri",
@@ -1009,7 +1009,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T11:59:05.035Z"
+  "scrapedAt": "2026-11-23T13:21:16.604Z"
  },
  {
   "id": "rd-vrhnika/ribnik-lokev-logatec",
@@ -1135,10 +1135,10 @@
   "region": "osrednjeslovenska",
   "parking": [
    {
-    "lat": 45.91666,
-    "lon": 14.21807,
+    "lat": 45.91631,
+    "lon": 14.21693,
     "name": null,
-    "distKm": 0.49
+    "distKm": 0.4
    },
    {
     "lat": 45.91208,
@@ -1154,7 +1154,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:00:02.657Z"
+  "scrapedAt": "2026-11-23T13:22:14.224Z"
  },
  {
   "id": "rd-vrhnika/ribniki-opekarna",
@@ -1397,7 +1397,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:01:43.482Z"
+  "scrapedAt": "2026-11-23T13:23:55.037Z"
  },
  {
   "id": "rd-vrhnika/ribniki-sinja-gorica",
@@ -1524,6 +1524,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-09T12:01:50.672Z"
+  "scrapedAt": "2026-11-23T13:24:02.241Z"
  }
 ]
