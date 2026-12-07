@@ -144,7 +144,7 @@
   "region": "dolenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:16:33.411Z"
+  "scrapedAt": "2026-12-07T13:55:11.071Z"
  },
  {
   "id": "rd-novo-mesto/krka-3-4",
@@ -1152,7 +1152,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:16:35.866Z"
+  "scrapedAt": "2026-12-07T13:55:13.493Z"
  },
  {
   "id": "rd-novo-mesto/obrh-novo-mesto",
@@ -1366,7 +1366,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:19:02.208Z"
+  "scrapedAt": "2026-12-07T13:57:39.863Z"
  },
  {
   "id": "rd-novo-mesto/radescica",
@@ -1611,7 +1611,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:20:19.040Z"
+  "scrapedAt": "2026-12-07T13:58:56.702Z"
  },
  {
   "id": "rd-novo-mesto/radulja-2",
@@ -2669,7 +2669,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:20:33.404Z"
+  "scrapedAt": "2026-12-07T13:59:11.081Z"
  },
  {
   "id": "rd-novo-mesto/ribnik-blato",
@@ -2817,7 +2817,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:21:23.821Z"
+  "scrapedAt": "2026-12-07T14:00:01.515Z"
  },
  {
   "id": "rd-novo-mesto/potok-susica",
@@ -3349,7 +3349,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:26:23.851Z"
+  "scrapedAt": "2026-12-07T14:05:01.544Z"
  },
  {
   "id": "rd-novo-mesto/temenica-3",
@@ -3844,7 +3844,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:26:43.054Z"
+  "scrapedAt": "2026-12-07T14:05:20.733Z"
  },
  {
   "id": "rd-novo-mesto/temenica-4",
@@ -4339,7 +4339,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:26:45.450Z"
+  "scrapedAt": "2026-12-07T14:05:23.149Z"
  },
  {
   "id": "rd-novo-mesto/temenica-5-b",
@@ -4824,7 +4824,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:26:47.848Z"
+  "scrapedAt": "2026-12-07T14:05:25.536Z"
  },
  {
   "id": "rd-novo-mesto/tezka-voda-c",
@@ -5479,7 +5479,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:26:52.689Z"
+  "scrapedAt": "2026-12-07T14:05:30.334Z"
  },
  {
   "id": "rd-novo-mesto/tezka-voda",
@@ -6094,7 +6094,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:26:55.056Z"
+  "scrapedAt": "2026-12-07T14:05:32.741Z"
  },
  {
   "id": "rd-novo-mesto/toplica",
@@ -6209,6 +6209,6 @@
   "region": "dolenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:26:59.858Z"
+  "scrapedAt": "2026-12-07T14:05:37.536Z"
  }
 ]

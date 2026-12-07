@@ -816,7 +816,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:11:21.360Z"
+  "scrapedAt": "2026-12-07T13:49:58.995Z"
  },
  {
   "id": "rd-sempeter/braslovsko-jezero",
@@ -986,7 +986,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:11:26.132Z"
+  "scrapedAt": "2026-12-07T13:50:03.794Z"
  },
  {
   "id": "rd-sempeter/loznica",
@@ -1266,7 +1266,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:17:21.372Z"
+  "scrapedAt": "2026-12-07T13:55:59.036Z"
  },
  {
   "id": "rd-sempeter/motnisnica-27",
@@ -1608,7 +1608,7 @@
   "region": "zasavje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:18:09.383Z"
+  "scrapedAt": "2026-12-07T13:56:47.034Z"
  },
  {
   "id": "rd-sempeter/ribnik-preserje-1",
@@ -1741,7 +1741,7 @@
     "distKm": 0.02
    }
   ],
-  "scrapedAt": "2026-11-23T13:22:38.221Z"
+  "scrapedAt": "2026-12-07T14:01:15.896Z"
  },
  {
   "id": "rd-sempeter/ribnik-preserje-2",
@@ -1906,7 +1906,7 @@
     "distKm": 0.02
    }
   ],
-  "scrapedAt": "2026-11-23T13:22:40.625Z"
+  "scrapedAt": "2026-12-07T14:01:18.280Z"
  },
  {
   "id": "rd-sempeter/ribnik-preserje-4",
@@ -2051,7 +2051,7 @@
     "distKm": 0.02
    }
   ],
-  "scrapedAt": "2026-11-23T13:22:43.023Z"
+  "scrapedAt": "2026-12-07T14:01:20.695Z"
  },
  {
   "id": "rd-sempeter/ribnik-zalec",
@@ -2212,7 +2212,7 @@
   "region": "savinjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:23:47.830Z"
+  "scrapedAt": "2026-12-07T14:02:25.511Z"
  },
  {
   "id": "rd-sempeter/savinja-6",
@@ -2333,7 +2333,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:25:26.285Z"
+  "scrapedAt": "2026-12-07T14:04:04.056Z"
  },
  {
   "id": "rd-sempeter/savinja-7",
@@ -2521,6 +2521,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:25:28.649Z"
+  "scrapedAt": "2026-12-07T14:04:06.315Z"
  }
 ]

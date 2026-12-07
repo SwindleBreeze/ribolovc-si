@@ -78,7 +78,7 @@
   "region": "goriska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:10:42.917Z"
+  "scrapedAt": "2026-12-07T13:49:20.561Z"
  },
  {
   "id": "rd-soca/reka-idrija",
@@ -406,7 +406,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:20:47.797Z"
+  "scrapedAt": "2026-12-07T13:59:25.475Z"
  },
  {
   "id": "rd-soca/soca-8",
@@ -1348,6 +1348,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:25:50.279Z"
+  "scrapedAt": "2026-12-07T14:04:27.966Z"
  }
 ]

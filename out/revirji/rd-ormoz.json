@@ -76,7 +76,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:27:59.869Z"
+  "scrapedAt": "2026-12-07T14:06:37.562Z"
  },
  {
   "id": "rd-ormoz/drava-ormosko-jezero",
@@ -229,7 +229,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:28:07.066Z"
+  "scrapedAt": "2026-12-07T14:06:44.769Z"
  },
  {
   "id": "rd-ormoz/drava-11",
@@ -281,7 +281,7 @@
   "region": "stajerska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:28:09.478Z"
+  "scrapedAt": "2026-12-07T14:06:47.173Z"
  },
  {
   "id": "rd-ormoz/drava-12",
@@ -333,7 +333,7 @@
   "region": "stajerska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:28:11.861Z"
+  "scrapedAt": "2026-12-07T14:06:49.567Z"
  },
  {
   "id": "rd-ormoz/drava-kanal-k-1a",
@@ -1345,7 +1345,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:28:14.258Z"
+  "scrapedAt": "2026-12-07T14:06:51.957Z"
  },
  {
   "id": "rd-ormoz/lesnica",
@@ -1868,7 +1868,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:28:26.255Z"
+  "scrapedAt": "2026-12-07T14:07:03.948Z"
  },
  {
   "id": "rd-ormoz/libanja",
@@ -1969,7 +1969,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:28:28.668Z"
+  "scrapedAt": "2026-12-07T14:07:06.362Z"
  },
  {
   "id": "rd-ormoz/pavlovski-pusenski-potok",
@@ -2282,7 +2282,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:28:35.870Z"
+  "scrapedAt": "2026-12-07T14:07:13.579Z"
  },
  {
   "id": "rd-ormoz/pesnica",
@@ -2436,7 +2436,7 @@
   "region": "stajerska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:28:38.273Z"
+  "scrapedAt": "2026-12-07T14:07:15.964Z"
  },
  {
   "id": "rd-ormoz/ribnik-ob-zagi",
@@ -2482,7 +2482,7 @@
   "region": "stajerska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:29:02.277Z"
+  "scrapedAt": "2026-12-07T14:07:39.952Z"
  },
  {
   "id": "rd-ormoz/sejanca",
@@ -2791,7 +2791,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:29:33.479Z"
+  "scrapedAt": "2026-12-07T14:08:11.157Z"
  },
  {
   "id": "rd-ormoz/trnava",
@@ -3018,7 +3018,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:29:43.075Z"
+  "scrapedAt": "2026-12-07T14:08:20.774Z"
  },
  {
   "id": "rd-ormoz/zadrzevalnik-savci-z1b",
@@ -3213,6 +3213,6 @@
     "distKm": 0.02
    }
   ],
-  "scrapedAt": "2026-11-23T13:29:50.275Z"
+  "scrapedAt": "2026-12-07T14:08:27.957Z"
  }
 ]

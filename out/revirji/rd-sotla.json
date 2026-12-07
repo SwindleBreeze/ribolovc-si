@@ -1596,7 +1596,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:11:02.152Z"
+  "scrapedAt": "2026-12-07T13:49:39.811Z"
  },
  {
   "id": "rd-sotla/mestinjscica-2",
@@ -1709,7 +1709,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:17:33.399Z"
+  "scrapedAt": "2026-12-07T13:56:11.064Z"
  },
  {
   "id": "rd-sotla/mrtvica-atomske-toplice",
@@ -1806,7 +1806,7 @@
   "region": "posavje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:18:11.792Z"
+  "scrapedAt": "2026-12-07T13:56:49.447Z"
  },
  {
   "id": "rd-sotla/ribnikrogaska-slatina-1",
@@ -1925,7 +1925,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:23:07.035Z"
+  "scrapedAt": "2026-12-07T14:01:44.700Z"
  },
  {
   "id": "rd-sotla/ribnik-smarje-pri-jelsah-1",
@@ -2038,7 +2038,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:23:26.226Z"
+  "scrapedAt": "2026-12-07T14:02:03.894Z"
  },
  {
   "id": "rd-sotla/ribnik-trepce",
@@ -2170,7 +2170,7 @@
   "region": "posavje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:23:33.428Z"
+  "scrapedAt": "2026-12-07T14:02:11.103Z"
  },
  {
   "id": "rd-sotla/ribnik-vonarje",
@@ -2310,7 +2310,7 @@
   "region": "savinjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:23:40.627Z"
+  "scrapedAt": "2026-12-07T14:02:18.311Z"
  },
  {
   "id": "rd-sotla/sotla-1",
@@ -2413,6 +2413,6 @@
   "region": "stajerska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:26:09.444Z"
+  "scrapedAt": "2026-12-07T14:04:47.138Z"
  }
 ]

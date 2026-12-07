@@ -2663,7 +2663,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:11:33.348Z"
+  "scrapedAt": "2026-12-07T13:50:10.996Z"
  },
  {
   "id": "zavod-za-ribistvo-slovenije/reka-iscica-zavod",
@@ -2764,7 +2764,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:15:23.800Z"
+  "scrapedAt": "2026-12-07T13:54:01.469Z"
  },
  {
   "id": "zavod-za-ribistvo-slovenije/kolpa-2",
@@ -2861,7 +2861,7 @@
   "region": "dolenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:16:09.371Z"
+  "scrapedAt": "2026-12-07T13:54:47.045Z"
  },
  {
   "id": "zavod-za-ribistvo-slovenije/koritnica-3",
@@ -2952,7 +2952,7 @@
   "region": "goriska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:16:18.975Z"
+  "scrapedAt": "2026-12-07T13:54:56.656Z"
  },
  {
   "id": "zavod-za-ribistvo-slovenije/krka-1",
@@ -3396,7 +3396,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:16:31.016Z"
+  "scrapedAt": "2026-12-07T13:55:08.675Z"
  },
  {
   "id": "zavod-za-ribistvo-slovenije/lepenja",
@@ -3776,7 +3776,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:16:52.589Z"
+  "scrapedAt": "2026-12-07T13:55:30.241Z"
  },
  {
   "id": "zavod-za-ribistvo-slovenije/malenscia",
@@ -3899,7 +3899,7 @@
     "distKm": 0.27
    }
   ],
-  "scrapedAt": "2026-11-23T13:17:28.611Z"
+  "scrapedAt": "2026-12-07T13:56:06.273Z"
  },
  {
   "id": "zavod-za-ribistvo-slovenije/mrtvica-ribce-sava",
@@ -4027,7 +4027,7 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:18:28.582Z"
+  "scrapedAt": "2026-12-07T13:57:06.238Z"
  },
  {
   "id": "zavod-za-ribistvo-slovenije/obrh-zavod",
@@ -4121,7 +4121,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:19:07.007Z"
+  "scrapedAt": "2026-12-07T13:57:44.658Z"
  },
  {
   "id": "zavod-za-ribistvo-slovenije/radovna-2",
@@ -4386,7 +4386,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:20:31.077Z"
+  "scrapedAt": "2026-12-07T13:59:08.739Z"
  },
  {
   "id": "zavod-za-ribistvo-slovenije/sava-11",
@@ -4461,7 +4461,7 @@
    {
     "name": "Skupinski lov na sulca",
     "priceEur": 50,
-    "saleWindow": "Nakup od 17. 11. do 16. 11.",
+    "saleWindow": "Nakup od 05. 12. do 05. 12.",
     "buyUrl": "https://www.ribiskekarte.si/zavod-za-ribistvo-slovenije/nakup/1521"
    },
    {
@@ -5009,7 +5009,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:24:28.667Z"
+  "scrapedAt": "2026-12-07T14:03:06.362Z"
  },
  {
   "id": "zavod-za-ribistvo-slovenije/sava-bohinjka-zavod",
@@ -5120,7 +5120,7 @@
   "region": "gorenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:25:04.688Z"
+  "scrapedAt": "2026-12-07T14:03:42.358Z"
  },
  {
   "id": "zavod-za-ribistvo-slovenije/soca-4",
@@ -5189,15 +5189,15 @@
    },
    {
     "name": "Ujemi in vzemi",
-    "priceEur": 110,
-    "saleWindow": "Nakup od 01. 04. do 31. 10.",
-    "buyUrl": "https://www.ribiskekarte.si/zavod-za-ribistvo-slovenije/nakup/1056"
-   },
-   {
-    "name": "Ujemi in vzemi",
     "priceEur": 95,
     "saleWindow": "Nakup od 01. 04. do 31. 10.",
     "buyUrl": "https://www.ribiskekarte.si/zavod-za-ribistvo-slovenije/nakup/1082"
+   },
+   {
+    "name": "Ujemi in vzemi",
+    "priceEur": 110,
+    "saleWindow": "Nakup od 01. 04. do 31. 10.",
+    "buyUrl": "https://www.ribiskekarte.si/zavod-za-ribistvo-slovenije/nakup/1056"
    },
    {
     "name": "Ujemi in vzemi - 3-dnevna",
@@ -6114,7 +6114,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:25:47.892Z"
+  "scrapedAt": "2026-12-07T14:04:25.572Z"
  },
  {
   "id": "zavod-za-ribistvo-slovenije/unica-spodaj",
@@ -6204,7 +6204,7 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:27:07.086Z"
+  "scrapedAt": "2026-12-07T14:05:44.755Z"
  },
  {
   "id": "zavod-za-ribistvo-slovenije/unica",
@@ -7057,6 +7057,6 @@
     "distKm": 0.01
    }
   ],
-  "scrapedAt": "2026-11-23T13:27:09.489Z"
+  "scrapedAt": "2026-12-07T14:05:47.160Z"
  }
 ]

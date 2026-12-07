@@ -365,14 +365,14 @@
     "distKm": 0.15
    },
    {
-    "lat": 46.55705,
-    "lon": 15.55591,
+    "lat": 46.55614,
+    "lon": 15.55245,
     "name": null,
-    "distKm": 0.47
+    "distKm": 0.27
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:11:09.324Z"
+  "scrapedAt": "2026-12-07T13:49:46.976Z"
  },
  {
   "id": "rd-ruse/drava-5",
@@ -659,7 +659,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:12:06.945Z"
+  "scrapedAt": "2026-12-07T13:50:44.588Z"
  },
  {
   "id": "rd-ruse/drava-6",
@@ -1050,7 +1050,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:12:09.346Z"
+  "scrapedAt": "2026-12-07T13:50:46.991Z"
  },
  {
   "id": "rd-ruse/lobnica-s-pritoki",
@@ -2051,7 +2051,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:17:14.167Z"
+  "scrapedAt": "2026-12-07T13:55:51.831Z"
  },
  {
   "id": "rd-ruse/radoljna-s-pritoki",
@@ -3139,6 +3139,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:20:21.455Z"
+  "scrapedAt": "2026-12-07T13:58:59.117Z"
  }
 ]

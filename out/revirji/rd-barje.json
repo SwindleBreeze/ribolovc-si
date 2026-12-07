@@ -551,7 +551,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:15:26.197Z"
+  "scrapedAt": "2026-12-07T13:54:03.863Z"
  },
  {
   "id": "rd-barje/krimsko-podpesko-jezero",
@@ -714,7 +714,7 @@
     "distKm": 0.02
    }
   ],
-  "scrapedAt": "2026-11-23T13:16:28.567Z"
+  "scrapedAt": "2026-12-07T13:55:06.238Z"
  },
  {
   "id": "rd-barje/reka-Ljubljanica-barje",
@@ -859,7 +859,7 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:17:07.012Z"
+  "scrapedAt": "2026-12-07T13:55:44.666Z"
  },
  {
   "id": "rd-barje/kanal-mali-graben-barje",
@@ -1155,6 +1155,12 @@
     "distKm": 0.05
    },
    {
+    "lat": 46.03311,
+    "lon": 14.46627,
+    "name": null,
+    "distKm": 0.05
+   },
+   {
     "lat": 46.03466,
     "lon": 14.50315,
     "name": null,
@@ -1165,12 +1171,6 @@
     "lon": 14.48387,
     "name": null,
     "distKm": 0.06
-   },
-   {
-    "lat": 46.03283,
-    "lon": 14.46406,
-    "name": null,
-    "distKm": 0.07
    }
   ],
   "fishingSpots": [
@@ -1181,7 +1181,7 @@
     "distKm": 0.14
    }
   ],
-  "scrapedAt": "2026-11-23T13:17:30.997Z"
+  "scrapedAt": "2026-12-07T13:56:08.669Z"
  },
  {
   "id": "rd-barje/reka-iska-barje",
@@ -1746,7 +1746,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:20:50.243Z"
+  "scrapedAt": "2026-12-07T13:59:27.910Z"
  },
  {
   "id": "rd-barje/ribnik-rakitna",
@@ -1886,21 +1886,21 @@
    ]
   },
   "center": [
-   45.8862,
-   14.43223
+   45.88622,
+   14.43222
   ],
   "lengthKm": null,
   "region": "notranjska",
   "parking": [
    {
-    "lat": 45.88724,
-    "lon": 14.43212,
+    "lat": 45.88737,
+    "lon": 14.43222,
     "name": null,
     "distKm": 0.03
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:22:57.427Z"
+  "scrapedAt": "2026-12-07T14:01:35.105Z"
  },
  {
   "id": "rd-barje/ribnik-strahomer",
@@ -2063,7 +2063,7 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:23:21.427Z"
+  "scrapedAt": "2026-12-07T14:01:59.115Z"
  },
  {
   "id": "rd-barje/kanal-skofeljski-graben-barje",
@@ -2530,7 +2530,7 @@
     "distKm": 0.14
    }
   ],
-  "scrapedAt": "2026-11-23T13:26:33.450Z"
+  "scrapedAt": "2026-12-07T14:05:11.121Z"
  },
  {
   "id": "rd-barje/potok-zelimeljscica-barje",
@@ -2619,6 +2619,6 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:27:47.848Z"
+  "scrapedAt": "2026-12-07T14:06:25.535Z"
  }
 ]

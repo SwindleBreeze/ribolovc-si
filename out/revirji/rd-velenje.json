@@ -87,7 +87,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:19:16.592Z"
+  "scrapedAt": "2026-12-07T13:57:54.256Z"
  },
  {
   "id": "rd-velenje/paka-4",
@@ -649,7 +649,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:19:18.995Z"
+  "scrapedAt": "2026-12-07T13:57:56.656Z"
  },
  {
   "id": "rd-velenje/skalsko-jezero",
@@ -761,13 +761,13 @@
    {
     "name": "Roparice",
     "priceEur": 15,
-    "saleWindow": null,
+    "saleWindow": "Nakup od 30. 11. do 29. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-velenje/nakup/476"
    },
    {
     "name": "Roparice C&R",
     "priceEur": 10,
-    "saleWindow": null,
+    "saleWindow": "Nakup od 30. 11. do 29. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-velenje/nakup/1385"
    }
   ],
@@ -943,7 +943,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:26:31.062Z"
+  "scrapedAt": "2026-12-07T14:05:08.740Z"
  },
  {
   "id": "rd-velenje/velenjsko-jezero",
@@ -1042,13 +1042,13 @@
    {
     "name": "Roparice",
     "priceEur": 30,
-    "saleWindow": null,
+    "saleWindow": "Nakup od 30. 11. do 29. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-velenje/nakup/477"
    },
    {
     "name": "Roparice C&R",
     "priceEur": 10,
-    "saleWindow": null,
+    "saleWindow": "Nakup od 30. 11. do 29. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-velenje/nakup/1382"
    }
   ],
@@ -1336,6 +1336,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:27:16.659Z"
+  "scrapedAt": "2026-12-07T14:05:54.337Z"
  }
 ]

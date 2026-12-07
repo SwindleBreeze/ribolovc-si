@@ -174,7 +174,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:12:11.750Z"
+  "scrapedAt": "2026-12-07T13:50:49.388Z"
  },
  {
   "id": "rd-maribor/drava-8",
@@ -306,7 +306,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:12:14.157Z"
+  "scrapedAt": "2026-12-07T13:50:51.788Z"
  },
  {
   "id": "rd-maribor/gramoznica-duplek",
@@ -549,7 +549,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:13:38.149Z"
+  "scrapedAt": "2026-12-07T13:52:15.809Z"
  },
  {
   "id": "rd-maribor/ribnik-betnava",
@@ -602,7 +602,7 @@
    {
     "name": "Ujemi in spusti",
     "priceEur": 10,
-    "saleWindow": null,
+    "saleWindow": "Nakup od 02. 03. do 30. 11.",
     "buyUrl": "https://www.ribiskekarte.si/rd-maribor/nakup/134"
    }
   ],
@@ -676,7 +676,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:21:21.413Z"
+  "scrapedAt": "2026-12-07T13:59:59.083Z"
  },
  {
   "id": "rd-maribor/ribnik-hoce-gramoznica-stavbargradis",
@@ -759,7 +759,7 @@
   "region": "stajerska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:21:52.630Z"
+  "scrapedAt": "2026-12-07T14:00:30.306Z"
  },
  {
   "id": "rd-maribor/ribnik-hoce-univerza",
@@ -866,7 +866,7 @@
   "region": "stajerska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:21:55.025Z"
+  "scrapedAt": "2026-12-07T14:00:32.713Z"
  },
  {
   "id": "rd-maribor/ribnik-radvanje-sv",
@@ -994,7 +994,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:22:55.024Z"
+  "scrapedAt": "2026-12-07T14:01:32.690Z"
  },
  {
   "id": "rd-maribor/ribnik-razvanje-transom",
@@ -1129,7 +1129,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:22:59.823Z"
+  "scrapedAt": "2026-12-07T14:01:37.495Z"
  },
  {
   "id": "rd-maribor/ribniki-slivnica-2",
@@ -1285,6 +1285,6 @@
   "region": "stajerska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:24:04.639Z"
+  "scrapedAt": "2026-12-07T14:02:42.340Z"
  }
 ]

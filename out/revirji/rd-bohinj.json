@@ -666,7 +666,7 @@
   },
   "center": [
    46.28279,
-   13.85408
+   13.85406
   ],
   "lengthKm": null,
   "region": "gorenjska",
@@ -678,26 +678,26 @@
     "distKm": 0.03
    },
    {
-    "lat": 46.28126,
-    "lon": 13.84821,
+    "lat": 46.28127,
+    "lon": 13.84819,
     "name": null,
     "distKm": 0.06
+   },
+   {
+    "lat": 46.2786,
+    "lon": 13.83708,
+    "name": null,
+    "distKm": 0.07
    },
    {
     "lat": 46.28179,
     "lon": 13.88209,
     "name": "Stara Fužina – na Veglju",
     "distKm": 0.1
-   },
-   {
-    "lat": 46.2782,
-    "lon": 13.83624,
-    "name": null,
-    "distKm": 0.15
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:11:18.954Z"
+  "scrapedAt": "2026-12-07T13:49:56.597Z"
  },
  {
   "id": "rd-bohinj/potok-mostnica",
@@ -1180,7 +1180,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:18:07.018Z"
+  "scrapedAt": "2026-12-07T13:56:44.670Z"
  },
  {
   "id": "rd-bohinj/sava-bohinjka-bohinj",
@@ -1990,7 +1990,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:25:02.298Z"
+  "scrapedAt": "2026-12-07T14:03:39.944Z"
  },
  {
   "id": "rd-bohinj/potok-savica",
@@ -2245,25 +2245,25 @@
     "distKm": 0.09
    },
    {
-    "lat": 46.28942,
-    "lon": 13.80197,
-    "name": "P9 Ukanc - Slap Savica (waterfall)",
-    "distKm": 0.1
+    "lat": 46.27973,
+    "lon": 13.82964,
+    "name": null,
+    "distKm": 0.12
    },
    {
-    "lat": 46.27932,
-    "lon": 13.82932,
+    "lat": 46.28895,
+    "lon": 13.80247,
     "name": null,
     "distKm": 0.16
    },
    {
-    "lat": 46.28126,
-    "lon": 13.84821,
+    "lat": 46.28127,
+    "lon": 13.84819,
     "name": null,
     "distKm": 0.31
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:25:16.640Z"
+  "scrapedAt": "2026-12-07T14:03:54.323Z"
  }
 ]

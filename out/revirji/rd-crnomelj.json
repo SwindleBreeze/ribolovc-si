@@ -599,7 +599,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:11:42.941Z"
+  "scrapedAt": "2026-12-07T13:50:20.599Z"
  },
  {
   "id": "rd-crnomelj/kolpa-3-a",
@@ -1429,7 +1429,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:16:11.768Z"
+  "scrapedAt": "2026-12-07T13:54:49.460Z"
  },
  {
   "id": "rd-crnomelj/kolpa-3-b",
@@ -1916,7 +1916,7 @@
   "region": "dolenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:16:14.171Z"
+  "scrapedAt": "2026-12-07T13:54:51.840Z"
  },
  {
   "id": "rd-crnomelj/lahinja",
@@ -3192,7 +3192,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:16:42.978Z"
+  "scrapedAt": "2026-12-07T13:55:20.631Z"
  },
  {
   "id": "rd-crnomelj/ribnik-hrast-1",
@@ -3298,7 +3298,7 @@
   "region": "dolenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:21:57.423Z"
+  "scrapedAt": "2026-12-07T14:00:35.103Z"
  },
  {
   "id": "rd-crnomelj/ribnik-veliki-nerajc",
@@ -3404,6 +3404,6 @@
   "region": "dolenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:23:35.831Z"
+  "scrapedAt": "2026-12-07T14:02:13.513Z"
  }
 ]

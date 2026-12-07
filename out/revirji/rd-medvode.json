@@ -94,7 +94,7 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:23:28.627Z"
+  "scrapedAt": "2026-12-07T14:02:06.316Z"
  },
  {
   "id": "rd-medvode/reka-sava-verje-tacen",
@@ -202,7 +202,7 @@
   "gauge": null,
   "quality": "partial",
   "qualityNotes": [
-   "odsek zavrnjen (143 km)",
+   "odsek zavrnjen (137 km)",
    "samo ena meja: kraj Verje (most)"
   ],
   "geometry": {
@@ -245,7 +245,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:24:55.073Z"
+  "scrapedAt": "2026-12-07T14:03:32.758Z"
  },
  {
   "id": "rd-medvode/reka-sora-goricane-izliv-v-savo",
@@ -430,6 +430,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:26:07.071Z"
+  "scrapedAt": "2026-12-07T14:04:44.775Z"
  }
 ]

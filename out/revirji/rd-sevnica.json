@@ -244,7 +244,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:11:07.052Z"
+  "scrapedAt": "2026-12-07T13:49:44.584Z"
  },
  {
   "id": "rd-sevnica/hinja",
@@ -699,7 +699,7 @@
   "region": "posavje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:15:02.162Z"
+  "scrapedAt": "2026-12-07T13:53:39.835Z"
  },
  {
   "id": "rd-sevnica/mirna-izliv",
@@ -850,7 +850,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:17:47.782Z"
+  "scrapedAt": "2026-12-07T13:56:25.445Z"
  },
  {
   "id": "rd-sevnica/mirna-r-2",
@@ -939,7 +939,7 @@
   "region": "posavje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:17:50.218Z"
+  "scrapedAt": "2026-12-07T13:56:27.860Z"
  },
  {
   "id": "rd-sevnica/mirna-r-3",
@@ -1349,7 +1349,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:17:52.628Z"
+  "scrapedAt": "2026-12-07T13:56:30.282Z"
  },
  {
   "id": "rd-sevnica/mirna-r-8",
@@ -2061,7 +2061,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:17:55.006Z"
+  "scrapedAt": "2026-12-07T13:56:32.665Z"
  },
  {
   "id": "rd-sevnica/ribnik-bruna-vas",
@@ -2181,7 +2181,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:21:31.016Z"
+  "scrapedAt": "2026-12-07T14:00:08.696Z"
  },
  {
   "id": "rd-sevnica/ribnik-gustav-krmelj",
@@ -2253,7 +2253,7 @@
   "region": "posavje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:21:50.224Z"
+  "scrapedAt": "2026-12-07T14:00:27.889Z"
  },
  {
   "id": "rd-sevnica/ribnik-krmelj-r-12",
@@ -2390,7 +2390,7 @@
   "region": "posavje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:22:04.627Z"
+  "scrapedAt": "2026-12-07T14:00:42.299Z"
  },
  {
   "id": "rd-sevnica/ribnik-loke-r-10",
@@ -2479,7 +2479,7 @@
   "region": "posavje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:22:11.816Z"
+  "scrapedAt": "2026-12-07T14:00:49.507Z"
  },
  {
   "id": "rd-sevnica/ribnik-mirna",
@@ -2603,7 +2603,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:22:19.019Z"
+  "scrapedAt": "2026-12-07T14:00:56.701Z"
  },
  {
   "id": "rd-sevnica/ribnik-sevnica-r-11",
@@ -2743,7 +2743,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:23:14.231Z"
+  "scrapedAt": "2026-12-07T14:01:51.912Z"
  },
  {
   "id": "rd-sevnica/ribnik-strit",
@@ -2878,7 +2878,7 @@
   "region": "posavje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:23:31.029Z"
+  "scrapedAt": "2026-12-07T14:02:08.699Z"
  },
  {
   "id": "rd-sevnica/ribniki-prelesje-r-14",
@@ -2995,7 +2995,7 @@
   "region": "dolenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:23:59.836Z"
+  "scrapedAt": "2026-12-07T14:02:37.536Z"
  },
  {
   "id": "rd-sevnica/sava-18",
@@ -3371,6 +3371,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:24:35.837Z"
+  "scrapedAt": "2026-12-07T14:03:13.533Z"
  }
 ]

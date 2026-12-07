@@ -209,7 +209,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:11:28.531Z"
+  "scrapedAt": "2026-12-07T13:50:06.190Z"
  },
  {
   "id": "rd-brezice/gramoznica-borst",
@@ -352,7 +352,7 @@
   "region": "posavje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:13:18.962Z"
+  "scrapedAt": "2026-12-07T13:51:56.609Z"
  },
  {
   "id": "rd-brezice/krka-6",
@@ -812,7 +812,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:16:40.595Z"
+  "scrapedAt": "2026-12-07T13:55:18.248Z"
  },
  {
   "id": "rd-brezice/mrtvica-cola",
@@ -885,14 +885,14 @@
   ],
   "geometry": null,
   "center": [
-   45.86183,
+   45.87308,
    15.65541
   ],
   "lengthKm": null,
   "region": "posavje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:18:16.587Z"
+  "scrapedAt": "2026-12-07T13:56:54.261Z"
  },
  {
   "id": "rd-brezice/mrtvica-topla-struga",
@@ -965,14 +965,14 @@
   ],
   "geometry": null,
   "center": [
-   45.86183,
+   45.87308,
    15.65541
   ],
   "lengthKm": null,
   "region": "posavje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:18:33.385Z"
+  "scrapedAt": "2026-12-07T13:57:11.027Z"
  },
  {
   "id": "rd-brezice/pirosica-susica",
@@ -1649,7 +1649,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:19:28.598Z"
+  "scrapedAt": "2026-12-07T13:58:06.261Z"
  },
  {
   "id": "rd-brezice/ribnik-mokrice",
@@ -1724,14 +1724,14 @@
   ],
   "geometry": null,
   "center": [
-   45.86183,
+   45.87308,
    15.65541
   ],
   "lengthKm": null,
   "region": "posavje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:22:21.421Z"
+  "scrapedAt": "2026-12-07T14:00:59.105Z"
  },
  {
   "id": "rd-brezice/ribnik-opekarna",
@@ -1800,14 +1800,14 @@
   ],
   "geometry": null,
   "center": [
-   45.86183,
+   45.87308,
    15.65541
   ],
   "lengthKm": null,
   "region": "posavje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:22:31.024Z"
+  "scrapedAt": "2026-12-07T14:01:08.699Z"
  },
  {
   "id": "rd-brezice/ribnik-prilipe-1",
@@ -1977,7 +1977,7 @@
   "region": "posavje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:22:50.227Z"
+  "scrapedAt": "2026-12-07T14:01:27.897Z"
  },
  {
   "id": "rd-brezice/sava-tekmovalna-trasa",
@@ -2308,7 +2308,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:24:40.640Z"
+  "scrapedAt": "2026-12-07T14:03:18.348Z"
  },
  {
   "id": "rd-brezice/sava-21",
@@ -2565,120 +2565,20 @@
      45.84921
     ],
     [
-     15.71021,
-     45.84506
-    ],
-    [
-     15.7111,
-     45.84384
+     15.70943,
+     45.84647
     ],
     [
      15.71204,
      45.8429
-    ],
-    [
-     15.71265,
-     45.84255
-    ],
-    [
-     15.71536,
-     45.84166
-    ],
-    [
-     15.71725,
-     45.84133
-    ],
-    [
-     15.7188,
-     45.84123
-    ],
-    [
-     15.72034,
-     45.84135
-    ],
-    [
-     15.72496,
-     45.84303
-    ],
-    [
-     15.72632,
-     45.84332
-    ],
-    [
-     15.72818,
-     45.84345
-    ],
-    [
-     15.73288,
-     45.84316
-    ],
-    [
-     15.73475,
-     45.84324
-    ],
-    [
-     15.73732,
-     45.84383
-    ],
-    [
-     15.74117,
-     45.84534
-    ],
-    [
-     15.74319,
-     45.84583
-    ],
-    [
-     15.74622,
-     45.84605
-    ],
-    [
-     15.74839,
-     45.84594
-    ],
-    [
-     15.75206,
-     45.84508
-    ],
-    [
-     15.75399,
-     45.84438
-    ],
-    [
-     15.75527,
-     45.84377
-    ],
-    [
-     15.76662,
-     45.83647
-    ],
-    [
-     15.7697,
-     45.83498
-    ],
-    [
-     15.77104,
-     45.83449
-    ],
-    [
-     15.77262,
-     45.83419
-    ],
-    [
-     15.77473,
-     45.83404
-    ],
-    [
-     15.77797,
-     45.83408
     ]
    ]
   },
   "center": [
-   45.86183,
-   15.68907
+   45.87308,
+   15.65755
   ],
-  "lengthKm": 17.1,
+  "lengthKm": 11.4,
   "region": "posavje",
   "parking": [
    {
@@ -2701,7 +2601,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:24:43.060Z"
+  "scrapedAt": "2026-12-07T14:03:20.751Z"
  },
  {
   "id": "rd-brezice/sava-trofejni-revir",
@@ -2791,7 +2691,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:24:45.434Z"
+  "scrapedAt": "2026-12-07T14:03:23.123Z"
  },
  {
   "id": "rd-brezice/sotla-2",
@@ -3236,6 +3136,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:26:11.848Z"
+  "scrapedAt": "2026-12-07T14:04:49.548Z"
  }
 ]

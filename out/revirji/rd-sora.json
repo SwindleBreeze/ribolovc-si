@@ -120,7 +120,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:19:45.548Z"
+  "scrapedAt": "2026-12-07T13:58:23.127Z"
  },
  {
   "id": "rd-sora/ribnik-retece",
@@ -252,7 +252,7 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:23:04.631Z"
+  "scrapedAt": "2026-12-07T14:01:42.294Z"
  },
  {
   "id": "rd-sora/selska-sora-4",
@@ -408,7 +408,7 @@
   "region": "gorenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:25:38.270Z"
+  "scrapedAt": "2026-12-07T14:04:15.956Z"
  },
  {
   "id": "rd-sora/sora-1",
@@ -513,6 +513,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:26:04.669Z"
+  "scrapedAt": "2026-12-07T14:04:42.363Z"
  }
 ]

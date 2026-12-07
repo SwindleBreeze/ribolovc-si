@@ -369,7 +369,7 @@
   "region": "notranjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:15:33.377Z"
+  "scrapedAt": "2026-12-07T13:54:11.034Z"
  },
  {
   "id": "rd-ilirska-bistrica/jezero-mola",
@@ -1342,7 +1342,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:15:35.773Z"
+  "scrapedAt": "2026-12-07T13:54:13.450Z"
  },
  {
   "id": "rd-ilirska-bistrica/reka-reka-od-zabic-do-skocjanske-jame",
@@ -2186,6 +2186,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:21:14.236Z"
+  "scrapedAt": "2026-12-07T13:59:51.912Z"
  }
 ]

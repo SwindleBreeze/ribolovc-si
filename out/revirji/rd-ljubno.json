@@ -44,7 +44,7 @@
   "region": "gorenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:28:31.072Z"
+  "scrapedAt": "2026-12-07T14:07:08.745Z"
  },
  {
   "id": "rd-ljubno/ribnik-pri-domu-rd",
@@ -104,7 +104,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:29:04.699Z"
+  "scrapedAt": "2026-12-07T14:07:42.360Z"
  },
  {
   "id": "rd-ljubno/savinja-1",
@@ -156,7 +156,7 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:29:26.268Z"
+  "scrapedAt": "2026-12-07T14:08:03.959Z"
  },
  {
   "id": "rd-ljubno/savinja-2",
@@ -202,7 +202,7 @@
   "region": "gorenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:29:28.670Z"
+  "scrapedAt": "2026-12-07T14:08:06.326Z"
  },
  {
   "id": "rd-ljubno/savinja-3",
@@ -248,6 +248,6 @@
   "region": "gorenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-11-23T13:29:31.060Z"
+  "scrapedAt": "2026-12-07T14:08:08.754Z"
  }
 ]
