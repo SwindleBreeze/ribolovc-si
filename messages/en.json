@@ -438,7 +438,10 @@
     "wind": "Wind",
     "rain": "Rain",
     "linkText": "{name} – fishing forecast and permits",
-    "frameTitle": "Fishing forecast: {name}"
+    "frameTitle": "Fishing forecast: {name}",
+    "water": "Water",
+    "heat": "Warm water stresses trout and grayling – keep fights short and release fish in the water.",
+    "flood": "The water is above the first flood-warning level – take care near the river."
   },
   "clubs": {
     "title": "A forecast box for your club website",
@@ -462,6 +465,8 @@
     "keepLink": "Below the box is a link to the section’s full forecast – keep it so visitors can find permits and details.",
     "free": "Free for every fishing club and society.",
     "link": "Put this forecast on your website",
-    "nav": "For fishing clubs"
+    "nav": "For fishing clubs",
+    "showScore": "Show a fishing score for each day",
+    "showScoreHint": "Without the score, the box leads with water temperature, flow and weather."
   }
 }

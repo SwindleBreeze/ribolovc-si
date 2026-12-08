@@ -438,7 +438,10 @@
     "wind": "Vento",
     "rain": "Pioggia",
     "linkText": "{name} – previsioni di pesca e permessi",
-    "frameTitle": "Previsioni di pesca: {name}"
+    "frameTitle": "Previsioni di pesca: {name}",
+    "water": "Acqua",
+    "heat": "Acqua calda: trote e temoli soffrono – combattimenti brevi e rilascio in acqua.",
+    "flood": "L’acqua supera la prima soglia di allerta – prudenza vicino al fiume."
   },
   "clubs": {
     "title": "Le previsioni della vostra riserva sul vostro sito",
@@ -462,6 +465,8 @@
     "keepLink": "Sotto il riquadro c’è un link alle previsioni complete – lasciatelo, così i visitatori trovano permessi e dettagli.",
     "free": "Gratuito per tutte le società di pesca.",
     "link": "Inserite queste previsioni sul vostro sito",
-    "nav": "Per le società di pesca"
+    "nav": "Per le società di pesca",
+    "showScore": "Mostra un voto di pesca per ogni giorno",
+    "showScoreHint": "Senza voto, il riquadro mette in primo piano temperatura dell’acqua, portata e meteo."
   }
 }

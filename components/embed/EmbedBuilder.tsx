@@ -33,6 +33,7 @@ export function EmbedBuilder({
   const [revirId, setRevirId] = useState(start?.sections.find((s) => s.id === wanted)?.id ?? start?.sections[0]?.id ?? '');
   const [lang, setLang] = useState(locale);
   const [theme, setTheme] = useState<EmbedTheme>('auto');
+  const [showScore, setShowScore] = useState(false);
   const [copyState, setCopyState] = useState<'idle' | 'copied' | 'failed'>('idle');
 
   const club = clubs.find((c) => c.name === clubName) ?? clubs[0];
@@ -46,11 +47,12 @@ export function EmbedBuilder({
             lang,
             id: section.id,
             theme,
+            showScore,
             frameTitle: frameTitles[lang].replace('{name}', name),
             linkText: linkTexts[lang].replace('{name}', name),
           })
         : '',
-    [section, siteUrl, lang, theme, frameTitles, linkTexts, name],
+    [section, siteUrl, lang, theme, showScore, frameTitles, linkTexts, name],
   );
 
   if (!club || !section) return null;
@@ -117,6 +119,14 @@ export function EmbedBuilder({
           </label>
         </div>
 
+        <label className="flex items-start gap-2.5 text-[15px]">
+          <input type="checkbox" checked={showScore} onChange={(e) => setShowScore(e.target.checked)} className="mt-1 h-4 w-4 accent-[var(--brand)]" data-testid="builder-score" />
+          <span>
+            {t('showScore')}
+            <span className="block text-[13px] text-muted">{t('showScoreHint')}</span>
+          </span>
+        </label>
+
         <div className="mt-2">
           <div className="mb-1 flex items-end justify-between gap-3">
             <span className="label">{t('code')}</span>
@@ -143,8 +153,8 @@ export function EmbedBuilder({
         <p className="label mb-2">{t('preview')}</p>
         <div className={`border border-dashed border-rule p-4 ${theme === 'dark' ? 'bg-[#2a2f2d]' : theme === 'light' ? 'bg-white' : 'bg-raised'}`}>
           <iframe
-            key={`${section.id}-${lang}-${theme}`}
-            src={embedSrc('', lang, section.id, theme)}
+            key={`${section.id}-${lang}-${theme}-${showScore}`}
+            src={embedSrc('', lang, section.id, theme, showScore)}
             title={frameTitles[lang].replace('{name}', name)}
             width="100%"
             height={EMBED_HEIGHT}

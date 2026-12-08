@@ -438,7 +438,10 @@
     "wind": "Wind",
     "rain": "Regen",
     "linkText": "{name} – Angelvorhersage und Lizenzen",
-    "frameTitle": "Angelvorhersage: {name}"
+    "frameTitle": "Angelvorhersage: {name}",
+    "water": "Wasser",
+    "heat": "Warmes Wasser stresst Forelle und Äsche – kurz drillen und im Wasser zurücksetzen.",
+    "flood": "Das Wasser liegt über der ersten Hochwasser-Warnstufe – am Ufer vorsichtig sein."
   },
   "clubs": {
     "title": "Vorhersage für Ihr Revier auf Ihrer Website",
@@ -462,6 +465,8 @@
     "keepLink": "Unter dem Kasten steht ein Link zur ganzen Vorhersage – bitte lassen Sie ihn stehen, damit Besucher Lizenzen und Details finden.",
     "free": "Kostenlos für alle Angelvereine.",
     "link": "Diese Vorhersage auf Ihrer Website einbinden",
-    "nav": "Für Angelvereine"
+    "nav": "Für Angelvereine",
+    "showScore": "Angelbewertung für jeden Tag zeigen",
+    "showScoreHint": "Ohne Bewertung stehen Wassertemperatur, Abfluss und Wetter im Vordergrund."
   }
 }

@@ -203,3 +203,19 @@ test('the forecast box for clubs renders inside other sites and the builder make
   await expect(code).toHaveValue(/<iframe src="[^"]+\/embed\/sl\/revirji\/rd-tolmin\/ucja"/);
   await expect(code).toHaveValue(/<a href="[^"]+\/sl\/revirji\/rd-tolmin\/ucja">Učja – napoved za ribolov in dovolilnice<\/a>/);
 });
+
+test('the club box leads with water and shows the day score only when asked', async ({ page }) => {
+  await page.goto('/embed/sl/revirji/rd-tolmin/soca-5');
+  await expect(page.getByTestId('embed-water')).toContainText('9,8 °C');
+  await expect(page.getByTestId('embed-days').locator('li')).toHaveCount(4);
+  await expect(page.getByTestId('embed-score')).toHaveCount(0);
+  await expect(page.getByTestId('embed-notice')).toHaveCount(0);
+
+  await page.goto('/embed/sl/revirji/rd-tolmin/soca-5?score=1');
+  await expect(page.getByTestId('embed-score')).toHaveCount(4);
+
+  await page.goto('/sl/za-druzine?revir=rd-tolmin/soca-5');
+  await expect(page.getByTestId('builder-code')).not.toHaveValue(/score=1/);
+  await page.getByTestId('builder-score').check();
+  await expect(page.getByTestId('builder-code')).toHaveValue(/\/embed\/sl\/revirji\/rd-tolmin\/soca-5\?score=1"/);
+});

@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Locale } from '@/i18n/routing';
-import { getRevir } from '@/lib/content';
+import { getAllSpecies, getRevir } from '@/lib/content';
 import { revirTitle } from '@/lib/places';
 import { site } from '@/lib/site';
 import { EmbedForecast } from '@/components/embed/EmbedForecast';
@@ -30,5 +30,7 @@ export default async function EmbedRevir({ params }: { params: Promise<Params> }
   if (!r || !r.center) notFound();
   const { name, sub } = revirTitle(r, locale);
   const href = `${site.url}/${locale}/revirji/${r.id}?utm_source=embed&utm_medium=widget&utm_campaign=${encodeURIComponent(r.clubSlug)}`;
-  return <EmbedForecast revirId={r.id} name={name} sub={sub} club={r.club.name} href={href} />;
+  const salmonids = new Set(getAllSpecies().filter((s) => s.group === 'salmonid').map((s) => s.slug));
+  const salmonid = r.waterType === 'river' && r.species.some((s) => salmonids.has(s));
+  return <EmbedForecast revirId={r.id} name={name} sub={sub} club={r.club.name} href={href} salmonid={salmonid} />;
 }

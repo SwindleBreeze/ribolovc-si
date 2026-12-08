@@ -438,7 +438,10 @@
     "wind": "Veter",
     "rain": "Padavine",
     "linkText": "{name} – napoved za ribolov in dovolilnice",
-    "frameTitle": "Napoved za ribolov: {name}"
+    "frameTitle": "Napoved za ribolov: {name}",
+    "water": "Voda",
+    "heat": "Topla voda: postrvi in lipani trpijo – ribo utrudite hitro in jo izpustite v vodi.",
+    "flood": "Voda je nad prvo opozorilno mejo – ob vodi bodite previdni."
   },
   "clubs": {
     "title": "Napoved za vaš revir na vaši strani",
@@ -462,6 +465,8 @@
     "keepLink": "Pod okvirčkom je povezava na celotno napoved revirja – pustite jo, da obiskovalci najdejo dovolilnice in podrobnosti.",
     "free": "Brezplačno za vse ribiške družine in društva.",
     "link": "Vgradite to napoved na svojo stran",
-    "nav": "Za ribiške družine"
+    "nav": "Za ribiške družine",
+    "showScore": "Prikaži oceno ribolova za vsak dan",
+    "showScoreHint": "Brez ocene okvirček v ospredje postavi temperaturo vode, pretok in vreme."
   }
 }

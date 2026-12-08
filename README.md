@@ -65,7 +65,7 @@ The **Support** button in the header, the `/podpri` page and the call to action 
 
 `/<locale>/za-druzine` lets a club pick its section, language and colours (light, dark, or following the visitor's device), preview the box and copy a snippet for its website:
 
-- **The box** is `/embed/<locale>/revirji/<club>/<section>`. It shows the 4-day forecast with daily scores, temperatures, wind, rain and the nearest gauge's water level, and links to the full section page. It is a bare page (no site header), allowed inside any site (`frame-ancestors *`), kept out of search results (`noindex`), and cached for a day.
+- **The box** is `/embed/<locale>/revirji/<club>/<section>`. It leads with the water from the nearest ARSO gauge (temperature, flow class, m³/s or level), then the weather for 4 days, and links to the full section page. Trout and grayling rivers get a notice from 18 °C water, and any gauge past its first flood-warning threshold gets a high-water notice. The daily fishing score shows only with `?score=1` (a checkbox in the builder, off by default), so a "poor" day doesn't greet permit buyers on a club's own page. It is a bare page (no site header), allowed inside any site (`frame-ancestors *`), kept out of search results (`noindex`), and cached for a day.
 - **The snippet** is the iframe plus a plain text link to the section page under it. Links inside an iframe don't count as links from the club's site, so that line is what turns each embed into a real backlink.
 - Every section page links to the builder with that section preselected ("Vgradite to napoved na svojo stran"), and the footer links to it as "Za ribiške družine".
 
