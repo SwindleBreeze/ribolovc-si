@@ -15,7 +15,8 @@ describe('buildConditions', () => {
     forecast,
     marine: null,
     water: pickStation(stations, { coords: [46.181, 13.728], water: 'Soča' }),
-    tempRange: [6, 14],
+    // The fixture gauge is a real December reading (Soča, 4.7 °C, low flow).
+    tempRange: [3, 10],
     today: '2026-06-10',
     generatedAt: '2026-06-10T05:00:00Z',
   });
@@ -32,9 +33,10 @@ describe('buildConditions', () => {
   });
 
   it('uses the gauging station only for today', () => {
-    expect(river.water).toMatchObject({ code: '8060', flowLevel: 'normal', waterTemp: 9.8 });
-    expect(river.days[0].factors.map((f) => f.key)).toContain('water-temp-ideal');
+    expect(river.water).toMatchObject({ code: '8080', flowLevel: 'low', waterTemp: 4.7 });
+    expect(river.days[0].factors.map((f) => f.key)).toEqual(expect.arrayContaining(['water-temp-ideal', 'low-water']));
     expect(river.days[1].factors.map((f) => f.key)).not.toContain('water-temp-ideal');
+    expect(river.days[1].factors.map((f) => f.key)).not.toContain('low-water');
   });
 
   it('adds wave and sea temperature data for sea spots', () => {
