@@ -9,6 +9,15 @@ const nextConfig: NextConfig = {
   outputFileTracingIncludes: {
     '/api/conditions': ['./content/**/*'],
   },
+  async headers() {
+    return [
+      {
+        // The forecast box is meant to be shown inside other websites.
+        source: '/embed/:path*',
+        headers: [{ key: 'Content-Security-Policy', value: 'frame-ancestors *' }],
+      },
+    ];
+  },
 };
 
 export default withNextIntl(nextConfig);

@@ -187,3 +187,19 @@ test('sitemap lists every section in every language', async ({ request }) => {
   expect(xml).toContain('hreflang="x-default"');
   expect((xml.match(/<url>/g) ?? []).length).toBeGreaterThan(2000);
 });
+
+test('the forecast box for clubs renders inside other sites and the builder makes its code', async ({ page, request }) => {
+  const res = await request.get('/embed/sl/revirji/rd-tolmin/ucja?theme=dark');
+  expect(res.headers()['content-security-policy']).toBe('frame-ancestors *');
+  await page.goto('/embed/sl/revirji/rd-tolmin/ucja?theme=dark');
+  await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark');
+  await expect(page.getByTestId('embed-days').locator('li')).toHaveCount(4);
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
+
+  await page.goto('/sl/revirji/rd-tolmin/ucja');
+  await page.getByTestId('embed-link').click();
+  await expect(page).toHaveURL(/\/sl\/za-druzine\?revir=rd-tolmin%2Fucja/);
+  const code = page.getByTestId('builder-code');
+  await expect(code).toHaveValue(/<iframe src="[^"]+\/embed\/sl\/revirji\/rd-tolmin\/ucja"/);
+  await expect(code).toHaveValue(/<a href="[^"]+\/sl\/revirji\/rd-tolmin\/ucja">Učja – napoved za ribolov in dovolilnice<\/a>/);
+});

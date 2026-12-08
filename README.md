@@ -61,6 +61,14 @@ Cloudflare Pages or any Node host also works: run `npm run build && npm start`.
 
 The **Support** button in the header, the `/podpri` page and the call to action under each spot then link to it. Donation income may be taxable, so check with a Slovenian accountant (FURS) once it becomes regular.
 
+## Forecast box for fishing clubs
+
+`/<locale>/za-druzine` lets a club pick its section, language and colours (light, dark, or following the visitor's device), preview the box and copy a snippet for its website:
+
+- **The box** is `/embed/<locale>/revirji/<club>/<section>`. It shows the 4-day forecast with daily scores, temperatures, wind, rain and the nearest gauge's water level, and links to the full section page. It is a bare page (no site header), allowed inside any site (`frame-ancestors *`), kept out of search results (`noindex`), and cached for a day.
+- **The snippet** is the iframe plus a plain text link to the section page under it. Links inside an iframe don't count as links from the club's site, so that line is what turns each embed into a real backlink.
+- Every section page links to the builder with that section preselected ("Vgradite to napoved na svojo stran"), and the footer links to it as "Za ribiške družine".
+
 ## Search engines (SEO)
 
 Built in, nothing to run:
@@ -69,7 +77,7 @@ Built in, nothing to run:
 - **Language links**: every page has a canonical URL and hreflang links to its other languages; Slovenian is the default (x-default).
 - **Titles and descriptions** written for search, e.g. "Učja – ribolov, dovolilnice in napoved". Section pages get their description from a short summary generated from our own data (`lib/revir-summary.ts`): water, club, region, fish, best months, methods, permit price, parking. The same text is shown on the page under "Na kratko".
 - **Structured data** (JSON-LD): BreadcrumbList on detail pages, TouristAttraction with coordinates for sections and spots, Article for species and guides, WebSite on the home page.
-- **Share images** generated per page (`opengraph-image.tsx`): a section's stretch of river or its lake drawn on a map panel, the species' fish drawing, or the guide title. Fonts are in `assets/fonts` (SIL Open Font License).
+- **Share images** generated per page (`opengraph-image.tsx`): sections and spots on a real OpenStreetMap map with their stretch or lake outline drawn on top, the species' fish drawing, or the guide title. Rendered images are cached for a week, so map tiles are fetched once per image (OSM tile policy). Fonts are in `assets/fonts` (SIL Open Font License).
 
 After buying the domain:
 

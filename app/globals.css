@@ -42,8 +42,9 @@
   color-scheme: light;
 }
 
+/* Night palette: follows the system unless a page (e.g. an embed) sets data-theme. */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme='light']) {
     --paper: #121816;
     --paper-2: #161d1b;
     --panel: #172020;
@@ -67,6 +68,31 @@
     --poor: #f08a78;
     color-scheme: dark;
   }
+}
+
+:root[data-theme='dark'] {
+  --paper: #121816;
+  --paper-2: #161d1b;
+  --panel: #172020;
+  --raised: #1c2624;
+  --land: #1a2220;
+  --ink: #ece7dc;
+  --ink-2: #cfc9bc;
+  --muted: #a9b0aa;
+  --rule: #33403c;
+  --rule-2: #26302d;
+  --field: #46534f;
+  --contour: #24302c;
+  --brand: #5fc3ae;
+  --brand-ink: #8ad8c6;
+  --accent: #f07a45;
+  --accent-ink: #f39a6e;
+  --river: #6fb0cc;
+  --water: #2d5563;
+  --good: #5bd48a;
+  --fair: #e5b947;
+  --poor: #f08a78;
+  color-scheme: dark;
 }
 
 @theme inline {

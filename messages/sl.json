@@ -429,5 +429,39 @@
     "revir": "Revir",
     "guide": "Vodič",
     "spot": "Lokacija"
+  },
+  "embed": {
+    "title": "Napoved za ribolov",
+    "open": "Celotna napoved in dovolilnice",
+    "loading": "Nalagam napoved …",
+    "error": "Napoved trenutno ni na voljo.",
+    "wind": "Veter",
+    "rain": "Padavine",
+    "linkText": "{name} – napoved za ribolov in dovolilnice",
+    "frameTitle": "Napoved za ribolov: {name}"
+  },
+  "clubs": {
+    "title": "Napoved za vaš revir na vaši strani",
+    "lede": "Brezplačen okvirček s 4-dnevno napovedjo za ribolov, vodostajem in oceno dneva. Vstavite ga na spletno stran ribiške družine – osvežuje se sam, brez oglasov, piškotkov in sledenja.",
+    "club": "Ribiška družina",
+    "section": "Revir",
+    "language": "Jezik",
+    "theme": "Barve",
+    "themeAuto": "Po napravi obiskovalca",
+    "themeLight": "Svetle",
+    "themeDark": "Temne",
+    "preview": "Predogled",
+    "code": "Koda za vstavljanje",
+    "copy": "Kopiraj kodo",
+    "copied": "Kopirano",
+    "copyFailed": "Označite kodo in jo kopirajte ročno.",
+    "howTo": "Kako ga vstavite",
+    "stepWordpress": "WordPress: dodajte blok »HTML po meri« in vanj prilepite kodo.",
+    "stepBuilders": "Wix, Squarespace, Jimdo, Google Sites: element »Embed« ali »HTML«.",
+    "stepOther": "Drugje: kodo prilepite v HTML strani, kjer naj se okvirček prikaže.",
+    "keepLink": "Pod okvirčkom je povezava na celotno napoved revirja – pustite jo, da obiskovalci najdejo dovolilnice in podrobnosti.",
+    "free": "Brezplačno za vse ribiške družine in društva.",
+    "link": "Vgradite to napoved na svojo stran",
+    "nav": "Za ribiške družine"
   }
 }

@@ -429,5 +429,39 @@
     "revir": "Angelrevier",
     "guide": "Anleitung",
     "spot": "Angelplatz"
+  },
+  "embed": {
+    "title": "Angelvorhersage",
+    "open": "Ganze Vorhersage und Lizenzen",
+    "loading": "Vorhersage wird geladen …",
+    "error": "Die Vorhersage ist gerade nicht verfügbar.",
+    "wind": "Wind",
+    "rain": "Regen",
+    "linkText": "{name} – Angelvorhersage und Lizenzen",
+    "frameTitle": "Angelvorhersage: {name}"
+  },
+  "clubs": {
+    "title": "Vorhersage für Ihr Revier auf Ihrer Website",
+    "lede": "Ein kostenloser Kasten mit 4-Tage-Angelvorhersage, Pegel und Tagesbewertung für die Website Ihres Vereins – aktualisiert sich selbst, ohne Werbung, Cookies oder Tracking.",
+    "club": "Verein",
+    "section": "Revier",
+    "language": "Sprache",
+    "theme": "Farben",
+    "themeAuto": "Wie das Gerät des Besuchers",
+    "themeLight": "Hell",
+    "themeDark": "Dunkel",
+    "preview": "Vorschau",
+    "code": "Einbettungscode",
+    "copy": "Code kopieren",
+    "copied": "Kopiert",
+    "copyFailed": "Code markieren und von Hand kopieren.",
+    "howTo": "So fügen Sie ihn ein",
+    "stepWordpress": "WordPress: einen Block „Individuelles HTML“ hinzufügen und den Code einfügen.",
+    "stepBuilders": "Wix, Squarespace, Jimdo, Google Sites: Element „Einbetten“ bzw. „HTML“.",
+    "stepOther": "Sonst: den Code an der gewünschten Stelle in das HTML der Seite einfügen.",
+    "keepLink": "Unter dem Kasten steht ein Link zur ganzen Vorhersage – bitte lassen Sie ihn stehen, damit Besucher Lizenzen und Details finden.",
+    "free": "Kostenlos für alle Angelvereine.",
+    "link": "Diese Vorhersage auf Ihrer Website einbinden",
+    "nav": "Für Angelvereine"
   }
 }

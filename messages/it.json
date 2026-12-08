@@ -429,5 +429,39 @@
     "revir": "Riserva di pesca",
     "guide": "Guida",
     "spot": "Spot di pesca"
+  },
+  "embed": {
+    "title": "Previsioni di pesca",
+    "open": "Previsioni complete e permessi",
+    "loading": "Caricamento previsioni …",
+    "error": "Le previsioni non sono disponibili al momento.",
+    "wind": "Vento",
+    "rain": "Pioggia",
+    "linkText": "{name} – previsioni di pesca e permessi",
+    "frameTitle": "Previsioni di pesca: {name}"
+  },
+  "clubs": {
+    "title": "Le previsioni della vostra riserva sul vostro sito",
+    "lede": "Un riquadro gratuito con le previsioni di pesca a 4 giorni, il livello dell’acqua e il voto del giorno per il sito della vostra società – si aggiorna da solo, senza pubblicità, cookie o tracciamento.",
+    "club": "Società",
+    "section": "Riserva",
+    "language": "Lingua",
+    "theme": "Colori",
+    "themeAuto": "Come il dispositivo del visitatore",
+    "themeLight": "Chiari",
+    "themeDark": "Scuri",
+    "preview": "Anteprima",
+    "code": "Codice da incorporare",
+    "copy": "Copia codice",
+    "copied": "Copiato",
+    "copyFailed": "Selezionate il codice e copiatelo a mano.",
+    "howTo": "Come inserirlo",
+    "stepWordpress": "WordPress: aggiungete un blocco “HTML personalizzato” e incollate il codice.",
+    "stepBuilders": "Wix, Squarespace, Jimdo, Google Sites: elemento “Incorpora” o “HTML”.",
+    "stepOther": "Altrove: incollate il codice nell’HTML della pagina dove deve comparire.",
+    "keepLink": "Sotto il riquadro c’è un link alle previsioni complete – lasciatelo, così i visitatori trovano permessi e dettagli.",
+    "free": "Gratuito per tutte le società di pesca.",
+    "link": "Inserite queste previsioni sul vostro sito",
+    "nav": "Per le società di pesca"
   }
 }

@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: '/species', priority: 0.8 },
     { path: '/guides', priority: 0.8 },
     { path: '/lure-finder', priority: 0.7 },
+    { path: '/za-druzine', priority: 0.4 },
     { path: '/podpri', priority: 0.3 },
     { path: '/about', priority: 0.3 },
     ...getRevirji().map((r) => ({ path: `/revirji/${r.id}`, lastModified: r.scrapedAt.slice(0, 10), priority: 0.8 })),

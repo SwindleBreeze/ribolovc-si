@@ -429,5 +429,39 @@
     "revir": "Fishing section",
     "guide": "Guide",
     "spot": "Fishing spot"
+  },
+  "embed": {
+    "title": "Fishing forecast",
+    "open": "Full forecast and permits",
+    "loading": "Loading forecast …",
+    "error": "The forecast is not available right now.",
+    "wind": "Wind",
+    "rain": "Rain",
+    "linkText": "{name} – fishing forecast and permits",
+    "frameTitle": "Fishing forecast: {name}"
+  },
+  "clubs": {
+    "title": "A forecast box for your club website",
+    "lede": "A free box with the 4-day fishing forecast, water level and a daily score. Put it on your fishing club’s website – it updates itself, with no ads, cookies or tracking.",
+    "club": "Club",
+    "section": "Section",
+    "language": "Language",
+    "theme": "Colours",
+    "themeAuto": "Follow the visitor’s device",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "preview": "Preview",
+    "code": "Embed code",
+    "copy": "Copy code",
+    "copied": "Copied",
+    "copyFailed": "Select the code and copy it by hand.",
+    "howTo": "How to add it",
+    "stepWordpress": "WordPress: add a “Custom HTML” block and paste the code into it.",
+    "stepBuilders": "Wix, Squarespace, Jimdo, Google Sites: use the “Embed” or “HTML” element.",
+    "stepOther": "Anywhere else: paste the code into the page HTML where the box should appear.",
+    "keepLink": "Below the box is a link to the section’s full forecast – keep it so visitors can find permits and details.",
+    "free": "Free for every fishing club and society.",
+    "link": "Put this forecast on your website",
+    "nav": "For fishing clubs"
   }
 }

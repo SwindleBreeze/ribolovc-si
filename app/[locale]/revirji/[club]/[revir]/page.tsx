@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { ArrowUpRight, FileText } from 'lucide-react';
+import { Link } from '@/i18n/navigation';
 import { routing, type Locale } from '@/i18n/routing';
 import { getAllSpecies, getGuide, getLures, getPhotos, getRevir, getRevirji, type Guide } from '@/lib/content';
 import { getPlaces, revirTitle } from '@/lib/places';
@@ -230,6 +231,11 @@ export default async function RevirPage({ params }: { params: Promise<Params> })
               {t('photos.add')}
             </a>
           </p>
+          {r.center && (
+            <Link href={{ pathname: '/za-druzine', query: { revir: r.id } }} className="-mt-4 text-[13px]" data-testid="embed-link">
+              {t('clubs.link')}
+            </Link>
+          )}
         </aside>
       </div>
     </article>

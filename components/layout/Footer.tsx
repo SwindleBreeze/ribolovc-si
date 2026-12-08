@@ -20,6 +20,7 @@ export async function Footer() {
         </nav>
         <div className="flex flex-col gap-1.5">
           <Link href="/about" className="text-ink">{t('nav.about')}</Link>
+          <Link href="/za-druzine" className="text-ink">{t('clubs.nav')}</Link>
           <Link href="/podpri" className="text-ink">{t('nav.support')}</Link>
           <a href={site.repoUrl} className="text-ink" rel="noopener">GitHub</a>
         </div>
