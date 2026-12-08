@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { ArrowUpRight } from 'lucide-react';
 import type { Locale } from '@/i18n/routing';
@@ -8,7 +9,8 @@ import { PageHeader } from '@/components/ui/PageHeader';
 export async function generateMetadata({ params }: { params: Promise<{ locale: Locale }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'support' });
-  return { title: t('title'), description: t('text'), alternates: { canonical: `/${locale}/podpri` } };
+  const site = await getTranslations({ locale, namespace: 'site' });
+  return pageMeta({ locale, path: '/podpri', title: t('title'), description: t('text'), siteName: site('name') });
 }
 
 export default async function SupportPage({ params }: { params: Promise<{ locale: Locale }> }) {

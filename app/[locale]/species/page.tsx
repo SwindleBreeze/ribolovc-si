@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/routing';
@@ -10,7 +11,8 @@ import { FishSilhouette } from '@/components/ui/FishSilhouette';
 export async function generateMetadata({ params }: { params: Promise<{ locale: Locale }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'species' });
-  return { title: t('title'), description: t('intro'), alternates: { canonical: `/${locale}/species` } };
+  const site = await getTranslations({ locale, namespace: 'site' });
+  return pageMeta({ locale, path: '/species', title: t('title'), description: t('intro'), siteName: site('name') });
 }
 
 export default async function SpeciesIndex({ params }: { params: Promise<{ locale: Locale }> }) {

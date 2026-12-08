@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import { breadcrumbs, clip, pageMeta, absolute } from '@/lib/seo';
+import { JsonLd } from '@/components/seo/JsonLd';
 import { notFound } from 'next/navigation';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
@@ -22,14 +24,16 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { locale, slug } = await params;
   const s = getSpecies(slug);
   if (!s) return {};
-  return {
-    title: `${loc(s.name, locale)} (${s.latin})`,
-    description: loc(s.description, locale),
-    alternates: {
-      canonical: `/${locale}/species/${slug}`,
-      languages: Object.fromEntries(routing.locales.map((l) => [l, `/${l}/species/${slug}`])),
-    },
-  };
+  const t = await getTranslations({ locale });
+  return pageMeta({
+    locale,
+    path: `/species/${slug}`,
+    title: `${loc(s.name, locale)} – ${t('species.seoSuffix')}`,
+    description: clip(`${loc(s.name, locale)} (${s.latin}): ${loc(s.description, locale)} ${loc(s.baits, locale)}`),
+    type: 'article',
+    siteName: t('site.name'),
+    ownImage: true,
+  });
 }
 
 export default async function SpeciesPage({ params }: { params: Promise<Params> }) {
@@ -52,6 +56,25 @@ export default async function SpeciesPage({ params }: { params: Promise<Params> 
 
   return (
     <article>
+      <JsonLd
+        data={[
+          breadcrumbs([
+            { name: t('site.name'), path: `/${locale}` },
+            { name: t('species.title'), path: `/${locale}/species` },
+            { name: loc(s.name, locale), path: `/${locale}/species/${s.slug}` },
+          ]),
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Article',
+            headline: `${loc(s.name, locale)} – ${t('species.seoSuffix')}`,
+            description: loc(s.description, locale),
+            inLanguage: locale,
+            url: absolute(`/${locale}/species/${s.slug}`),
+            about: { '@type': 'Taxon', name: s.latin, alternateName: loc(s.name, locale) },
+            publisher: { '@type': 'Organization', name: t('site.name'), url: absolute('') },
+          },
+        ]}
+      />
       <PageHeader
         eyebrow={
           <Link href="/species" className="text-muted">

@@ -6,6 +6,8 @@ import { routing, type Locale } from '@/i18n/routing';
 import { getAllSpecies, getGuide, getLures, getPhotos, getRevir, getSpot, getSpots, type Guide } from '@/lib/content';
 import { getPlaces, revirTitle } from '@/lib/places';
 import { site } from '@/lib/site';
+import { breadcrumbs, clip, pageMeta, absolute } from '@/lib/seo';
+import { JsonLd } from '@/components/seo/JsonLd';
 import { advisorData } from '@/lib/advisor-data';
 import { loc } from '@/lib/text';
 import { ConditionsPanel } from '@/components/conditions/ConditionsPanel';
@@ -23,14 +25,15 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { locale, slug } = await params;
   const spot = getSpot(slug);
   if (!spot) return {};
-  return {
-    title: loc(spot.name, locale),
-    description: loc(spot.description, locale),
-    alternates: {
-      canonical: `/${locale}/spots/${slug}`,
-      languages: Object.fromEntries(routing.locales.map((l) => [l, `/${l}/spots/${slug}`])),
-    },
-  };
+  const t = await getTranslations({ locale });
+  return pageMeta({
+    locale,
+    path: `/spots/${slug}`,
+    title: `${loc(spot.name, locale)} – ${t('revir.seoSuffix')}`,
+    description: clip(loc(spot.description, locale)),
+    siteName: t('site.name'),
+    ownImage: true,
+  });
 }
 
 export default async function SpotPage({ params }: { params: Promise<Params> }) {
@@ -64,6 +67,26 @@ export default async function SpotPage({ params }: { params: Promise<Params> }) 
 
   return (
     <article>
+      <JsonLd
+        data={[
+          breadcrumbs([
+            { name: t('site.name'), path: `/${locale}` },
+            { name: t(`region.${spot.region}`), path: `/${locale}` },
+            { name: loc(spot.name, locale), path: `/${locale}/spots/${spot.slug}` },
+          ]),
+          {
+            '@context': 'https://schema.org',
+            '@type': 'TouristAttraction',
+            name: loc(spot.name, locale),
+            description: loc(spot.description, locale),
+            url: absolute(`/${locale}/spots/${spot.slug}`),
+            inLanguage: locale,
+            publicAccess: true,
+            geo: { '@type': 'GeoCoordinates', latitude: spot.coords[0], longitude: spot.coords[1] },
+            containedInPlace: { '@type': 'AdministrativeArea', name: t(`region.${spot.region}`), containedInPlace: { '@type': 'Country', name: 'Slovenia' } },
+          },
+        ]}
+      />
       <PageHeader
         eyebrow={
           <>

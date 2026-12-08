@@ -228,7 +228,8 @@
     "protectedShort": "protected",
     "waterTempShort": "Water temp.",
     "minSizeShort": "Min. size",
-    "places": "Sections & spots"
+    "places": "Sections & spots",
+    "seoSuffix": "how and where to catch it"
   },
   "guides": {
     "title": "Guides",
@@ -329,7 +330,29 @@
       "place": "Positioned by the place in the section name – approximate.",
       "none": "This section has not been placed yet, so it is not on the map – see the club’s map for its exact limits.",
       "manual": "The position has been checked by hand."
-    }
+    },
+    "summary": {
+      "heading": "At a glance",
+      "intro": "This fishing section is {kind} managed by {club}.",
+      "region": "It lies in the {region} region.",
+      "length": "The section is about {km, number} km long.",
+      "species": "You can catch {list}{more, plural, =0 {} other { and # more species}}.",
+      "bestMonths": "{fish} bites best in {months}.",
+      "techniques": "Allowed methods: {list}.",
+      "flyOnly": "Fly fishing only.",
+      "catchAndRelease": "All fish must be released.",
+      "permit": "Permits start at {price}.",
+      "permitOnline": "Permits from {price} can be bought online.",
+      "parking": "{count, plural, one {There is # mapped car park by the water.} other {There are # mapped car parks by the water.}}",
+      "kind": {
+        "river": "a river or stream",
+        "lake": "a lake",
+        "reservoir": "a reservoir",
+        "pond": "a pond",
+        "sea": "sea water"
+      }
+    },
+    "seoSuffix": "fishing, permits and forecast"
   },
   "notFound": {
     "title": "Nothing biting here.",
@@ -400,5 +423,11 @@
       "squidSeason": "Squid come inshore mainly from October to February.",
       "methodNotAllowed": "This section may not allow this method – check the rules."
     }
+  },
+  "og": {
+    "footer": "4-DAY FORECAST · PERMITS · FISH",
+    "revir": "Fishing section",
+    "guide": "Guide",
+    "spot": "Fishing spot"
   }
 }

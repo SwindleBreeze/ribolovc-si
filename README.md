@@ -61,6 +61,23 @@ Cloudflare Pages or any Node host also works: run `npm run build && npm start`.
 
 The **Support** button in the header, the `/podpri` page and the call to action under each spot then link to it. Donation income may be taxable, so check with a Slovenian accountant (FURS) once it becomes regular.
 
+## Search engines (SEO)
+
+Built in, nothing to run:
+
+- **Sitemap** (`/sitemap.xml`): every page in all four languages, about 2,400 URLs including all 473 sections. Each entry lists its language versions and, where known, the date it last changed.
+- **Language links**: every page has a canonical URL and hreflang links to its other languages; Slovenian is the default (x-default).
+- **Titles and descriptions** written for search, e.g. "Učja – ribolov, dovolilnice in napoved". Section pages get their description from a short summary generated from our own data (`lib/revir-summary.ts`): water, club, region, fish, best months, methods, permit price, parking. The same text is shown on the page under "Na kratko".
+- **Structured data** (JSON-LD): BreadcrumbList on detail pages, TouristAttraction with coordinates for sections and spots, Article for species and guides, WebSite on the home page.
+- **Share images** generated per page (`opengraph-image.tsx`): a section's stretch of river or its lake drawn on a map panel, the species' fish drawing, or the guide title. Fonts are in `assets/fonts` (SIL Open Font License).
+
+After buying the domain:
+
+1. On Vercel, set `NEXT_PUBLIC_SITE_URL` to the domain (e.g. `https://ribolovc.si`) and redeploy. Canonical URLs, the sitemap and share images all follow it.
+2. **Google Search Console**: add the domain property, choose the HTML-tag method, put the code in `GOOGLE_SITE_VERIFICATION`, redeploy, verify, then submit `https://<domain>/sitemap.xml`.
+3. **Bing Webmaster Tools** (also feeds DuckDuckGo and Ecosia): import from Search Console, or verify with `BING_SITE_VERIFICATION`.
+4. **IndexNow** (Bing, Yandex, Seznam …): set `INDEXNOW_KEY` to a random string, redeploy, then run `SITE_URL=https://<domain> INDEXNOW_KEY=<same> npm run seo:indexnow` whenever content changes a lot (for example after a data sync).
+
 ## Fishing sections (ribiskekarte.si + OpenStreetMap)
 
 The 473 fishing sections (*revirji*) are crawled from ribiskekarte.si and placed on the map with OpenStreetMap data:
@@ -69,6 +86,7 @@ The 473 fishing sections (*revirji*) are crawled from ribiskekarte.si and placed
   - It crawls ribiskekarte.si only when the stored crawl on the `data/revirji` branch is more than 7 days old.
   - Otherwise it reuses that crawl and only re-runs the fast geocoding step.
   - The crawl identifies itself, waits 1.2 s between requests and respects `robots.txt`.
+- **No preview builds of the data branch.** The workflow writes a `vercel.json` with deployments turned off onto `data/revirji`, so Vercel no longer tries (and fails) to build it every week.
 - **Local rebuild without crawling.** `npm run data:sync` pulls the stored crawl and OSM layers from the `data/revirji` branch, rebuilds the sections with the current geocoder and copies them to `content/revirji/`. Commit the result to publish it.
 - **Placement quality** is in `data/report.md`, and every section page says how its position was found:
   - **segment:** the exact stretch, found from the "from X to Y" boundaries.

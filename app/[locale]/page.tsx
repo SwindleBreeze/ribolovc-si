@@ -1,4 +1,6 @@
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { absolute } from '@/lib/seo';
+import { JsonLd } from '@/components/seo/JsonLd';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/routing';
 import { getAllSpecies, getGuide, getRevirji } from '@/lib/content';
@@ -11,6 +13,7 @@ const START_GUIDES = ['permits', 'float-rig', 'etiquette'];
 export default async function HomePage({ params }: { params: Promise<{ locale: Locale }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
+  const tSite = await getTranslations('site');
   const t = await getTranslations('home');
 
   const places = getPlaces(locale);
@@ -23,6 +26,16 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
 
   return (
     <>
+      <JsonLd
+        data={{
+          '@context': 'https://schema.org',
+          '@type': 'WebSite',
+          name: tSite('name'),
+          description: tSite('description'),
+          url: absolute(`/${locale}`),
+          inLanguage: locale,
+        }}
+      />
       <section className="contour-bg border-b border-rule">
         <div className="mx-auto flex max-w-[1360px] flex-wrap items-end gap-8 px-4 pb-9 pt-11 md:px-8">
           <div className="min-w-0 flex-[999_1_560px]">

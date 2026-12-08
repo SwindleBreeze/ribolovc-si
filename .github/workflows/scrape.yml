@@ -104,6 +104,8 @@ jobs:
             git rm -rf -q .
           fi
           rm -rf out && cp -r "$RUNNER_TEMP/new-out" out
-          git add -f out
+          # This branch holds data only: tell Vercel not to try to build it.
+          echo '{ "git": { "deploymentEnabled": false } }' > vercel.json
+          git add -f out vercel.json
           git commit -q -m "Section data (run ${GITHUB_RUN_ID})" || echo "No changes"
           git push -q origin data/revirji

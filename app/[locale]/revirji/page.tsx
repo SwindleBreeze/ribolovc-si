@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { Link } from '@/i18n/navigation';
 import type { Locale } from '@/i18n/routing';
@@ -9,7 +10,8 @@ import { PageHeader } from '@/components/ui/PageHeader';
 export async function generateMetadata({ params }: { params: Promise<{ locale: Locale }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'revir' });
-  return { title: t('indexTitle'), description: t('indexLede'), alternates: { canonical: `/${locale}/revirji` } };
+  const site = await getTranslations({ locale, namespace: 'site' });
+  return pageMeta({ locale, path: '/revirji', title: t('indexTitle'), description: t('indexLede'), siteName: site('name') });
 }
 
 export default async function RevirjiIndex({ params }: { params: Promise<{ locale: Locale }> }) {

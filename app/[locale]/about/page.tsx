@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Locale } from '@/i18n/routing';
 import { site } from '@/lib/site';
@@ -20,7 +21,8 @@ const SOURCES = [
 export async function generateMetadata({ params }: { params: Promise<{ locale: Locale }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'about' });
-  return { title: t('title'), alternates: { canonical: `/${locale}/about` } };
+  const site = await getTranslations({ locale, namespace: 'site' });
+  return pageMeta({ locale, path: '/about', title: t('title'), description: undefined, siteName: site('name') });
 }
 
 export default async function AboutPage({ params }: { params: Promise<{ locale: Locale }> }) {

@@ -228,7 +228,8 @@
     "protectedShort": "zaščitena",
     "waterTempShort": "Temp. vode",
     "minSizeShort": "Lovna mera",
-    "places": "Revirjev in lokacij"
+    "places": "Revirjev in lokacij",
+    "seoSuffix": "lov, vabe in revirji"
   },
   "guides": {
     "title": "Vodiči",
@@ -329,7 +330,29 @@
       "place": "Lega po kraju v imenu revirja – približna.",
       "none": "Lega revirja še ni določena, zato ga ni na zemljevidu – natančne meje so na zemljevidu ribiške družine.",
       "manual": "Lega je ročno preverjena."
-    }
+    },
+    "summary": {
+      "heading": "Na kratko",
+      "intro": "Ta ribolovni revir je {kind}; upravlja ga {club}.",
+      "region": "Leži v regiji {region}.",
+      "length": "Revir je dolg približno {km, number} km.",
+      "species": "V revirju živijo: {list}{more, plural, =0 {} one { in še # vrsta} two { in še # vrsti} few { in še # vrste} other { in še # vrst}}.",
+      "bestMonths": "{fish} najbolje prijema v mesecih {months}.",
+      "techniques": "Dovoljene tehnike: {list}.",
+      "flyOnly": "Dovoljeno je samo muharjenje.",
+      "catchAndRelease": "Ujete ribe je treba izpustiti.",
+      "permit": "Dovolilnice so na voljo od {price}.",
+      "permitOnline": "Dovolilnico od {price} lahko kupite na spletu.",
+      "parking": "{count, plural, one {Ob revirju je # označeno parkirišče.} two {Ob revirju sta # označeni parkirišči.} few {Ob revirju so # označena parkirišča.} other {Ob revirju je # označenih parkirišč.}}",
+      "kind": {
+        "river": "na tekoči vodi",
+        "lake": "na jezeru",
+        "reservoir": "na akumulaciji",
+        "pond": "na ribniku",
+        "sea": "na morju"
+      }
+    },
+    "seoSuffix": "ribolov, dovolilnice in napoved"
   },
   "notFound": {
     "title": "Tu ne prijema.",
@@ -400,5 +423,11 @@
       "squidSeason": "Lignji so ob obali predvsem od oktobra do februarja.",
       "methodNotAllowed": "Ta revir te tehnike morda ne dovoljuje – preverite pravila."
     }
+  },
+  "og": {
+    "footer": "NAPOVED ZA 4 DNI · DOVOLILNICE · RIBE",
+    "revir": "Revir",
+    "guide": "Vodič",
+    "spot": "Lokacija"
   }
 }

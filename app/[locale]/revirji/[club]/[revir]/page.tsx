@@ -6,6 +6,9 @@ import { routing, type Locale } from '@/i18n/routing';
 import { getAllSpecies, getGuide, getLures, getPhotos, getRevir, getRevirji, type Guide } from '@/lib/content';
 import { getPlaces, revirTitle } from '@/lib/places';
 import { site } from '@/lib/site';
+import { breadcrumbs, clip, pageMeta, absolute } from '@/lib/seo';
+import { revirSummary } from '@/lib/revir-summary';
+import { JsonLd } from '@/components/seo/JsonLd';
 import { advisorData } from '@/lib/advisor-data';
 import { ConditionsPanel } from '@/components/conditions/ConditionsPanel';
 import { DataStrip, PageHeader, SectionTitle } from '@/components/ui/PageHeader';
@@ -24,14 +27,16 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const r = getRevir(`${club}/${revir}`);
   if (!r) return {};
   const { name, sub } = revirTitle(r, locale);
-  return {
-    title: `${name}${sub ? ` (${sub})` : ''} – ${r.club.name}`,
-    description: (locale !== 'sl' && r.en?.description) || r.description,
-    alternates: {
-      canonical: `/${locale}/revirji/${r.id}`,
-      languages: Object.fromEntries(routing.locales.map((l) => [l, `/${l}/revirji/${r.id}`])),
-    },
-  };
+  const t = await getTranslations({ locale });
+  const summary = revirSummary(r, speciesOf(r), locale, t);
+  return pageMeta({
+    locale,
+    path: `/revirji/${r.id}`,
+    title: `${name} – ${t('revir.seoSuffix')}`,
+    description: clip(`${name}${sub ? ` (${sub})` : ''}. ${summary.join(' ')}`),
+    siteName: t('site.name'),
+    ownImage: true,
+  });
 }
 
 /** "Nakup od 01. 04. do 30. 09." → "1 Apr – 30 Sep" in the reader's language. */
@@ -41,6 +46,11 @@ function formatWindow(window: string, locale: string): string {
   const f = new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'short' });
   const d = (day: string, month: string) => f.format(new Date(2024, Number(month) - 1, Number(day)));
   return `${d(m[1], m[2])} – ${d(m[3], m[4])}`;
+}
+
+function speciesOf(r: { species: string[] }) {
+  const all = getAllSpecies();
+  return r.species.map((s) => all.find((x) => x.slug === s)).filter((s): s is NonNullable<typeof s> => Boolean(s));
 }
 
 const QUALITY_ZOOM = { segment: 12, water: 12, manual: 14, partial: 13, gauge: 13, place: 12, none: 9 } as const;
@@ -65,6 +75,30 @@ export default async function RevirPage({ params }: { params: Promise<Params> })
   const place = places.find((p) => p.id === `revir:${r.id}`);
 
   const { name, sub } = revirTitle(r, locale);
+  const summary = revirSummary(r, species, locale, t);
+  const pagePath = `/${locale}/revirji/${r.id}`;
+  const jsonLd = [
+    breadcrumbs([
+      { name: t('site.name'), path: `/${locale}` },
+      { name: t('revir.indexTitle'), path: `/${locale}/revirji` },
+      { name, path: pagePath },
+    ]),
+    {
+      '@context': 'https://schema.org',
+      '@type': 'TouristAttraction',
+      name: sub ? `${name} (${sub})` : name,
+      description: summary.join(' '),
+      url: absolute(pagePath),
+      inLanguage: locale,
+      isAccessibleForFree: false,
+      publicAccess: true,
+      sameAs: r.sourceUrl,
+      ...(r.center && r.quality !== 'none' ? { geo: { '@type': 'GeoCoordinates', latitude: r.center[0], longitude: r.center[1] } } : {}),
+      ...(r.region
+        ? { containedInPlace: { '@type': 'AdministrativeArea', name: t(`region.${r.region}`), containedInPlace: { '@type': 'Country', name: 'Slovenia' } } }
+        : {}),
+    },
+  ];
   const description = (locale !== 'sl' && r.en?.description) || r.description;
   const prices = r.passes.map((p) => p.priceEur).filter((p): p is number => p !== null);
   const minPrice = prices.length ? Math.min(...prices) : null;
@@ -83,6 +117,7 @@ export default async function RevirPage({ params }: { params: Promise<Params> })
 
   return (
     <article>
+      <JsonLd data={jsonLd} />
       <PageHeader
         eyebrow={
           <>
@@ -113,6 +148,12 @@ export default async function RevirPage({ params }: { params: Promise<Params> })
 
       <div className="mx-auto flex max-w-[1360px] flex-wrap gap-12 px-4 pb-16 pt-9 md:px-8">
         <div className="min-w-0 flex-[999_1_640px]">
+          <section aria-labelledby="glance-h" className="mb-10 max-w-[68ch]" data-testid="revir-summary">
+            <h2 id="glance-h" className="label mb-1.5">
+              {t('revir.summary.heading')}
+            </h2>
+            <p className="text-[17px] leading-relaxed">{summary.join(' ')}</p>
+          </section>
           {r.center && (
             <section aria-labelledby="cond-h">
               <SectionTitle id="cond-h" note="Open-Meteo · ARSO">

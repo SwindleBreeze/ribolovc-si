@@ -1,4 +1,6 @@
 import type { Metadata } from 'next';
+import { breadcrumbs, clip, pageMeta, absolute } from '@/lib/seo';
+import { JsonLd } from '@/components/seo/JsonLd';
 import { notFound } from 'next/navigation';
 import { marked } from 'marked';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
@@ -55,14 +57,8 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { locale, slug } = await params;
   const g = getGuide(slug, locale);
   if (!g) return {};
-  return {
-    title: g.title,
-    description: g.summary,
-    alternates: {
-      canonical: `/${locale}/guides/${slug}`,
-      languages: Object.fromEntries(routing.locales.map((l) => [l, `/${l}/guides/${slug}`])),
-    },
-  };
+  const site = await getTranslations({ locale, namespace: 'site' });
+  return pageMeta({ locale, path: `/guides/${slug}`, title: g.title, description: clip(g.summary), type: 'article', siteName: site('name'), ownImage: true });
 }
 
 export default async function GuidePage({ params }: { params: Promise<Params> }) {
@@ -71,6 +67,7 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
   const guide = getGuide(slug, locale);
   if (!guide) notFound();
   const t = await getTranslations('guides');
+  const siteName = (await getTranslations('site'))('name');
 
   // Guide Markdown is our own repository content, so rendering its HTML is safe.
   // Links written for the fallback language are pointed at the reader's locale.
@@ -82,6 +79,25 @@ export default async function GuidePage({ params }: { params: Promise<Params> })
 
   return (
     <article>
+      <JsonLd
+        data={[
+          breadcrumbs([
+            { name: siteName, path: `/${locale}` },
+            { name: t('title'), path: `/${locale}/guides` },
+            { name: guide.title, path: `/${locale}/guides/${slug}` },
+          ]),
+          {
+            '@context': 'https://schema.org',
+            '@type': 'Article',
+            headline: guide.title,
+            description: guide.summary,
+            inLanguage: guide.locale,
+            url: absolute(`/${locale}/guides/${slug}`),
+            author: { '@type': 'Organization', name: siteName, url: absolute('') },
+            publisher: { '@type': 'Organization', name: siteName, url: absolute('') },
+          },
+        ]}
+      />
       <PageHeader
         eyebrow={
           <>

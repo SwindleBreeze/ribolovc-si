@@ -228,7 +228,8 @@
     "protectedShort": "protetta",
     "waterTempShort": "Temp. acqua",
     "minSizeShort": "Misura min.",
-    "places": "Tratti e spot"
+    "places": "Tratti e spot",
+    "seoSuffix": "pesca, esche e riserve"
   },
   "guides": {
     "title": "Guide",
@@ -329,7 +330,29 @@
       "place": "Posizione in base al luogo nel nome – approssimativa.",
       "none": "La posizione di questa riserva non è ancora determinata, quindi non è sulla mappa – i confini esatti sono sulla mappa della società.",
       "manual": "La posizione è stata verificata a mano."
-    }
+    },
+    "summary": {
+      "heading": "In breve",
+      "intro": "Questa riserva di pesca è {kind} gestita da {club}.",
+      "region": "Si trova nella regione {region}.",
+      "length": "La riserva è lunga circa {km, number} km.",
+      "species": "Si pescano {list}{more, plural, =0 {} other { e altre # specie}}.",
+      "bestMonths": "{fish}: mesi migliori {months}.",
+      "techniques": "Tecniche consentite: {list}.",
+      "flyOnly": "Solo pesca a mosca.",
+      "catchAndRelease": "Tutti i pesci vanno rilasciati.",
+      "permit": "Permessi da {price}.",
+      "permitOnline": "Permessi da {price} acquistabili online.",
+      "parking": "{count, plural, one {Vicino all’acqua c’è # parcheggio segnato.} other {Vicino all’acqua ci sono # parcheggi segnati.}}",
+      "kind": {
+        "river": "un corso d’acqua",
+        "lake": "un lago",
+        "reservoir": "un bacino artificiale",
+        "pond": "uno stagno",
+        "sea": "mare"
+      }
+    },
+    "seoSuffix": "pesca, permessi e meteo"
   },
   "notFound": {
     "title": "Qui non abbocca niente.",
@@ -400,5 +423,11 @@
       "squidSeason": "I calamari sono sotto costa soprattutto da ottobre a febbraio.",
       "methodNotAllowed": "Questa riserva potrebbe non consentire questa tecnica – controllate le regole."
     }
+  },
+  "og": {
+    "footer": "METEO A 4 GIORNI · PERMESSI · PESCI",
+    "revir": "Riserva di pesca",
+    "guide": "Guida",
+    "spot": "Spot di pesca"
   }
 }

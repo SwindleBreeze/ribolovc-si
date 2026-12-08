@@ -3,7 +3,8 @@ import type { ReactNode } from 'react';
 import { notFound } from 'next/navigation';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
-import { routing } from '@/i18n/routing';
+import { routing, type Locale } from '@/i18n/routing';
+import { pageAlternates } from '@/lib/seo';
 import { site } from '@/lib/site';
 import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
@@ -21,11 +22,13 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: { default: `${t('name')} – ${t('tagline')}`, template: `%s | ${t('name')}` },
     description: t('description'),
     applicationName: t('name'),
-    alternates: {
-      canonical: `/${locale}`,
-      languages: Object.fromEntries(routing.locales.map((l) => [l, `/${l}`])),
-    },
+    alternates: pageAlternates(locale as Locale, ''),
     openGraph: { siteName: t('name'), type: 'website', locale },
+    twitter: { card: 'summary_large_image' },
+    verification: {
+      google: process.env.GOOGLE_SITE_VERIFICATION || undefined,
+      other: process.env.BING_SITE_VERIFICATION ? { 'msvalidate.01': process.env.BING_SITE_VERIFICATION } : undefined,
+    },
     appleWebApp: { capable: true, title: t('name'), statusBarStyle: 'default' },
   };
 }

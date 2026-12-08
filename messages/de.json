@@ -228,7 +228,8 @@
     "protectedShort": "geschützt",
     "waterTempShort": "Wassertemp.",
     "minSizeShort": "Mindestmaß",
-    "places": "Reviere & Plätze"
+    "places": "Reviere & Plätze",
+    "seoSuffix": "Angeln, Köder und Gewässer"
   },
   "guides": {
     "title": "Ratgeber",
@@ -329,7 +330,29 @@
       "place": "Lage nach dem Ort im Reviernamen – ungefähr.",
       "none": "Die Lage dieses Reviers ist noch nicht bestimmt, daher fehlt es auf der Karte – die genauen Grenzen zeigt die Karte des Vereins.",
       "manual": "Die Lage wurde von Hand geprüft."
-    }
+    },
+    "summary": {
+      "heading": "Auf einen Blick",
+      "intro": "Dieses Angelrevier ist {kind} und wird von {club} betreut.",
+      "region": "Es liegt in der Region {region}.",
+      "length": "Das Revier ist etwa {km, number} km lang.",
+      "species": "Gefangen werden {list}{more, plural, =0 {} other { und # weitere Arten}}.",
+      "bestMonths": "{fish}: beste Monate {months}.",
+      "techniques": "Erlaubte Methoden: {list}.",
+      "flyOnly": "Nur Fliegenfischen erlaubt.",
+      "catchAndRelease": "Alle Fische müssen zurückgesetzt werden.",
+      "permit": "Lizenzen ab {price}.",
+      "permitOnline": "Lizenzen ab {price} gibt es online.",
+      "parking": "{count, plural, one {Am Wasser gibt es # eingezeichneten Parkplatz.} other {Am Wasser gibt es # eingezeichnete Parkplätze.}}",
+      "kind": {
+        "river": "ein Fließgewässer",
+        "lake": "ein See",
+        "reservoir": "ein Stausee",
+        "pond": "ein Teich",
+        "sea": "Meer"
+      }
+    },
+    "seoSuffix": "Angeln, Lizenzen und Vorhersage"
   },
   "notFound": {
     "title": "Hier beißt nichts.",
@@ -400,5 +423,11 @@
       "squidSeason": "Kalmare kommen vor allem von Oktober bis Februar an die Küste.",
       "methodNotAllowed": "Dieses Revier erlaubt diese Methode eventuell nicht – Regeln prüfen."
     }
+  },
+  "og": {
+    "footer": "4-TAGE-VORHERSAGE · LIZENZEN · FISCHE",
+    "revir": "Angelrevier",
+    "guide": "Anleitung",
+    "spot": "Angelplatz"
   }
 }

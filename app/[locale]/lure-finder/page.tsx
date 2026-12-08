@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import { pageMeta } from '@/lib/seo';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
 import type { Locale } from '@/i18n/routing';
 import { getAllSpecies, getGuide, getLures } from '@/lib/content';
@@ -10,7 +11,8 @@ import { LureFinder, type FinderLure, type FinderSpecies } from '@/components/Lu
 export async function generateMetadata({ params }: { params: Promise<{ locale: Locale }> }): Promise<Metadata> {
   const { locale } = await params;
   const t = await getTranslations({ locale, namespace: 'lureFinder' });
-  return { title: t('title'), description: t('intro'), alternates: { canonical: `/${locale}/lure-finder` } };
+  const site = await getTranslations({ locale, namespace: 'site' });
+  return pageMeta({ locale, path: '/lure-finder', title: t('title'), description: t('intro'), siteName: site('name') });
 }
 
 export default async function LureFinderPage({ params }: { params: Promise<{ locale: Locale }> }) {

@@ -166,3 +166,24 @@ test('section geometry endpoint returns GeoJSON lines', async ({ request }) => {
   expect(geo.features.length).toBeGreaterThan(200);
   expect(geo.features.some((f: { geometry: { type: string } }) => f.geometry.type === 'LineString')).toBe(true);
 });
+
+test('section pages carry SEO metadata, structured data and a unique summary', async ({ page, request }) => {
+  await page.goto('/sl/revirji/rd-tolmin/ucja');
+  await expect(page).toHaveTitle(/Učja – ribolov, dovolilnice in napoved/);
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', /\/sl\/revirji\/rd-tolmin\/ucja$/);
+  await expect(page.locator('link[rel="alternate"][hreflang="x-default"]')).toHaveAttribute('href', /\/sl\/revirji\/rd-tolmin\/ucja$/);
+  await expect(page.getByTestId('revir-summary')).toContainText('Ribiška družina Tolmin');
+  const ld = JSON.parse((await page.locator('script[type="application/ld+json"]').first().textContent()) ?? '[]');
+  expect(ld.map((o: { '@type': string }) => o['@type'])).toEqual(['BreadcrumbList', 'TouristAttraction']);
+  const og = await page.locator('meta[property="og:image"]').getAttribute('content');
+  expect(og).toContain('/sl/revirji/rd-tolmin/ucja/opengraph-image');
+  const img = await request.get(new URL(og!).pathname + new URL(og!).search);
+  expect(img.headers()['content-type']).toBe('image/png');
+});
+
+test('sitemap lists every section in every language', async ({ request }) => {
+  const xml = await (await request.get('/sitemap.xml')).text();
+  expect(xml).toContain('/en/revirji/rd-tolmin/ucja</loc>');
+  expect(xml).toContain('hreflang="x-default"');
+  expect((xml.match(/<url>/g) ?? []).length).toBeGreaterThan(2000);
+});
