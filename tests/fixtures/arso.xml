@@ -1,15 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<arsopodatki verzija="1.4">
-<postaja sifra="8060" ge_dolzina="13.7351" ge_sirina="46.1712" kota_0="150.12">
-  <reka>Soča</reka><merilno_mesto>Kobarid</merilno_mesto><ime_kratko>Soča - Kobarid</ime_kratko>
-  <datum>2026-06-10 06:00</datum><vodostaj>118</vodostaj><pretok>32.4</pretok><pretok_znacilni>srednji pretok</pretok_znacilni><temp_vode>9.8</temp_vode>
-</postaja>
-<postaja sifra="3420" ge_dolzina="14.5303" ge_sirina="46.0402" kota_0="285.00">
-  <reka>Ljubljanica</reka><merilno_mesto>Moste</merilno_mesto>
-  <datum>2026-06-10 06:00</datum><vodostaj>142</vodostaj><pretok>61.0</pretok><pretok_znacilni>visok pretok</pretok_znacilni><temp_vode>11.2</temp_vode>
-</postaja>
-<postaja sifra="9999" ge_dolzina="13.70" ge_sirina="46.20">
-  <reka>Tolminka</reka><merilno_mesto>Tolmin</merilno_mesto>
-  <datum>2026-06-10 06:00</datum><vodostaj>40</vodostaj><pretok></pretok><temp_vode></temp_vode>
-</postaja>
-</arsopodatki>
+<?xml version="1.0" encoding="UTF-8"?><arsopodatki verzija="1.5"><vir>Agencija RS za okolje</vir><datum_priprave>2026-12-08 07:30</datum_priprave><postaja  sifra="8080"  wgs84_dolzina="13.58641"  wgs84_sirina="46.24748"  kota_0="194.94" ><reka>So&#x010D;a</reka><merilno_mesto>Kobarid I</merilno_mesto><ime_kratko>So&#x010D;a - Kobarid I</ime_kratko><datum>2026-12-08 07:30</datum><datum_cet>2026-12-08 07:30</datum_cet><vodostaj>78</vodostaj><pretok>14.4</pretok><prvi_vv_pretok>400.0</prvi_vv_pretok><drugi_vv_pretok>600.0</drugi_vv_pretok><tretji_vv_pretok>750.0</tretji_vv_pretok><pretok_znacilni>mali pretok</pretok_znacilni><temp_vode>4.7</temp_vode></postaja><postaja  sifra="5030"  wgs84_dolzina="14.30012"  wgs84_sirina="45.96621"  kota_0="285.93" ><reka>Ljubljanica</reka><merilno_mesto>Vrhnika</merilno_mesto><ime_kratko>Ljubljanica - Vrhnika</ime_kratko><datum>2026-12-08 07:30</datum><datum_cet>2026-12-08 07:30</datum_cet><vodostaj>228</vodostaj><pretok>61.6</pretok><prvi_vv_pretok>93.0</prvi_vv_pretok><drugi_vv_pretok>100.0</drugi_vv_pretok><tretji_vv_pretok>120.0</tretji_vv_pretok><pretok_znacilni>veliki pretok</pretok_znacilni><temp_vode>4.4</temp_vode></postaja><postaja  sifra="2150"  wgs84_dolzina="15.99615"  wgs84_sirina="46.37097"  kota_0="201.41" ><reka>Drava</reka><merilno_mesto>Borl I</merilno_mesto><ime_kratko>Drava - Borl I</ime_kratko><datum>2026-12-08 07:30</datum><datum_cet>2026-12-08 07:30</datum_cet><vodostaj>58</vodostaj><prvi_vv_vodostaj>289</prvi_vv_vodostaj><drugi_vv_vodostaj>470</drugi_vv_vodostaj><tretji_vv_vodostaj>517</tretji_vv_vodostaj><vodostaj_znacilni>mali vodostaj</vodostaj_znacilni><pretok/><temp_vode/></postaja><postaja  sifra="4515"  wgs84_dolzina="14.4"  wgs84_sirina="46.2"  kota_0="320.0" ><reka>Kokra</reka><merilno_mesto>Kokra</merilno_mesto><datum>2026-12-08 07:30</datum><vodostaj>40</vodostaj><pretok_znacilni>!! brez neg. znacilnih vrednosti !!</pretok_znacilni></postaja></arsopodatki>

@@ -1,6 +1,6 @@
 import { dayAstro, type DayAstro } from './astro';
 import type { Forecast, HourlyMarine, HourlyWeather } from './weather/openmeteo';
-import { flowLevel, type FlowLevel, type WaterStation } from './water/arso';
+import { stationFlowLevel, type FlowLevel, type WaterStation } from './water/arso';
 import { fishingScore, type ScoreFactor, type ScoreLabel } from './score';
 import type { WaterType } from './schema';
 
@@ -61,7 +61,7 @@ export function buildConditions(args: {
   const { spot, forecast, marine, water, tempRange, today } = args;
   const [lat, lon] = spot.coords;
   const marineByTime = new Map((marine ?? []).map((m) => [m.time, m]));
-  const flow = water ? flowLevel(water.flowClass) : null;
+  const flow = water ? stationFlowLevel(water) : null;
 
   const pressureAt = new Map(forecast.hourly.map((h) => [h.time, h.pressure]));
 

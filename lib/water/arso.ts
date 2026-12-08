@@ -2,7 +2,10 @@
  * ARSO (Slovenian Environment Agency) latest hydrological readings.
  * Feed: https://www.arso.gov.si/xml/vode/hidro_podatki_zadnji.xml
  * Each <postaja> carries water level (cm), discharge (m³/s) and water temperature (°C)
- * when the station measures them. Data © ARSO, used with attribution.
+ * when the station measures them, a characteristic class for flow or level
+ * ("mali/običajni/veliki pretok", "… vodostaj") and the station's first flood-warning
+ * threshold. Coordinates are `wgs84_sirina`/`wgs84_dolzina` attributes and Slovenian
+ * letters come as numeric entities (`So&#x010D;a`). Data © ARSO, used with attribution.
  */
 
 import { distanceKm } from '../geo';
@@ -19,13 +22,18 @@ export type WaterStation = {
   level: number | null;
   flow: number | null;
   waterTemp: number | null;
-  /** ARSO's characteristic-flow label, e.g. "srednji pretok", "visok pretok". */
+  /** ARSO's characteristic class for flow, or for level where flow isn't measured, e.g. "običajni pretok". */
   flowClass: string | null;
+  /** First flood-warning threshold for flow (m³/s) and for level (cm), when the station has one. */
+  floodFlow: number | null;
+  floodLevel: number | null;
 };
 
 function decode(s: string): string {
   return s
     .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+    .replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+    .replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
     .replace(/&lt;/g, '<')
     .replace(/&gt;/g, '>')
     .replace(/&quot;/g, '"')
@@ -46,8 +54,9 @@ export function parseArsoHydro(xml: string): WaterStation[] {
   for (const [, attrText, body] of xml.matchAll(stationRe)) {
     const attrs = Object.fromEntries([...attrText.matchAll(/(\w+)="([^"]*)"/g)].map(([, k, v]) => [k, v]));
     const fields = Object.fromEntries([...body.matchAll(/<(\w+)>([\s\S]*?)<\/\1>/g)].map(([, k, v]) => [k, decode(v)]));
-    const lat = toNumber(attrs.ge_sirina);
-    const lon = toNumber(attrs.ge_dolzina);
+    // The feed has used both names for the coordinates.
+    const lat = toNumber(attrs.wgs84_sirina ?? attrs.ge_sirina);
+    const lon = toNumber(attrs.wgs84_dolzina ?? attrs.ge_dolzina);
     if (lat === null || lon === null) continue;
     stations.push({
       code: attrs.sifra ?? '',
@@ -59,7 +68,9 @@ export function parseArsoHydro(xml: string): WaterStation[] {
       level: toNumber(fields.vodostaj),
       flow: toNumber(fields.pretok),
       waterTemp: toNumber(fields.temp_vode),
-      flowClass: fields.pretok_znacilni || null,
+      flowClass: fields.pretok_znacilni || fields.vodostaj_znacilni || null,
+      floodFlow: toNumber(fields.prvi_vv_pretok),
+      floodLevel: toNumber(fields.prvi_vv_vodostaj),
     });
   }
   return stations;
@@ -101,13 +112,20 @@ export function pickStation(
 
 export type FlowLevel = 'low' | 'normal' | 'high' | 'flood' | null;
 
-/** Map ARSO's Slovenian flow label to a coarse level. */
+/** Map ARSO's Slovenian flow or level class ("mali/običajni/veliki pretok", "… vodostaj") to a coarse level. */
 export function flowLevel(flowClass: string | null): FlowLevel {
   if (!flowClass) return null;
   const s = flowClass.toLowerCase();
+  if (s.includes('!!')) return null; // "!! brez neg. znacilnih vrednosti !!": no classes defined
   if (s.includes('visokovod') || s.includes('poplav')) return 'flood';
-  if (s.includes('visok')) return 'high';
+  if (s.includes('velik') || s.includes('visok')) return 'high';
   if (s.includes('mal') || s.includes('niz')) return 'low';
-  if (s.includes('srednj')) return 'normal';
+  if (s.includes('običaj') || s.includes('obicaj') || s.includes('srednj')) return 'normal';
   return null;
+}
+
+/** Flow level of a station: flood when past its first flood-warning threshold, else from its class. */
+export function stationFlowLevel(s: Pick<WaterStation, 'flow' | 'level' | 'flowClass' | 'floodFlow' | 'floodLevel'>): FlowLevel {
+  if ((s.flow !== null && s.floodFlow !== null && s.flow >= s.floodFlow) || (s.level !== null && s.floodLevel !== null && s.level >= s.floodLevel)) return 'flood';
+  return flowLevel(s.flowClass);
 }

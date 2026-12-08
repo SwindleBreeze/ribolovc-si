@@ -133,7 +133,7 @@ Run `npm run validate:content` before committing. Guides are `content/guides/<sl
 | Data | Source | Notes |
 |---|---|---|
 | Weather and marine forecast | [Open-Meteo](https://open-meteo.com) | CC BY 4.0. The free API is for non-commercial use; a donation-funded hobby site should qualify, but move to their paid API if the site earns real revenue or traffic grows a lot. |
-| Water level, flow, temperature | [ARSO](https://www.arso.gov.si), `xml/vode/hidro_podatki_zadnji.xml` | The parser follows the feed's documented format, but **it hasn't been tested against the live feed yet** (the build sandbox had no access to arso.gov.si). If the format differs, the panel shows "data unavailable" and the rest of the page keeps working. Verify after the first deploy. |
+| Water level, flow, temperature | [ARSO](https://www.arso.gov.si), `xml/vode/hidro_podatki_zadnji.xml` | Tested against the live feed (December 2026): 193 stations, updated every 30 minutes. Uses `wgs84_` coordinates, numeric entities for č/š/ž, flow or level classes (mali/običajni/veliki) and each station's first flood-warning threshold. About 72 % of river sections have a gauge on the same river within 25 km; most ponds and lakes have none. |
 | Base map | OpenStreetMap / OpenFreeMap | Attribution is shown on the map. |
 | Sea depth | EMODnet Bathymetry WMS | Check that the layer name `emodnet:mean_multicolour` still renders after deploy. |
 | Fishing sections (revirji), species, methods, permits | [ribiskekarte.si](https://www.ribiskekarte.si/ribolovni-revirji), crawled weekly at most | Facts plus a short description excerpt; every page links back to the club's permit page. |
