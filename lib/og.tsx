@@ -97,6 +97,103 @@ export function mapArt(geometry: Geometry | null, center: [number, number] | nul
   );
 }
 
+// ── Real map panel from OpenStreetMap tiles ─────────────────────────────────
+
+const TILE = 256;
+const UA = 'RibolovcBot/1.0 (+https://github.com/swindlebreeze/ribolovc-si)';
+const tileCache = new Map<string, Promise<string | null>>();
+
+/** One OSM tile as a data URI; cached per server instance (OSM asks clients to cache). */
+function tile(z: number, x: number, y: number): Promise<string | null> {
+  const key = `${z}/${x}/${y}`;
+  let hit = tileCache.get(key);
+  if (!hit) {
+    hit = fetch(`https://tile.openstreetmap.org/${key}.png`, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(5000) })
+      .then(async (r) => (r.ok ? `data:image/png;base64,${Buffer.from(await r.arrayBuffer()).toString('base64')}` : null))
+      .catch(() => null);
+    if (tileCache.size > 400) tileCache.clear();
+    tileCache.set(key, hit);
+  }
+  return hit;
+}
+
+const mercX = (lon: number, z: number) => ((lon + 180) / 360) * TILE * 2 ** z;
+const mercY = (lat: number, z: number) => {
+  const r = (lat * Math.PI) / 180;
+  return ((1 - Math.log(Math.tan(r) + 1 / Math.cos(r)) / Math.PI) / 2) * TILE * 2 ** z;
+};
+
+export type MapPanel = { tiles: { src: string; x: number; y: number }[]; overlay: string; width: number; height: number };
+
+/**
+ * The section on a real map: OSM tiles at the zoom where its stretch or lake fits the panel,
+ * the geometry drawn over them, a scale bar and the attribution OSM requires.
+ * Returns null when tiles can't be fetched, so the caller can fall back to the sketch.
+ */
+export async function osmPanel(geometry: Geometry | null, center: [number, number] | null, W = 500, H = 630): Promise<MapPanel | null> {
+  const lines: [number, number][][] = [];
+  let polygon = false;
+  if (geometry?.type === 'LineString') lines.push(geometry.coordinates as [number, number][]);
+  else if (geometry?.type === 'Polygon') {
+    lines.push((geometry.coordinates as [number, number][][])[0]);
+    polygon = true;
+  }
+  const pts = lines.flat();
+  if (!pts.length && !center) return null;
+  const all = pts.length ? pts : [[center![1], center![0]] as [number, number]];
+  const lons = all.map((p) => p[0]);
+  const lats = all.map((p) => p[1]);
+  const [w, e, s, n] = [Math.min(...lons), Math.max(...lons), Math.min(...lats), Math.max(...lats)];
+
+  // Closest zoom (max 15) at which the whole geometry fits inside the panel with a margin.
+  let z = 15;
+  if (pts.length) {
+    while (z > 7 && (mercX(e, z) - mercX(w, z) > W - 120 || mercY(s, z) - mercY(n, z) > H - 170)) z--;
+  } else z = 13;
+  const cx = (mercX(w, z) + mercX(e, z)) / 2;
+  const cy = (mercY(n, z) + mercY(s, z)) / 2;
+  const x0 = Math.round(cx - W / 2);
+  const y0 = Math.round(cy - H / 2);
+
+  const jobs: Promise<{ src: string | null; x: number; y: number }>[] = [];
+  for (let tx = Math.floor(x0 / TILE); tx <= Math.floor((x0 + W - 1) / TILE); tx++) {
+    for (let ty = Math.floor(y0 / TILE); ty <= Math.floor((y0 + H - 1) / TILE); ty++) {
+      jobs.push(tile(z, tx, ty).then((src) => ({ src, x: tx * TILE - x0, y: ty * TILE - y0 })));
+    }
+  }
+  const tiles = await Promise.all(jobs);
+  if (tiles.some((t) => !t.src)) return null;
+
+  const P = ([lon, lat]: [number, number]) => `${(mercX(lon, z) - x0).toFixed(1)} ${(mercY(lat, z) - y0).toFixed(1)}`;
+  const shapes = lines
+    .map((l) => {
+      const d = `M${l.map(P).join('L')}${polygon ? 'Z' : ''}`;
+      return polygon
+        ? `<path d="${d}" fill="${C.accent}" fill-opacity=".1" stroke="${C.accent}" stroke-width="5" stroke-linejoin="round"/>`
+        : `<path d="${d}" fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="${C.accent}" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`;
+    })
+    .join('');
+  const pin = pts.length
+    ? ''
+    : `<path d="M${W / 2} ${H / 2}c-12-16-20-26-20-36a20 20 0 0 1 40 0c0 10-8 20-20 36z" fill="${C.accent}" stroke="${C.ink}" stroke-width="3"/><circle cx="${W / 2}" cy="${H / 2 - 36}" r="7" fill="#fff"/>`;
+  // Scale bar: metres per pixel at this latitude and zoom.
+  const mpp = (156543.03392 * Math.cos((((n + s) / 2) * Math.PI) / 180)) / 2 ** z;
+  const barKm = [0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50].find((k) => (k * 1000) / mpp >= 70) ?? 50;
+  const barPx = (barKm * 1000) / mpp;
+  const overlay = svgUri(
+    `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+      <rect width="${W}" height="${H}" fill="#FFFFFF" fill-opacity=".18"/>
+      ${shapes}${pin}
+      <rect x="20" y="${H - 52}" width="${barPx + 70}" height="34" fill="#FFFFFF" fill-opacity=".85"/>
+      <path d="M30 ${H - 30}H${30 + barPx}M30 ${H - 38}V${H - 22}M${30 + barPx} ${H - 38}V${H - 22}" stroke="${C.ink}" stroke-width="3"/>
+      <text x="${38 + barPx}" y="${H - 28}" font-size="16" fill="${C.ink}" font-family="monospace">${barKm} km</text>
+      <rect x="${W - 170}" y="${H - 26}" width="170" height="26" fill="#FFFFFF" fill-opacity=".85"/>
+      <text x="${W - 10}" y="${H - 8}" font-size="14" fill="${C.ink}" font-family="sans-serif" text-anchor="end">© OpenStreetMap</text>
+    </svg>`,
+  );
+  return { tiles: tiles.map((t) => ({ src: t.src!, x: t.x, y: t.y })), overlay, width: W, height: H };
+}
+
 /** A fish silhouette as a panel image, from an outline path in the 200 × 60 fish box. */
 export function fishArt(outline: string): string {
   return svgUri(
@@ -104,18 +201,32 @@ export function fishArt(outline: string): string {
   );
 }
 
-export async function ogImage(opts: { eyebrow: string; title: string; subtitle?: string; fish?: string[]; art?: string | null; artWide?: boolean; footer: string }) {
-  const { eyebrow, title, subtitle, fish = [], art, artWide, footer } = opts;
+export async function ogImage(opts: {
+  eyebrow: string;
+  title: string;
+  subtitle?: string;
+  fish?: string[];
+  art?: string | null;
+  artWide?: boolean;
+  /** Draw this place on a real map panel (falls back to the sketch if tiles fail). */
+  map?: { geometry: Geometry | null; center: [number, number] | null };
+  footer: string;
+}) {
+  const { eyebrow, title, fish = [], artWide, footer } = opts;
+  // Two lines of subtitle fit; longer text ends at a word with an ellipsis instead of mid-word.
+  const subtitle = opts.subtitle && opts.subtitle.length > 88 ? `${opts.subtitle.slice(0, 88).replace(/\s+\S*$/, '').replace(/[,;:–-]$/, '')}…` : opts.subtitle;
+  const panel = opts.map ? await osmPanel(opts.map.geometry, opts.map.center) : null;
+  const art = panel ? null : opts.map ? mapArt(opts.map.geometry, opts.map.center) : opts.art;
   const titleSize = title.length > 46 ? 54 : title.length > 28 ? 66 : 80;
   // Chips are ~14 px per character plus padding; the text column is ~620 px wide.
   let chipCount = 0;
-  for (let used = 0; chipCount < fish.length && used + fish[chipCount].length * 13 + 50 <= (art ? 560 : 980); chipCount++) used += fish[chipCount].length * 13 + 50;
+  for (let used = 0; chipCount < fish.length && used + fish[chipCount].length * 13 + 50 <= (art || panel ? 560 : 980); chipCount++) used += fish[chipCount].length * 13 + 50;
   return new ImageResponse(
     (
       <div style={{ width: '100%', height: '100%', display: 'flex', background: C.paper, color: C.ink, fontFamily: 'Plex', position: 'relative' }}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src={CONTOURS} width={1200} height={630} style={{ position: 'absolute', left: 0, top: 0 }} alt="" />
-        <div style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', padding: '64px 0 56px 72px', width: art ? 700 : 1100 }}>
+        <div style={{ display: 'flex', flexDirection: 'column', justifyContent: 'space-between', padding: art || panel ? '64px 40px 56px 72px' : '64px 0 56px 72px', width: art || panel ? 700 : 1100 }}>
           <div style={{ display: 'flex', flexDirection: 'column' }}>
             <div style={{ fontFamily: 'PlexMono', fontSize: 20, letterSpacing: 2, textTransform: 'uppercase', color: C.muted, lineHeight: 1.35 }}>{eyebrow}</div>
             <div style={{ fontFamily: 'Fraunces', fontSize: titleSize, lineHeight: 1.04, marginTop: 22, letterSpacing: -1 }}>{title}</div>
@@ -134,9 +245,19 @@ export async function ogImage(opts: { eyebrow: string; title: string; subtitle?:
           <div style={{ display: 'flex', alignItems: 'center', borderTop: `3px solid ${C.ink}`, paddingTop: 18 }}>
             <div style={{ fontFamily: 'Fraunces', fontSize: 36, paddingRight: 8 }}>Ribolovc.si</div>
             <div style={{ display: 'flex', width: 12, height: 12, background: C.accent, borderRadius: 6, margin: '0 16px' }} />
-            <div style={{ fontFamily: 'PlexMono', fontSize: 16, color: C.muted, letterSpacing: 1, whiteSpace: 'nowrap' }}>{footer}</div>
+            <div style={{ fontFamily: 'PlexMono', fontSize: 14, color: C.muted, letterSpacing: 0.5, whiteSpace: 'nowrap' }}>{footer}</div>
           </div>
         </div>
+        {panel && (
+          <div style={{ display: 'flex', position: 'absolute', right: 0, top: 0, width: panel.width, height: panel.height, overflow: 'hidden', borderLeft: `3px solid ${C.ink}` }}>
+            {panel.tiles.map((t) => (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img key={`${t.x},${t.y}`} src={t.src} width={TILE} height={TILE} style={{ position: 'absolute', left: t.x, top: t.y }} alt="" />
+            ))}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={panel.overlay} width={panel.width} height={panel.height} style={{ position: 'absolute', left: 0, top: 0 }} alt="" />
+          </div>
+        )}
         {art && (
           <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', width: 500, paddingRight: 30 }}>
             {/* eslint-disable-next-line @next/next/no-img-element */}

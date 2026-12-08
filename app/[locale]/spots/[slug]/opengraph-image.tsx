@@ -2,11 +2,13 @@ import { getTranslations } from 'next-intl/server';
 import type { Locale } from '@/i18n/routing';
 import { getAllSpecies, getRevir, getSpot } from '@/lib/content';
 import { loc } from '@/lib/text';
-import { mapArt, ogImage, OG_SIZE } from '@/lib/og';
+import { ogImage, OG_SIZE } from '@/lib/og';
 
 export const size = OG_SIZE;
 export const contentType = 'image/png';
 export const alt = 'Ribolovc.si';
+// Cache each rendered image for a week: map tiles are fetched once, not on every share.
+export const revalidate = 604800;
 
 export default async function Image({ params }: { params: Promise<{ locale: Locale; slug: string }> }) {
   const { locale, slug } = await params;
@@ -21,7 +23,7 @@ export default async function Image({ params }: { params: Promise<{ locale: Loca
     title: loc(spot.name, locale),
     subtitle: loc(spot.description, locale),
     fish: spot.species.map((s) => all.find((x) => x.slug === s)).filter((s): s is NonNullable<typeof s> => Boolean(s)).map((s) => loc(s.name, locale)),
-    art: mapArt(revir?.geometry ?? null, spot.coords),
+    map: { geometry: revir?.geometry ?? null, center: spot.coords },
     footer: t('og.footer'),
   });
 }
