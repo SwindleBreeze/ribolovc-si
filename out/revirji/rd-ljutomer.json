@@ -293,7 +293,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:49:18.196Z"
+  "scrapedAt": "2026-12-14T19:38:30.048Z"
  },
  {
   "id": "rd-ljutomer/gramoznica-babinci",
@@ -512,7 +512,7 @@
     "distKm": 0.04
    }
   ],
-  "scrapedAt": "2026-12-07T13:51:42.215Z"
+  "scrapedAt": "2026-12-14T19:40:54.084Z"
  },
  {
   "id": "rd-ljutomer/gramoznica-boreci",
@@ -664,7 +664,7 @@
     "distKm": 0.01
    }
   ],
-  "scrapedAt": "2026-12-07T13:51:54.201Z"
+  "scrapedAt": "2026-12-14T19:41:06.071Z"
  },
  {
   "id": "rd-ljutomer/gramoznica-buncani",
@@ -776,7 +776,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:52:01.413Z"
+  "scrapedAt": "2026-12-14T19:41:13.276Z"
  },
  {
   "id": "rd-ljutomer/gramoznica-krapje",
@@ -1019,7 +1019,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:52:37.444Z"
+  "scrapedAt": "2026-12-14T19:41:49.291Z"
  },
  {
   "id": "rd-ljutomer/gramoznica-razkrizje",
@@ -1163,7 +1163,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:53:15.824Z"
+  "scrapedAt": "2026-12-14T19:42:27.691Z"
  },
  {
   "id": "rd-ljutomer/gramoznica-mota",
@@ -1317,7 +1317,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:53:35.023Z"
+  "scrapedAt": "2026-12-14T19:42:46.914Z"
  },
  {
   "id": "rd-ljutomer/mura-s-pritoki-in-mrtvicami",
@@ -1716,7 +1716,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:57:20.633Z"
+  "scrapedAt": "2026-12-14T19:46:32.542Z"
  },
  {
   "id": "rd-ljutomer/scavnica-3",
@@ -1808,6 +1808,6 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:05:06.327Z"
+  "scrapedAt": "2026-12-14T19:54:18.219Z"
  }
 ]

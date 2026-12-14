@@ -122,7 +122,7 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:03:03.965Z"
+  "scrapedAt": "2026-12-14T19:52:15.847Z"
  },
  {
   "id": "rd-straza-sava/sava-9",
@@ -567,7 +567,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:03:35.115Z"
+  "scrapedAt": "2026-12-14T19:52:47.022Z"
  },
  {
   "id": "rd-straza-sava/gameljscica-ribniki",
@@ -664,6 +664,6 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:03:51.926Z"
+  "scrapedAt": "2026-12-14T19:53:03.814Z"
  }
 ]

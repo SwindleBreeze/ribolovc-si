@@ -140,7 +140,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:49:30.168Z"
+  "scrapedAt": "2026-12-14T19:38:42.023Z"
  },
  {
   "id": "rd-rence/vipava-3-a",
@@ -220,7 +220,7 @@
   "region": "goriska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:05:59.158Z"
+  "scrapedAt": "2026-12-14T19:55:11.042Z"
  },
  {
   "id": "rd-rence/vipava-4",
@@ -668,7 +668,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:06:01.556Z"
+  "scrapedAt": "2026-12-14T19:55:13.448Z"
  },
  {
   "id": "rd-rence/vipava-5",
@@ -1919,7 +1919,7 @@
     "distKm": 0.06
    }
   ],
-  "scrapedAt": "2026-12-07T14:06:03.962Z"
+  "scrapedAt": "2026-12-14T19:55:15.845Z"
  },
  {
   "id": "rd-rence/vogrscek-1-akumulacija",
@@ -2594,7 +2594,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:06:15.944Z"
+  "scrapedAt": "2026-12-14T19:55:27.951Z"
  },
  {
   "id": "rd-rence/vogrscek-2-akumulacija",
@@ -3279,7 +3279,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:06:18.334Z"
+  "scrapedAt": "2026-12-14T19:55:30.356Z"
  },
  {
   "id": "rd-rence/vogrscek-3-akumulacija",
@@ -3923,6 +3923,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:06:20.743Z"
+  "scrapedAt": "2026-12-14T19:55:32.738Z"
  }
 ]

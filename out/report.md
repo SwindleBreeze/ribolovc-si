@@ -1,17 +1,17 @@
 # Section database report
 
-Generated 2026-12-07T14:22:31.279Z from 473 sections in 67 clubs (5 Austrian sections skipped).
+Generated 2026-12-14T20:18:36.091Z from 473 sections in 67 clubs (5 Austrian sections skipped).
 
 ## Placement quality
 
 | quality | sections | share |
 |---|---|---|
 | segment | 84 | 18 % |
-| water | 161 | 34 % |
+| water | 162 | 34 % |
 | manual | 0 | 0 % |
 | partial | 57 | 12 % |
 | gauge | 19 | 4 % |
-| place | 101 | 21 % |
+| place | 100 | 21 % |
 | none | 51 | 11 % |
 
 ## Unknown species names (add to SPECIES_MAP)
@@ -20,7 +20,7 @@ Generated 2026-12-07T14:22:31.279Z from 473 sections in 67 clubs (5 Austrian sec
 ## Unknown methods (add to METHOD_MAP)
 
 
-## Needs a manual position (152)
+## Needs a manual position (151)
 
 - [none] rd-soca/akumulacija-kozlink — Akumulacija Kozlink () · jezero ni v OSM
 - [place] rd-sevnica/potok-bistrica-sevnica — Potok Bistrica () · odsek okoli sedeža družine; sidro: središče družine
@@ -88,7 +88,6 @@ Generated 2026-12-07T14:22:31.279Z from 473 sections in 67 clubs (5 Austrian sec
 - [place] rd-lendava/reka-ledava — Ledava () · odsek okoli sedeža družine
 - [place] rd-vrhnika/ribcev-ribnik-pri-bistri — Ribčev ribnik pri Bistri () · jezero ni v OSM; ribnik ob kraju Bistra
 - [place] rd-postojna/ribnik-grobisce — Ribnik Bajer Grobišče () · jezero ni v OSM; ribnik ob kraju Grobišče
-- [place] rd-novo-mesto/ribnik-blato — Ribnik Blato () · jezero ni v OSM; ribnik ob kraju Blato
 - [place] rd-sevnica/ribnik-bruna-vas — Ribnik Bruna vas (Grajski ribnik) · jezero ni v OSM; ribnik ob kraju Bruna vas
 - [place] rd-bistrica-domzale/ribnikcesnjevk1 — Ribnik Češnjevek 1 () · jezero ni v OSM; ribnik ob kraju Češnjevek
 - [place] rd-bistrica-domzale/ribnik-cesnjevek-2 — Ribnik Češnjevek 2 () · jezero ni v OSM; ribnik ob kraju Češnjevek

@@ -44,7 +44,7 @@
   "region": "notranjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:07:18.329Z"
+  "scrapedAt": "2026-12-14T19:56:30.330Z"
  },
  {
   "id": "rd-zagorje/potok-sklendrovec",
@@ -90,7 +90,7 @@
   "region": "notranjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:07:20.732Z"
+  "scrapedAt": "2026-12-14T19:56:32.731Z"
  },
  {
   "id": "rd-zagorje/reka-sava-zagorje",
@@ -137,7 +137,7 @@
   "region": "notranjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:07:30.332Z"
+  "scrapedAt": "2026-12-14T19:56:42.330Z"
  },
  {
   "id": "rd-zagorje/ribnik-zagorje",
@@ -229,6 +229,6 @@
   "region": "notranjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:07:44.739Z"
+  "scrapedAt": "2026-12-14T19:56:56.729Z"
  }
 ]

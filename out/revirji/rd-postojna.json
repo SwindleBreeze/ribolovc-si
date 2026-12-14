@@ -62,7 +62,7 @@
   "region": "notranjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:54:54.235Z"
+  "scrapedAt": "2026-12-14T19:44:06.105Z"
  },
  {
   "id": "rd-postojna/nanoscica-1",
@@ -1532,7 +1532,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:57:30.282Z"
+  "scrapedAt": "2026-12-14T19:46:42.177Z"
  },
  {
   "id": "rd-postojna/nanoscica-2",
@@ -3000,7 +3000,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:57:32.661Z"
+  "scrapedAt": "2026-12-14T19:46:44.576Z"
  },
  {
   "id": "rd-postojna/pivka",
@@ -4049,7 +4049,7 @@
     "distKm": 0.12
    }
   ],
-  "scrapedAt": "2026-12-07T13:58:08.683Z"
+  "scrapedAt": "2026-12-14T19:47:20.575Z"
  },
  {
   "id": "rd-postojna/ribnik-grobisce",
@@ -4154,7 +4154,7 @@
   "region": "notranjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:59:56.696Z"
+  "scrapedAt": "2026-12-14T19:49:08.573Z"
  },
  {
   "id": "rd-postojna/ribnik-pri-ribiskem-domu",
@@ -4275,6 +4275,6 @@
     "distKm": 0.03
    }
   ],
-  "scrapedAt": "2026-12-07T14:01:23.094Z"
+  "scrapedAt": "2026-12-14T19:50:35.003Z"
  }
 ]

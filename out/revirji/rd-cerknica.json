@@ -124,7 +124,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:49:54.172Z"
+  "scrapedAt": "2026-12-14T19:39:06.030Z"
  },
  {
   "id": "rd-cerknica/cerkniscica-2",
@@ -249,7 +249,7 @@
   "region": "notranjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:50:08.636Z"
+  "scrapedAt": "2026-12-14T19:39:20.465Z"
  },
  {
   "id": "rd-cerknica/cerknisko-jezero-zahodni-del",
@@ -635,7 +635,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:50:13.385Z"
+  "scrapedAt": "2026-12-14T19:39:25.246Z"
  },
  {
   "id": "rd-cerknica/rak",
@@ -772,10 +772,10 @@
     "distKm": 0.11
    },
    {
-    "lat": 45.79051,
-    "lon": 14.29335,
+    "lat": 45.79093,
+    "lon": 14.29281,
     "name": null,
-    "distKm": 0.23
+    "distKm": 0.2
    },
    {
     "lat": 45.78867,
@@ -785,6 +785,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:59:13.480Z"
+  "scrapedAt": "2026-12-14T19:48:25.363Z"
  }
 ]

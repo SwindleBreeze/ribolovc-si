@@ -70,7 +70,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/771"
    }
   ],
@@ -129,7 +129,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:51:49.414Z"
+  "scrapedAt": "2026-12-14T19:41:01.292Z"
  },
  {
   "id": "rd-lendava/gramoznica-brezovica",
@@ -200,7 +200,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/749"
    }
   ],
@@ -260,7 +260,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:51:59.013Z"
+  "scrapedAt": "2026-12-14T19:41:10.887Z"
  },
  {
   "id": "rd-lendava/gramoznica-crensevci",
@@ -331,7 +331,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/750"
    }
   ],
@@ -406,7 +406,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:52:06.214Z"
+  "scrapedAt": "2026-12-14T19:41:18.089Z"
  },
  {
   "id": "rd-lendava/gramoznica-dobrovnik",
@@ -486,7 +486,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/772"
    },
    {
@@ -690,7 +690,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:52:08.633Z"
+  "scrapedAt": "2026-12-14T19:41:20.501Z"
  },
  {
   "id": "rd-lendava/gramoznica-gaberje-pasnik",
@@ -776,7 +776,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/751"
    },
    {
@@ -841,7 +841,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:52:20.646Z"
+  "scrapedAt": "2026-12-14T19:41:32.499Z"
  },
  {
   "id": "rd-lendava/gramoznica-genterovci",
@@ -912,7 +912,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/752"
    }
   ],
@@ -980,7 +980,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:52:25.424Z"
+  "scrapedAt": "2026-12-14T19:41:37.299Z"
  },
  {
   "id": "rd-lendava/gramoznica-gomilica",
@@ -1053,7 +1053,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/753"
    }
   ],
@@ -1132,7 +1132,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:52:27.827Z"
+  "scrapedAt": "2026-12-14T19:41:39.688Z"
  },
  {
   "id": "rd-lendava/gramoznica-gradbenik-nova",
@@ -1218,7 +1218,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/754"
    }
   ],
@@ -1329,7 +1329,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:52:30.221Z"
+  "scrapedAt": "2026-12-14T19:41:42.092Z"
  },
  {
   "id": "rd-lendava/gramoznica-kobilje",
@@ -1402,7 +1402,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/756"
    }
   ],
@@ -1473,7 +1473,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:52:35.008Z"
+  "scrapedAt": "2026-12-14T19:41:46.893Z"
  },
  {
   "id": "rd-lendava/gramoznica-lakos",
@@ -1567,7 +1567,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:52:44.637Z"
+  "scrapedAt": "2026-12-14T19:41:56.490Z"
  },
  {
   "id": "rd-lendava/gramoznica-mala-polana",
@@ -1636,7 +1636,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/748"
    }
   ],
@@ -1697,7 +1697,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:52:51.830Z"
+  "scrapedAt": "2026-12-14T19:42:03.701Z"
  },
  {
   "id": "rd-lendava/gramoznica-male-grabe",
@@ -1902,7 +1902,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:52:54.227Z"
+  "scrapedAt": "2026-12-14T19:42:06.147Z"
  },
  {
   "id": "rd-lendava/gramoznica-mlin",
@@ -1976,19 +1976,19 @@
    {
     "name": "Dan + noč",
     "priceEur": 20,
-    "saleWindow": "Nakup od 01. 09. do 12. 08.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/1128"
    },
    {
     "name": "Ujemi in spusti - nočna",
     "priceEur": 5,
-    "saleWindow": "Nakup od 01. 09. do 12. 08.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/1113"
    },
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 09. do 12. 08.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/792"
    }
   ],
@@ -2067,7 +2067,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:52:59.031Z"
+  "scrapedAt": "2026-12-14T19:42:10.919Z"
  },
  {
   "id": "rd-lendava/gramoznica-nedelica",
@@ -2140,7 +2140,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/759"
    },
    {
@@ -2256,7 +2256,7 @@
     "distKm": 0.01
    }
   ],
-  "scrapedAt": "2026-12-07T13:53:01.442Z"
+  "scrapedAt": "2026-12-14T19:42:13.309Z"
  },
  {
   "id": "rd-lendava/gramoznica-ob-nasipu-gaberje",
@@ -2388,7 +2388,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:53:03.829Z"
+  "scrapedAt": "2026-12-14T19:42:15.712Z"
  },
  {
   "id": "rd-lendava/gramoznica-petisovci",
@@ -2459,7 +2459,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/764"
    }
   ],
@@ -2480,7 +2480,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:53:06.223Z"
+  "scrapedAt": "2026-12-14T19:42:18.105Z"
  },
  {
   "id": "rd-lendava/gramoznica-petisovci-ritas",
@@ -2542,7 +2542,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/763"
    }
   ],
@@ -2563,7 +2563,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:53:08.639Z"
+  "scrapedAt": "2026-12-14T19:42:20.514Z"
  },
  {
   "id": "rd-lendava/gramoznica-pri-premosi",
@@ -2636,7 +2636,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/791"
    },
    {
@@ -2693,7 +2693,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:53:13.434Z"
+  "scrapedAt": "2026-12-14T19:42:25.309Z"
  },
  {
   "id": "rd-lendava/gramoznica-trnje",
@@ -2822,7 +2822,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:53:27.859Z"
+  "scrapedAt": "2026-12-14T19:42:39.715Z"
  },
  {
   "id": "rd-lendava/gramoznica-za-mlinom",
@@ -2869,31 +2869,31 @@
    {
     "name": "Ujemi in spusti - 1-dnevna",
     "priceEur": 5,
-    "saleWindow": "Nakup od 14. 08. do 31. 07.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/1248"
    },
    {
     "name": "Ujemi in spusti - 3-dnevna",
     "priceEur": 20,
-    "saleWindow": "Nakup od 14. 08. do 31. 07.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/1251"
    },
    {
     "name": "Ujemi in spusti - 7-dnevna",
     "priceEur": 45,
-    "saleWindow": "Nakup od 14. 08. do 31. 07.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/1252"
    },
    {
     "name": "Ujemi in spusti - dan+noč",
     "priceEur": 10,
-    "saleWindow": "Nakup od 14. 08. do 31. 07.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/1249"
    },
    {
     "name": "Ujemi in spusti - nočna",
     "priceEur": 5,
-    "saleWindow": "Nakup od 14. 08. do 31. 07.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/1250"
    }
   ],
@@ -2960,7 +2960,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:53:32.650Z"
+  "scrapedAt": "2026-12-14T19:42:44.516Z"
  },
  {
   "id": "rd-lendava/mrtvica-bednjaj-bobri",
@@ -3029,7 +3029,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/767"
    }
   ],
@@ -3050,7 +3050,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:56:51.863Z"
+  "scrapedAt": "2026-12-14T19:46:03.755Z"
  },
  {
   "id": "rd-lendava/mrtvica-gjula-hotisko",
@@ -3128,7 +3128,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/774"
    }
   ],
@@ -3231,7 +3231,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:56:56.658Z"
+  "scrapedAt": "2026-12-14T19:46:08.554Z"
  },
  {
   "id": "rd-lendava/mrtvica-nasip-petisovci",
@@ -3302,7 +3302,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/769"
    }
   ],
@@ -3354,7 +3354,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:57:01.466Z"
+  "scrapedAt": "2026-12-14T19:46:13.354Z"
  },
  {
   "id": "rd-lendava/mrtvica-podkev",
@@ -3427,7 +3427,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/768"
    }
   ],
@@ -3448,7 +3448,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:57:03.849Z"
+  "scrapedAt": "2026-12-14T19:46:15.758Z"
  },
  {
   "id": "rd-lendava/mrtvica-szent-kiraly",
@@ -3521,7 +3521,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/770"
    }
   ],
@@ -3542,7 +3542,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:57:08.657Z"
+  "scrapedAt": "2026-12-14T19:46:20.564Z"
  },
  {
   "id": "rd-lendava/mura-ii",
@@ -3940,7 +3940,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:57:15.884Z"
+  "scrapedAt": "2026-12-14T19:46:27.788Z"
  },
  {
   "id": "rd-lendava/mura-iii",
@@ -4338,7 +4338,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:57:18.283Z"
+  "scrapedAt": "2026-12-14T19:46:30.186Z"
  },
  {
   "id": "rd-lendava/reka-ledava",
@@ -4417,7 +4417,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/890"
    }
   ],
@@ -4595,7 +4595,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:59:37.481Z"
+  "scrapedAt": "2026-12-14T19:48:49.404Z"
  },
  {
   "id": "rd-lendava/rokav-benica",
@@ -4668,7 +4668,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/739"
    }
   ],
@@ -4784,7 +4784,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:02:51.924Z"
+  "scrapedAt": "2026-12-14T19:52:03.835Z"
  },
  {
   "id": "rd-lendava/rokav-gaberje-poros",
@@ -4923,7 +4923,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:02:54.343Z"
+  "scrapedAt": "2026-12-14T19:52:06.230Z"
  },
  {
   "id": "rd-lendava/rokav-v-gaberju",
@@ -4992,7 +4992,7 @@
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/734"
    }
   ],
@@ -5051,7 +5051,7 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:02:56.742Z"
+  "scrapedAt": "2026-12-14T19:52:08.643Z"
  },
  {
   "id": "rd-lendava/rokav-v-kot",
@@ -5121,19 +5121,19 @@
    {
     "name": "Ujemi in spusti - dan+noč",
     "priceEur": 20,
-    "saleWindow": "Nakup od 01. 03. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/1026"
    },
    {
     "name": "Ujemi in spusti - nočna",
     "priceEur": 5,
-    "saleWindow": "Nakup od 01. 03. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/1117"
    },
    {
     "name": "Ujemi in vzemi",
     "priceEur": 15,
-    "saleWindow": "Nakup od 01. 02. do 30. 11.",
+    "saleWindow": null,
     "buyUrl": "https://www.ribiskekarte.si/rd-lendava/nakup/732"
    },
    {
@@ -5167,6 +5167,6 @@
   "region": "pomurje",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:02:59.170Z"
+  "scrapedAt": "2026-12-14T19:52:11.034Z"
  }
 ]

@@ -101,7 +101,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:55:03.836Z"
+  "scrapedAt": "2026-12-14T19:44:15.709Z"
  },
  {
   "id": "rd-voglajna/potok-pesnica",
@@ -482,7 +482,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:58:03.853Z"
+  "scrapedAt": "2026-12-14T19:47:15.757Z"
  },
  {
   "id": "rd-voglajna/slivnisko-jezero",
@@ -989,7 +989,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:04:20.747Z"
+  "scrapedAt": "2026-12-14T19:53:32.629Z"
  },
  {
   "id": "rd-voglajna/slomski-potok",
@@ -1113,7 +1113,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:04:23.129Z"
+  "scrapedAt": "2026-12-14T19:53:35.022Z"
  },
  {
   "id": "rd-voglajna/voglajna",
@@ -2452,14 +2452,14 @@
     "distKm": 0.04
    },
    {
-    "lat": 46.22761,
+    "lat": 46.22769,
     "lon": 15.26852,
     "name": null,
-    "distKm": 0.04
+    "distKm": 0.05
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:06:11.170Z"
+  "scrapedAt": "2026-12-14T19:55:23.045Z"
  },
  {
   "id": "rd-voglajna/voglajna-mrtvice",
@@ -2582,6 +2582,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:06:13.534Z"
+  "scrapedAt": "2026-12-14T19:55:25.368Z"
  }
 ]

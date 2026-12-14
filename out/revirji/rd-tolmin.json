@@ -972,7 +972,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:49:27.857Z"
+  "scrapedAt": "2026-12-14T19:38:39.737Z"
  },
  {
   "id": "rd-tolmin/bela",
@@ -1161,7 +1161,7 @@
   "region": "goriska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:49:32.677Z"
+  "scrapedAt": "2026-12-14T19:38:44.519Z"
  },
  {
   "id": "rd-tolmin/idrijca-5",
@@ -1852,7 +1852,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:53:59.168Z"
+  "scrapedAt": "2026-12-14T19:43:10.979Z"
  },
  {
   "id": "rd-tolmin/kneza",
@@ -2480,7 +2480,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:54:42.343Z"
+  "scrapedAt": "2026-12-14T19:43:54.173Z"
  },
  {
   "id": "rd-tolmin/koritnica",
@@ -2669,7 +2669,7 @@
   "region": "goriska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:54:59.150Z"
+  "scrapedAt": "2026-12-14T19:44:11.010Z"
  },
  {
   "id": "rd-tolmin/nadiza",
@@ -3453,7 +3453,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:57:27.919Z"
+  "scrapedAt": "2026-12-14T19:46:39.904Z"
  },
  {
   "id": "rd-tolmin/soca-5",
@@ -4633,7 +4633,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:04:30.438Z"
+  "scrapedAt": "2026-12-14T19:53:42.310Z"
  },
  {
   "id": "rd-tolmin/soca-6",
@@ -4857,7 +4857,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:04:32.862Z"
+  "scrapedAt": "2026-12-14T19:53:44.713Z"
  },
  {
   "id": "rd-tolmin/soca-7",
@@ -5488,7 +5488,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:04:35.192Z"
+  "scrapedAt": "2026-12-14T19:53:47.111Z"
  },
  {
   "id": "rd-tolmin/tolminka",
@@ -6201,10 +6201,10 @@
     "distKm": 0.17
    },
    {
-    "lat": 46.18005,
-    "lon": 13.73435,
+    "lat": 46.17885,
+    "lon": 13.73453,
     "name": null,
-    "distKm": 0.19
+    "distKm": 0.2
    },
    {
     "lat": 46.18136,
@@ -6214,7 +6214,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:05:35.195Z"
+  "scrapedAt": "2026-12-14T19:54:47.106Z"
  },
  {
   "id": "rd-tolmin/trebuscica-3",
@@ -6811,7 +6811,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:05:39.980Z"
+  "scrapedAt": "2026-12-14T19:54:51.860Z"
  },
  {
   "id": "rd-tolmin/ucja",
@@ -7248,6 +7248,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:05:42.420Z"
+  "scrapedAt": "2026-12-14T19:54:54.303Z"
  }
 ]

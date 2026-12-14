@@ -144,7 +144,7 @@
   "region": "dolenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:55:11.071Z"
+  "scrapedAt": "2026-12-14T19:44:22.958Z"
  },
  {
   "id": "rd-novo-mesto/krka-3-4",
@@ -1127,8 +1127,8 @@
   "region": "dolenjska",
   "parking": [
    {
-    "lat": 45.83897,
-    "lon": 15.23394,
+    "lat": 45.83975,
+    "lon": 15.23595,
     "name": null,
     "distKm": 0.01
    },
@@ -1152,7 +1152,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:55:13.493Z"
+  "scrapedAt": "2026-12-14T19:44:25.364Z"
  },
  {
   "id": "rd-novo-mesto/obrh-novo-mesto",
@@ -1366,7 +1366,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:57:39.863Z"
+  "scrapedAt": "2026-12-14T19:46:51.753Z"
  },
  {
   "id": "rd-novo-mesto/radescica",
@@ -1611,7 +1611,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:58:56.702Z"
+  "scrapedAt": "2026-12-14T19:48:08.596Z"
  },
  {
   "id": "rd-novo-mesto/radulja-2",
@@ -2669,7 +2669,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:59:11.081Z"
+  "scrapedAt": "2026-12-14T19:48:22.963Z"
  },
  {
   "id": "rd-novo-mesto/ribnik-blato",
@@ -2689,7 +2689,7 @@
   },
   "description": "Ribnik Blato je v idiličnem okolju dolenjskih gričev, nedaleč od Trebnjega. Ribnik obsega 1,2 ha, v njem pa so različne ciprinidne vrste: največ je krapov, sledijo jim linji, ploščiči in smuči.",
   "waterType": "pond",
-  "water": null,
+  "water": "Ribnik Blato",
   "species": [
    "amur",
    "klen",
@@ -2746,10 +2746,9 @@
   "sourceUrl": "https://www.ribiskekarte.si/rd-novo-mesto/ribnik-blato",
   "mapPdfUrl": null,
   "gauge": null,
-  "quality": "place",
+  "quality": "water",
   "qualityNotes": [
-   "jezero ni v OSM",
-   "ribnik ob kraju Blato"
+   "jezero Ribnik Blato"
   ],
   "geometry": {
    "type": "Polygon",
@@ -2758,10 +2757,6 @@
      [
       15.0066,
       45.9341
-     ],
-     [
-      15.00678,
-      45.9339
      ],
      [
       15.00706,
@@ -2778,10 +2773,6 @@
      [
       15.00898,
       45.93438
-     ],
-     [
-      15.0089,
-      45.9345
      ],
      [
       15.00795,
@@ -2817,7 +2808,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:00:01.515Z"
+  "scrapedAt": "2026-12-14T19:49:13.384Z"
  },
  {
   "id": "rd-novo-mesto/potok-susica",
@@ -3349,7 +3340,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:05:01.544Z"
+  "scrapedAt": "2026-12-14T19:54:13.422Z"
  },
  {
   "id": "rd-novo-mesto/temenica-3",
@@ -3844,7 +3835,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:05:20.733Z"
+  "scrapedAt": "2026-12-14T19:54:32.639Z"
  },
  {
   "id": "rd-novo-mesto/temenica-4",
@@ -4339,7 +4330,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:05:23.149Z"
+  "scrapedAt": "2026-12-14T19:54:35.021Z"
  },
  {
   "id": "rd-novo-mesto/temenica-5-b",
@@ -4824,7 +4815,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:05:25.536Z"
+  "scrapedAt": "2026-12-14T19:54:37.421Z"
  },
  {
   "id": "rd-novo-mesto/tezka-voda-c",
@@ -5479,7 +5470,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:05:30.334Z"
+  "scrapedAt": "2026-12-14T19:54:42.221Z"
  },
  {
   "id": "rd-novo-mesto/tezka-voda",
@@ -6094,7 +6085,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:05:32.741Z"
+  "scrapedAt": "2026-12-14T19:54:44.622Z"
  },
  {
   "id": "rd-novo-mesto/toplica",
@@ -6209,6 +6200,6 @@
   "region": "dolenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:05:37.536Z"
+  "scrapedAt": "2026-12-14T19:54:49.420Z"
  }
 ]

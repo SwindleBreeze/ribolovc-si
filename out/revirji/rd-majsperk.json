@@ -803,7 +803,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:51:03.817Z"
+  "scrapedAt": "2026-12-14T19:40:15.673Z"
  },
  {
   "id": "rd-majsperk/ribnik-stanecka-vas",
@@ -944,7 +944,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:01:56.701Z"
+  "scrapedAt": "2026-12-14T19:51:08.607Z"
  },
  {
   "id": "rd-majsperk/ribnik-zg-pristava",
@@ -1103,7 +1103,7 @@
   "region": "stajerska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:02:23.115Z"
+  "scrapedAt": "2026-12-14T19:51:35.012Z"
  },
  {
   "id": "rd-majsperk/skrabska",
@@ -1204,6 +1204,6 @@
   "region": "stajerska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:04:18.323Z"
+  "scrapedAt": "2026-12-14T19:53:30.213Z"
  }
 ]

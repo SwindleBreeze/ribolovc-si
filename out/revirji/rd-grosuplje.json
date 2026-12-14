@@ -205,7 +205,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:49:34.977Z"
+  "scrapedAt": "2026-12-14T19:38:46.826Z"
  },
  {
   "id": "rd-grosuplje/grosupeljscica-2",
@@ -290,7 +290,7 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:53:37.479Z"
+  "scrapedAt": "2026-12-14T19:42:49.318Z"
  },
  {
   "id": "rd-grosuplje/racna-sica",
@@ -374,7 +374,7 @@
   "region": "osrednjeslovenska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:58:54.277Z"
+  "scrapedAt": "2026-12-14T19:48:06.158Z"
  },
  {
   "id": "rd-grosuplje/ribnik-bostanj",
@@ -514,7 +514,7 @@
     "distKm": 0.05
    }
   ],
-  "scrapedAt": "2026-12-07T14:00:03.894Z"
+  "scrapedAt": "2026-12-14T19:49:15.777Z"
  },
  {
   "id": "rd-grosuplje/ribnik-dobje",
@@ -657,7 +657,7 @@
     "distKm": 0.02
    }
   ],
-  "scrapedAt": "2026-12-07T14:00:18.292Z"
+  "scrapedAt": "2026-12-14T19:49:30.196Z"
  },
  {
   "id": "rd-grosuplje/temenica-2",
@@ -725,19 +725,19 @@
   "geometry": {
    "type": "Point",
    "coordinates": [
-    14.90949,
-    45.94156
+    14.90946,
+    45.94152
    ]
   },
   "center": [
-   45.94156,
-   14.90949
+   45.94152,
+   14.90946
   ],
   "lengthKm": null,
   "region": "dolenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:05:18.346Z"
+  "scrapedAt": "2026-12-14T19:54:30.245Z"
  },
  {
   "id": "rd-grosuplje/visnjica-2",
@@ -1290,6 +1290,12 @@
     "distKm": 0.01
    },
    {
+    "lat": 45.93603,
+    "lon": 14.80447,
+    "name": null,
+    "distKm": 0.14
+   },
+   {
     "lat": 45.93816,
     "lon": 14.79851,
     "name": null,
@@ -1300,16 +1306,10 @@
     "lon": 14.76967,
     "name": null,
     "distKm": 0.2
-   },
-   {
-    "lat": 45.93658,
-    "lon": 14.80618,
-    "name": null,
-    "distKm": 0.29
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:06:06.354Z"
+  "scrapedAt": "2026-12-14T19:55:18.244Z"
  },
  {
   "id": "rd-grosuplje/visnjica-3",
@@ -1699,19 +1699,19 @@
     "distKm": 0.06
    },
    {
-    "lat": 45.93816,
-    "lon": 14.79851,
+    "lat": 45.93603,
+    "lon": 14.80447,
     "name": null,
-    "distKm": 0.2
+    "distKm": 0.14
    },
    {
-    "lat": 45.94783,
-    "lon": 14.76967,
+    "lat": 45.93816,
+    "lon": 14.79851,
     "name": null,
     "distKm": 0.2
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:06:08.765Z"
+  "scrapedAt": "2026-12-14T19:55:20.638Z"
  }
 ]

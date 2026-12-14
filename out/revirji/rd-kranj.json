@@ -166,7 +166,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:54:06.236Z"
+  "scrapedAt": "2026-12-14T19:43:18.105Z"
  },
  {
   "id": "rd-kranj/kokra",
@@ -421,7 +421,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:54:44.688Z"
+  "scrapedAt": "2026-12-14T19:43:56.553Z"
  },
  {
   "id": "rd-kranj/plansarsko-jezero",
@@ -572,7 +572,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:58:11.065Z"
+  "scrapedAt": "2026-12-14T19:47:22.969Z"
  },
  {
   "id": "rd-kranj/racnik-ribnik",
@@ -667,7 +667,7 @@
   "region": "savinjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:01:30.302Z"
+  "scrapedAt": "2026-12-14T19:50:42.214Z"
  },
  {
   "id": "rd-kranj/straziski-ribnik",
@@ -782,7 +782,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:02:01.517Z"
+  "scrapedAt": "2026-12-14T19:51:13.419Z"
  },
  {
   "id": "rd-kranj/rupovscica",
@@ -849,7 +849,7 @@
   "region": "gorenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:03:01.539Z"
+  "scrapedAt": "2026-12-14T19:52:13.425Z"
  },
  {
   "id": "rd-kranj/sava-6",
@@ -1000,7 +1000,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:03:27.946Z"
+  "scrapedAt": "2026-12-14T19:52:39.853Z"
  },
  {
   "id": "rd-kranj/sava-7",
@@ -1293,7 +1293,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:03:30.347Z"
+  "scrapedAt": "2026-12-14T19:52:42.230Z"
  },
  {
   "id": "rd-kranj/zadrzevalnik-srednja-vas",
@@ -1400,6 +1400,6 @@
   "region": "gorenjska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:06:23.132Z"
+  "scrapedAt": "2026-12-14T19:55:35.149Z"
  }
 ]

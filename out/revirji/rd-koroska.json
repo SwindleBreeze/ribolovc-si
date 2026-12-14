@@ -453,7 +453,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:50:35.010Z"
+  "scrapedAt": "2026-12-14T19:39:46.880Z"
  },
  {
   "id": "rd-koroska/meza-1-2",
@@ -1401,7 +1401,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:56:13.443Z"
+  "scrapedAt": "2026-12-14T19:45:25.326Z"
  },
  {
   "id": "rd-koroska/meza-3",
@@ -1801,7 +1801,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:56:15.844Z"
+  "scrapedAt": "2026-12-14T19:45:27.727Z"
  },
  {
   "id": "rd-koroska/meza-4",
@@ -1866,7 +1866,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:56:18.252Z"
+  "scrapedAt": "2026-12-14T19:45:30.128Z"
  },
  {
   "id": "rd-koroska/meza-5",
@@ -1931,7 +1931,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:56:20.644Z"
+  "scrapedAt": "2026-12-14T19:45:32.530Z"
  },
  {
   "id": "rd-koroska/meza-6",
@@ -2015,7 +2015,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:56:23.038Z"
+  "scrapedAt": "2026-12-14T19:45:34.928Z"
  },
  {
   "id": "rd-koroska/mislinja-1-2",
@@ -3120,7 +3120,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:56:35.084Z"
+  "scrapedAt": "2026-12-14T19:45:46.982Z"
  },
  {
   "id": "rd-koroska/mislinja-3",
@@ -3222,7 +3222,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:56:37.471Z"
+  "scrapedAt": "2026-12-14T19:45:49.360Z"
  },
  {
   "id": "rd-koroska/mislinja-4",
@@ -3311,7 +3311,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:56:39.871Z"
+  "scrapedAt": "2026-12-14T19:45:51.759Z"
  },
  {
   "id": "rd-koroska/ribnik-brdinje",
@@ -3442,7 +3442,7 @@
   "region": "koroska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:00:06.302Z"
+  "scrapedAt": "2026-12-14T19:49:18.180Z"
  },
  {
   "id": "rd-koroska/reka-suhodolnica",
@@ -4274,6 +4274,6 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:04:56.771Z"
+  "scrapedAt": "2026-12-14T19:54:08.646Z"
  }
 ]

@@ -174,7 +174,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:50:49.388Z"
+  "scrapedAt": "2026-12-14T19:40:01.255Z"
  },
  {
   "id": "rd-maribor/drava-8",
@@ -306,7 +306,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:50:51.788Z"
+  "scrapedAt": "2026-12-14T19:40:03.651Z"
  },
  {
   "id": "rd-maribor/gramoznica-duplek",
@@ -549,7 +549,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:52:15.809Z"
+  "scrapedAt": "2026-12-14T19:41:27.680Z"
  },
  {
   "id": "rd-maribor/ribnik-betnava",
@@ -676,7 +676,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T13:59:59.083Z"
+  "scrapedAt": "2026-12-14T19:49:10.971Z"
  },
  {
   "id": "rd-maribor/ribnik-hoce-gramoznica-stavbargradis",
@@ -759,7 +759,7 @@
   "region": "stajerska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:00:30.306Z"
+  "scrapedAt": "2026-12-14T19:49:42.201Z"
  },
  {
   "id": "rd-maribor/ribnik-hoce-univerza",
@@ -866,7 +866,7 @@
   "region": "stajerska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:00:32.713Z"
+  "scrapedAt": "2026-12-14T19:49:44.608Z"
  },
  {
   "id": "rd-maribor/ribnik-radvanje-sv",
@@ -994,7 +994,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:01:32.690Z"
+  "scrapedAt": "2026-12-14T19:50:44.607Z"
  },
  {
   "id": "rd-maribor/ribnik-razvanje-transom",
@@ -1129,7 +1129,7 @@
    }
   ],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:01:37.495Z"
+  "scrapedAt": "2026-12-14T19:50:49.410Z"
  },
  {
   "id": "rd-maribor/ribniki-slivnica-2",
@@ -1285,6 +1285,6 @@
   "region": "stajerska",
   "parking": [],
   "fishingSpots": [],
-  "scrapedAt": "2026-12-07T14:02:42.340Z"
+  "scrapedAt": "2026-12-14T19:51:54.219Z"
  }
 ]
